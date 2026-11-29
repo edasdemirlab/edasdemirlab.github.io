@@ -16,7 +16,7 @@ This page shows the team of Dr. Erdi Dasdemir in HORAL, at the Department of Ind
 <div class="lab-numbers">
   <div><b>{{ phd }}</b>PhD student</div>
   <div><b>{{ ms }}</b>MS students</div>
-  <div><b>20+</b>MS theses completed</div>
+  <div><b>20</b>MS graduates</div>
   <div><b>1</b>TÜBİTAK 3501 project</div>
 </div>
 

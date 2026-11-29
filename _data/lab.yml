@@ -53,13 +53,19 @@ current:
 
 # Alumni: name, degree, year, thesis title, now (where they work), optional link
 alumni:
+  - name: "Miray Kayhan Seymen"
+    degree: "MS"
+    year: 2026
+    thesis: "Analysis of factors affecting test durations in software testing processes and test duration estimation (co-advised with Prof. Murat Caner Testik)"
+    thesis_tr: "Yazılım test süreçlerinde test sürelerini etkileyen faktörlerin analizi ve test süresi tahmini (Prof. Dr. Murat Caner Testik ile ortak danışmanlık)"
+    now: ""
   - name: "Mehmet Demir"
     degree: "MS"
     year: 2025
     thesis: "Demand prediction and resource allocation optimization based on online behavioral data in natural disasters: An application to the 2023 Kahramanmaraş earthquakes"
     thesis_tr: "Doğal afetlerde çevrimiçi davranış verilerine dayalı ihtiyaç tahmini ve kaynak tahsis optimizasyonu: 2023 Kahramanmaraş depremleri uygulaması"
     now: ""
-  - name: "Aycan Pirinç"   # Erdi calls her Aycan Tekin; confirm which name to show
+  - name: "Aycan Pirinç"
     degree: "MS"
     year: 2024
     thesis: "Digital maturity assessment: A multi-criteria model and case application"

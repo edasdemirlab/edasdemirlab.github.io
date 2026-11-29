@@ -16,7 +16,7 @@ Bu sayfa, Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü'ndeki HORAL
 <div class="lab-numbers">
   <div><b>{{ phd }}</b>doktora öğrencisi</div>
   <div><b>{{ ms }}</b>yüksek lisans öğrencisi</div>
-  <div><b>20+</b>tamamlanan yüksek lisans tezi</div>
+  <div><b>20</b>yüksek lisans mezunu</div>
   <div><b>1</b>TÜBİTAK 3501 projesi</div>
 </div>
 

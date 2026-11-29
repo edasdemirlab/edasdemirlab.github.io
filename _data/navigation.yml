@@ -7,6 +7,9 @@ main:
     titleTR: "Hakkımda"
     description: "More about me"
     url: /personal/
+  - title: "Lab"
+    titleTR: "Laboratuvar"
+    url: /lab/
   - title: "Projects"
     titleTR: "Projeler"
     url: /projects/

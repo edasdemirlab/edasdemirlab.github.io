@@ -90,7 +90,7 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 ## Teaching
 - Undergraduate: EMU430 Data Analytics, EMU415 Database Management Systems, EMU405-406 System Analysis and Design I-II.
 - Graduate: EMU679 Advanced Mathematical Modeling in Operations Research, EMU660 Decision Making with Analytics, MUY665 Business Analytics, MUY659 Production and Service Information Systems, MUY698 Term Project.
-- Supervision of graduate students: M.S. 20 completed and 8 ongoing. Ph.D. 1 ongoing.
+- Supervision of graduate students: M.S. 3 completed and 8 ongoing. Ph.D. 1 ongoing.
 
 ## Referee - Peer Review
  - 4 OMEGA
@@ -178,7 +178,7 @@ Konferans listesinin tamamı yukarıdaki [Conferences](#conferences) bölümünd
 ## Verdiği Dersler
 - Lisans: EMU430 Veri Analitiği, EMU415 Veri Tabanı Yönetim Sistemleri, EMU405-406 Sistem Analizi ve Tasarımı I-II.
 - Lisansüstü: EMU679 Yöneylem Araştırmasında İleri Matematiksel Modelleme, EMU660 Analitik ile Karar Verme, MUY665 İş Analitiği, MUY659 Üretim ve Hizmet Bilgi Sistemleri, MUY698 Dönem Projesi.
-- Lisansüstü tez danışmanlığı: Yüksek lisans 20 tamamlanan, 8 devam eden. Doktora 1 devam eden.
+- Lisansüstü tez danışmanlığı: Yüksek lisans 3 tamamlanan, 8 devam eden. Doktora 1 devam eden.
 
 ## Dergi Hakemlikleri
  - 4 OMEGA

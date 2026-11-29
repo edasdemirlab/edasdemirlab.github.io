@@ -23,7 +23,7 @@ name                     : "Erdi Dasdemir"
 description              : "A lab and blog for open source materials and tutorials on data analytics, programming and optimization."
 url                      : "https://www.erdidasdemir.com"  #"https://www.edasdemirlab.github.io" #"https://erdidasdemir.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
-repository               : "edasdemirlab/edasdemirlab.git.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+repository               : "edasdemirlab/edasdemirlab.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : "/assets/images/erdifoto/ed-logo.png" # path of fallback teaser image, e.g. "/assets/images/500x300.png" #posta eklenen resim bulunamadiginda yedek teaser
 logo                     : # "/assets/images/ed-logo.png" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
@@ -115,7 +115,13 @@ author:
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      url: #"mailto:edasdemir@hacettepe.edu.tr"
+      url: #"mailto:edasdemir@hacettepe.edu.tr"  # author.email above already shows an Email link
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0000-0003-3277-4177"
+    - label: "Google Scholar"
+      icon: "fas fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=EljRQW8AAAAJ"
     - label: "Website"
       icon: "fas fa-fw fa-link"
       url: #"https://erdidasdemir.com"
@@ -149,7 +155,7 @@ footer:
       url: "https://www.linkedin.com/in/erdidasdemir/"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
-      url: https://twitter.com/erdi_dasdemir"
+      url: "https://twitter.com/erdi_dasdemir"
     - label: "Youtube"
       icon: "fab fa-fw fa-youtube"
       url: "https://www.youtube.com/channel/UCelz8jQ2TuGDsm5ZS6MtxJQ"
@@ -159,12 +165,6 @@ footer:
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       url: "https://instagram.com/erdidasdemirr"
-    - label: "GitLab"
-      icon: "fab fa-fw fa-gitlab"
-      # url:
-    - label: "Bitbucket"
-      icon: "fab fa-fw fa-bitbucket"
-      # url:
 
 
 

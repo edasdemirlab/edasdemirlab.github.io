@@ -2,9 +2,17 @@
 title: Projects
 permalink: /projects/
 layout: single
+author_profile: true
 # classes: wide
 ---
 
+## Research projects
 
-This page is under construction and will be available in very soon.
-{% include nav_list nav="projects" %}
+- **Optimization of Response and Surveillance in Forest Firefighting Using Operations Research Approaches** (TÜBİTAK 3501, 2025-2028). I am the principal investigator.
+- **UAV routing and scheduling.** Multi-objective route planning, information collection missions and firefighting with UAV fleets. See my [publications](/personal/#journal-publications).
+
+## Teaching
+
+- Course pages: see [Courses](/courses/).
+
+More projects are coming soon.

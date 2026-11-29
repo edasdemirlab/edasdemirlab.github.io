@@ -6,4 +6,4 @@ author_profile: true
 
 ---
 
-Stayed tune for more posts.
+Stay tuned for more posts.

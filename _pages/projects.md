@@ -27,4 +27,4 @@ The code and data of my papers are on GitHub:
 - [emu414-gurobi-tutorial](https://github.com/edasdemirlab/emu414-gurobi-tutorial) and [emu679-gurobi-tutorial](https://github.com/edasdemirlab/emu679-gurobi-tutorial): Gurobi with Python.
 - Course pages: see [Courses](/courses/).
 
-More projects and build notes are coming soon.
+More projects are coming soon.

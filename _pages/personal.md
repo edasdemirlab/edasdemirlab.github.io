@@ -159,7 +159,7 @@ Veri analitiği, matematiksel optimizasyon, çok amaçlı optimizasyon, evrimsel
 -	BNB Danışmanlık Ltd. Şti., Cyber Park, Bilkent, Ankara, Türkiye, İş Geliştirme Mühendisi, Ekim 2012 - Ağustos 2013.
 
 ## Görev Aldığı Araştırma Projeleri
-1.	TÜBİTAK 3501, "Orman Yangınlarıyla Mücadelede Müdahale ve Gözetimin Yöneylem Araştırması Yaklaşımlarıyla Optimizasyonu" (Kasım 2025 - Kasım 2028), Proje No: 125R171, Proje Yürütücüsü: Erdi Dasdemir.
+1.	TÜBİTAK 3501, "Yöneylem Araştırması Yaklaşımlarıyla Orman Yangınlarıyla Mücadelede Müdahale ve Gözetleme Optimizasyonu" (Kasım 2025 - Kasım 2028), Proje No: 125R171, Proje Yürütücüsü: Erdi Dasdemir.
 2.	TÜBİTAK 2219, Yurt Dışı Doktora Sonrası Araştırma Burs Programı (Ekim 2022 - Ekim 2023), Proje No: 1059B192201022, Proje Yöneticisi: Erdi Dasdemir.
 3.	YÖK YUDAB, Öncelikli Alanlarda Doktora Eğitimi Yapan Araştırmacılar İçin Yurt Dışı Doktora Sırası Araştırma Programı (Şubat 2019 - Aralık 2019), Proje Yöneticisi: Erdi Dasdemir.
 4.	Bi-Objective UAV Route Planning in Continuous Space (Ekim 2015 - Mart 2017), Air Force Office of Scientific Research, Air Force Material Command, USAF, Proje No: FA9550-16-1-0005, Proje Yöneticisi: Prof. Dr. Murat Köksalan, Araştırmacılar: Erdi Dasdemir, Dr. Diclehan Tezcaner Öztürk, Hannan Tureci.

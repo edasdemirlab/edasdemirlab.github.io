@@ -8,6 +8,8 @@ author_profile: true
 
 Matematiği, kod yazmayı ve gerçek problemleri seven meraklı öğrencilerle tanışmaktan her zaman mutluluk duyarız.
 
+**Şu anda hem yüksek lisans hem doktora öğrencisi kabul ediyorum.**
+
 ## Kimler için uygun
 - Endüstri mühendisliği, matematik, bilgisayar mühendisliği, istatistik veya yakın bir alanda lisans derecen var.
 - Gerçek problemleri modellemeyi ve kod yazmayı (Python veya R) seviyorsun.

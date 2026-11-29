@@ -8,6 +8,8 @@ author_profile: true
 
 We are always happy to meet curious students who like math, coding and real problems.
 
+**I am currently accepting both MS and PhD students.**
+
 ## Who fits
 - You have a degree in industrial engineering, mathematics, computer science, statistics or a related field.
 - You like modeling real problems and writing code (Python or R).

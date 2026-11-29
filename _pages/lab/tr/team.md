@@ -19,7 +19,7 @@ author_profile: true
 ## Mezunlar
 | Yıl | Ad | Derece | Tez | Şu an |
 |---|---|---|---|---|
-{% for a in site.data.lab.alumni %}| {{ a.year }} | {{ a.name }} | {{ a.degree }} | {{ a.thesis }} | {{ a.now }} |
+{% for a in site.data.lab.alumni %}| {{ a.year }} | {{ a.name }} | {{ a.degree }} | {{ a.thesis_tr }} | {{ a.now }} |
 {% endfor %}
 {% endif %}
 

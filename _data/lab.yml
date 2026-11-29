@@ -52,7 +52,19 @@ current:
     link: ""
 
 # Alumni: name, degree, year, thesis title, now (where they work), optional link
-alumni: []
+alumni:
+  - name: "Mehmet Demir"
+    degree: "MS"
+    year: 2025
+    thesis: "Demand prediction and resource allocation optimization based on online behavioral data in natural disasters: An application to the 2023 Kahramanmaraş earthquakes"
+    thesis_tr: "Doğal afetlerde çevrimiçi davranış verilerine dayalı ihtiyaç tahmini ve kaynak tahsis optimizasyonu: 2023 Kahramanmaraş depremleri uygulaması"
+    now: ""
+  - name: "Aycan Pirinç"   # Erdi calls her Aycan Tekin; confirm which name to show
+    degree: "MS"
+    year: 2024
+    thesis: "Digital maturity assessment: A multi-criteria model and case application"
+    thesis_tr: "Dijital olgunluk değerlendirmesi: Çok kriterli bir model ve örnek uygulama"
+    now: ""
 
 # Open thesis topics
 topics: []

@@ -39,8 +39,7 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 
 ## Work Experience
 -	Hacettepe University, Industrial Engineering Department, Ankara/Turkey, Assistant Professor, April 2022 - ongoing.
--	Algopoly (Turkey), Consultant, market-aware prediction, 2026 - ongoing.
--	Carvana (US) & Algopoly (Turkey), Project Turkey, Optimization Consultant, November 2021 - June 2026.
+-	Algopoly (Turkey), Optimization Consultant, November 2021 - ongoing.
 -	University of Southampton, School of Mathematical Sciences, Southampton/UK, Visiting Faculty, June 2024 - October 2024.
 -	University at Buffalo (SUNY), Department of Industrial and Systems Engineering, Buffalo/New York/US, Visiting Faculty, October 2022 - October 2023.
 -	University at Buffalo (SUNY), Department of Industrial and Systems Engineering, Buffalo/New York/US, Visiting Researcher, Supervisor: Professor Rajan Batta, February 2019 - January 2020.
@@ -150,8 +149,7 @@ Veri analitiği, matematiksel optimizasyon, çok amaçlı optimizasyon, evrimsel
 
 ## İş Tecrübesi
 -	Hacettepe Üniversitesi, Endüstri Mühendisliği Bölümü, Ankara, Türkiye, Dr. Öğretim Üyesi, Nisan 2022 - devam.
--	Algopoly (Türkiye), Danışman, piyasa farkındalıklı tahmin (market-aware prediction), 2026 - devam.
--	Carvana (ABD) & Algopoly (Türkiye), Türkiye Projesi, Optimizasyon Danışmanı, Kasım 2021 - Haziran 2026.
+-	Algopoly (Türkiye), Optimizasyon Danışmanı, Kasım 2021 - devam.
 -	Southampton Üniversitesi, Matematik Bilimleri Okulu, Southampton, İngiltere, Misafir Öğretim Üyesi, Haziran 2024 - Ekim 2024.
 -	Buffalo Üniversitesi (SUNY), Endüstri ve Sistem Mühendisliği Bölümü, New York, ABD, Misafir Öğretim Üyesi, Ekim 2022 - Ekim 2023.
 -	Buffalo Üniversitesi (SUNY), Endüstri ve Sistem Mühendisliği Bölümü, New York, ABD, Ziyaretçi Araştırmacı, Danışman: Prof. Dr. Rajan Batta, Şubat 2019 - Ocak 2020.

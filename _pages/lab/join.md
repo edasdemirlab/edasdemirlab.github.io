@@ -1,14 +1,11 @@
 ---
-title: "Join us"
+title: "Join the Research Group"
 permalink: /lab/join/
-layout: single
-author_profile: true
+translation: /tr/lab/katil/
 ---
-<p style="text-align:right"><a href="/tr/lab/katil/">Türkçe</a> · <a href="/lab/">Lab home</a></p>
+<p class="lead-p">The Dasdemir Research Group is always happy to meet curious students who like math, coding and real problems.</p>
 
-We are always happy to meet curious students who like math, coding and real problems.
-
-**I am currently accepting both MS and PhD students.**
+<div class="notice--primary"><b>I am currently accepting both MS and PhD students.</b></div>
 
 ## Who fits
 - You have a degree in industrial engineering, mathematics, computer science, statistics or a related field.

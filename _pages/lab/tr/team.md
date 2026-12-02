@@ -1,26 +1,21 @@
 ---
-title: "Ekip"
+title: "Araştırma Grubu Ekibi"
 permalink: /tr/lab/ekip/
-layout: single
-author_profile: true
+translation: /lab/team/
 ---
-{% include lab_style.html %}
-<p style="text-align:right"><a href="/lab/team/">English</a> · <a href="/tr/lab/">Laboratuvar</a></p>
 
 ## Yürütücü
-**Dr. Öğr. Üyesi Erdi Daşdemir**, Endüstri Mühendisliği. [Hakkımda](/personal/).
+<div class="pi-row">
+  <img src="/assets/images/erdifoto/ed-vesika3.jpg" alt="Erdi Daşdemir">
+  <p><b>Dr. Öğr. Üyesi Erdi Daşdemir</b>, Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü. <a href="/personal/">Hakkımda</a>.</p>
+</div>
 
 ## Öğrenciler
-<div class="lab-grid">
-{% for p in site.data.lab.current %}{% include lab_card.html p=p tr=true %}{% endfor %}
-</div>
+{% include lab_sections.html section="team" tr=true %}
 
 {% if site.data.lab.alumni.size > 0 %}
 ## Mezunlar
-| Yıl | Ad | Derece | Tez | Şu an |
-|---|---|---|---|---|
-{% for a in site.data.lab.alumni %}| {{ a.year }} | {{ a.name }} | {{ a.degree }} | {{ a.thesis_tr }} | {{ a.now }} |
-{% endfor %}
+{% include lab_sections.html section="theses" tr=true %}
 {% endif %}
 
-Katılmak ister misiniz? [Bize katıl](/tr/lab/katil/) sayfasına bakın.
+{% include lab_sections.html section="cta" tr=true %}

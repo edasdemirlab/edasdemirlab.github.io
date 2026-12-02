@@ -1,4 +1,4 @@
-# Erdi Dasdemir's team in HORAL. Do not add emails or phone numbers.
+# Dasdemir Research Group (Daşdemir Araştırma Grubu), part of HORAL. Do not add emails or phone numbers.
 # photo: put a square image in /assets/images/lab/ and write its path. Empty = initials.
 current:
   - name: "Mustafa Erdem Bakır"
@@ -71,6 +71,12 @@ alumni:
     thesis: "Digital maturity assessment: A multi-criteria model and case application"
     thesis_tr: "Dijital olgunluk değerlendirmesi: Çok kriterli bir model ve örnek uygulama"
     now: ""
+
+# Funded projects of the group (counted on the group home page)
+projects:
+  - name: "Optimization of Response and Surveillance in Forest Firefighting Using Operations Research Approaches"
+    funder: "TÜBİTAK 3501"
+    years: "2025-2028"
 
 # Open thesis topics
 topics: []

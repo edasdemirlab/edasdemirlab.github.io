@@ -1,14 +1,11 @@
 ---
-title: "Bize katıl"
+title: "Araştırma Grubuna Katıl"
 permalink: /tr/lab/katil/
-layout: single
-author_profile: true
+translation: /lab/join/
 ---
-<p style="text-align:right"><a href="/lab/join/">English</a> · <a href="/tr/lab/">Laboratuvar</a></p>
+<p class="lead-p">Daşdemir Araştırma Grubu olarak matematiği, kod yazmayı ve gerçek problemleri seven meraklı öğrencilerle tanışmaktan her zaman mutluluk duyarız.</p>
 
-Matematiği, kod yazmayı ve gerçek problemleri seven meraklı öğrencilerle tanışmaktan her zaman mutluluk duyarız.
-
-**Şu anda hem yüksek lisans hem doktora öğrencisi kabul ediyorum.**
+<div class="notice--primary"><b>Şu anda hem yüksek lisans hem doktora öğrencisi kabul ediyorum.</b></div>
 
 ## Kimler için uygun
 - Endüstri mühendisliği, matematik, bilgisayar mühendisliği, istatistik veya yakın bir alanda lisans derecen var.

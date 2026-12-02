@@ -1,33 +1,33 @@
 ---
-title: "Hacettepe Operations Research and Analytics Lab (HORAL)"
+title: "Dasdemir Research Group"
 permalink: /lab/
-layout: single
-author_profile: true
+translation: /tr/lab/
+excerpt: "We build optimization and analytics methods for hard decisions under uncertainty: where to send vehicles, when to act, and how to balance several goals at once."
+header:
+  overlay_image: /assets/images/hero-group.svg
+  overlay_filter: "linear-gradient(90deg, rgba(10,53,64,.9) 0%, rgba(10,53,64,.55) 45%, rgba(10,53,64,0) 68%)"
+  kicker: "Hacettepe University · Department of Industrial Engineering · Ankara"
+  actions:
+    - label: "Join us"
+      url: /lab/join/
+      class: btn--light
+    - label: "Meet the team"
+      url: /lab/team/
 ---
-{% include lab_style.html %}
-<p style="text-align:right"><a href="/tr/lab/">Türkçe</a></p>
 
-We build optimization and analytics methods for hard decisions under uncertainty: where to send vehicles, when to act, and how to balance several goals at once. Our main applications are UAV routing, forest firefighting and industry problems.
+<p class="lead-p">The Dasdemir Research Group is the team of Dr. Erdi Daşdemir at the Department of Industrial Engineering, Hacettepe University, Ankara. Our main applications are UAV routing, forest firefighting and industry problems.</p>
 
-This page shows the team of Dr. Erdi Dasdemir in HORAL, at the Department of Industrial Engineering, Hacettepe University, Ankara.
+<p class="group-note">We are part of HORAL, the Hacettepe Operations Research and Analytics Lab.</p>
 
-{% assign phd = site.data.lab.current | where: "degree", "PhD" | size %}
-{% assign ms = site.data.lab.current | where: "degree", "MS" | size %}
-<div class="lab-numbers">
-  <div><b>{{ phd }}</b>PhD student</div>
-  <div><b>{{ ms }}</b>MS students</div>
-  <div><b>3</b>MS graduates</div>
-  <div><b>1</b>TÜBİTAK 3501 project</div>
-</div>
+{% include lab_sections.html section="stats" %}
 
-<a href="/lab/join/" class="btn btn--primary btn--large">Join us</a> <a href="/lab/team/" class="btn btn--inverse btn--large">Meet the team</a>
+<h2 class="section-title">Research themes <a href="/personal/#journal-publications">Publications &rarr;</a></h2>
+{% include lab_sections.html section="themes" %}
 
-## Research themes
-<div class="lab-themes">
-  <div class="lab-theme"><b>Multi-objective optimization</b><br>Exact methods and evolutionary algorithms that find good trade-offs between conflicting goals.</div>
-  <div class="lab-theme"><b>UAV routing and scheduling</b><br>Route and mission planning for unmanned aerial vehicles under risk and uncertainty.</div>
-  <div class="lab-theme"><b>Forest firefighting</b><br>Response and surveillance planning for wildfires. TÜBİTAK 3501 project, 2025-2028.</div>
-  <div class="lab-theme"><b>Analytics for industry</b><br>Prediction and optimization models built with industry partners.</div>
-</div>
+<h2 class="section-title">Team <a href="/lab/team/">Full team page &rarr;</a></h2>
+{% include lab_sections.html section="team" %}
 
-See our papers on the [publications list](/personal/#journal-publications).
+<h2 class="section-title">Recent MS theses</h2>
+{% include lab_sections.html section="theses" %}
+
+{% include lab_sections.html section="cta" %}

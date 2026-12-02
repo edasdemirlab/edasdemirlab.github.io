@@ -1,4 +1,5 @@
 ---
+locale: "tr-TR"
 title: "2010 Yazında Amerika'dan Yazdığım Mektup"
 layout: single
 classes: wide

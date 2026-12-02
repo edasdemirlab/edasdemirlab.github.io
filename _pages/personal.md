@@ -10,7 +10,7 @@ toc_sticky: "false"
 ---
 
 
-I am a Ph.D. in Operations Research and an Assistant Professor of Industrial Engineering at Hacettepe University. I worked as visiting faculty at the University at Buffalo (2019 and 2022-2023) and at the University of Southampton (2024). My research is on mathematical optimization, multi-objective optimization and evolutionary algorithms. My main application areas are routing and scheduling of manned and unmanned vehicles, forest firefighting and supply chain problems. I am the principal investigator of a TÜBİTAK 3501 project on optimization of response and surveillance in forest firefighting (2025-2028). Our paper in INFORMS Journal on Computing received the INFORMS Koopman Prize in 2024.
+I am a Ph.D. in Operations Research and an Assistant Professor of Industrial Engineering at Hacettepe University. I worked as visiting faculty at the University at Buffalo (2019 and 2022-2023) and at the University of Southampton (2024). My research is on mathematical optimization, multi-objective optimization and evolutionary algorithms. My main application areas are routing and scheduling of manned and unmanned vehicles, forest firefighting and supply chain problems. I am the principal investigator of a TÜBİTAK 3501 project on optimization of response and surveillance in forest firefighting (2025-2028). Our paper in INFORMS Journal on Computing received the INFORMS Koopman Prize in 2024. Our paper in the European Journal of Operational Research received the INFORMS MCDM Junior Researcher Best Paper Award in 2026.
 
 I also work with industry partners on practical optimization and data science problems.
 
@@ -48,15 +48,16 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 
 ## Funded Research Projects
 1.	TÜBİTAK 3501, "Optimization of Response and Surveillance in Forest Firefighting Using Operations Research Approaches" (November 2025 - November 2028), Award No: 125R171, Principal Investigator: Erdi Dasdemir.
-2.	TÜBİTAK 2219, International Postdoctoral Research Fellowship Program (October 2022 - October 2023), Award No: 1059B192201022, Principal Investigator: Erdi Dasdemir.
-3.	YÖK YUDAB, International Ph.D. Research Fellowship Program for Those Pursuing Doctoral Studies in Priority Areas (February 2019 - December 2019), Principal Investigator: Erdi Dasdemir.
-4.	Bi-Objective UAV Route Planning in Continuous Space (October 2015 - March 2017), Air Force Office of Scientific Research, Air Force Material Command, USAF, Award No: FA9550-16-1-0005, Principal Investigator: Prof. Dr. Murat Köksalan, Researchers: Erdi Dasdemir, Dr. Diclehan Tezcaner Öztürk, Hannan Tureci.
-5.	Minimizing the Financial Losses of Hacettepe University Hospitals: Improving Hospital Billing Process and Reducing Billing Errors, TÜBİTAK 2209-A Industry Integrated Project Support Program, Award No: 1919B011202200, Principal Investigator: Erdi Daşdemir, Researchers: Murat Atalay, Volkan Bilgin, Macit Mete Oğuz.
+2.	Hacettepe University BAP, Graduate Thesis Project, "Multi-Objective In-Plant Logistics Optimization in Multi-Product Manufacturing Facilities" (18 months), Principal Investigator: Erdi Dasdemir, Researcher: Assoc. Prof. Dr. Diclehan Tezcaner Öztürk.
+3.	TÜBİTAK 2219, International Postdoctoral Research Fellowship Program (October 2022 - October 2023), Award No: 1059B192201022, Principal Investigator: Erdi Dasdemir.
+4.	YÖK YUDAB, International Ph.D. Research Fellowship Program for Those Pursuing Doctoral Studies in Priority Areas (February 2019 - December 2019), Principal Investigator: Erdi Dasdemir.
+5.	Bi-Objective UAV Route Planning in Continuous Space (October 2015 - March 2017), Air Force Office of Scientific Research, Air Force Material Command, USAF, Award No: FA9550-16-1-0005, Principal Investigator: Prof. Dr. Murat Köksalan, Researchers: Erdi Dasdemir, Dr. Diclehan Tezcaner Öztürk, Hannan Tureci.
+6.	Minimizing the Financial Losses of Hacettepe University Hospitals: Improving Hospital Billing Process and Reducing Billing Errors, TÜBİTAK 2209-A Industry Integrated Project Support Program, Award No: 1919B011202200, Principal Investigator: Erdi Daşdemir, Researchers: Murat Atalay, Volkan Bilgin, Macit Mete Oğuz.
 
 ## Journal Publications
 1.	Dasdemir, E., Jose, E., Batta, R. (2026) "Scheduling and routing with degradation-triggered job arrivals: An application to forest firefighting with an unmanned aerial vehicle fleet", European Journal of Operational Research, 330(3): 715-732. [doi:10.1016/j.ejor.2025.09.019](https://doi.org/10.1016/j.ejor.2025.09.019)
 2.	Atalay, M., Dasdemir, E., Testik, M. C. (2025) "UAV Mission Planning: Routing and Target Neutralization in Hostile Environments", Military Operations Research, 30(3): 5-24. [doi:10.5711/1082598330305](https://doi.org/10.5711/1082598330305)
-3.	Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D. (2025) "Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm", European Journal of Operational Research, 322(3): 960-977. [doi:10.1016/j.ejor.2024.11.015](https://doi.org/10.1016/j.ejor.2024.11.015)
+3.	Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D. (2025) "Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm", European Journal of Operational Research, 322(3): 960-977. [doi:10.1016/j.ejor.2024.11.015](https://doi.org/10.1016/j.ejor.2024.11.015) **(INFORMS MCDM Junior Researcher Best Paper Award 2026)**
 4.	Dasdemir, E. (2024) "Mathematical Optimization in Innovation Productivity: A Framework and A Case Study on UAV Border Patrolling in Türkiye", Verimlilik Dergisi (Journal of Productivity), 58(2): 283-304. [doi:10.51551/verimlilik.1322882](https://doi.org/10.51551/verimlilik.1322882)
 5.	Akduran, Y., Dasdemir, E., Testik, M. C. (2023) "Bi-objective parameter setting problem of a genetic algorithm: an empirical study on traveling salesperson problem", Applied Intelligence, 53(22): 27148-27162. [doi:10.1007/s10489-023-04972-z](https://doi.org/10.1007/s10489-023-04972-z)
 6.	Moskal, M. D., Dasdemir, E., Batta, R. (2023) "Unmanned Aerial Vehicle Information Collection Missions with Uncertain Characteristics", INFORMS Journal on Computing, 35(1): 120-137. [doi:10.1287/ijoc.2022.1245](https://doi.org/10.1287/ijoc.2022.1245) **(INFORMS Koopman Prize 2024)**
@@ -104,6 +105,7 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
  - 1 Military OR
 
 ## Awards
+- INFORMS MCDM Junior Researcher Best Paper Award (2026), given by the INFORMS Section on Multiple Criteria Decision Making at the 2026 INFORMS Annual Meeting, San Francisco. Paper: "Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm" (with Murat Köksalan and Diclehan Tezcaner Öztürk), European Journal of Operational Research, 2025.
 - INFORMS Koopman Prize (2024), given by the INFORMS Military and Security Society for the best publication in military operations research in the previous year. Paper: "Unmanned Aerial Vehicle Information Collection Missions with Uncertain Characteristics" (with Michael D. Moskal II and Rajan Batta).
 - "OMEGA - The International Journal of Management Science" 2022 Best Reviewer Award.
 - TÜBİTAK 2219 Scholarship (2023)
@@ -158,10 +160,11 @@ Veri analitiği, matematiksel optimizasyon, çok amaçlı optimizasyon, evrimsel
 
 ## Görev Aldığı Araştırma Projeleri
 1.	TÜBİTAK 3501, "Yöneylem Araştırması Yaklaşımlarıyla Orman Yangınlarıyla Mücadelede Müdahale ve Gözetleme Optimizasyonu" (Kasım 2025 - Kasım 2028), Proje No: 125R171, Proje Yürütücüsü: Erdi Dasdemir.
-2.	TÜBİTAK 2219, Yurt Dışı Doktora Sonrası Araştırma Burs Programı (Ekim 2022 - Ekim 2023), Proje No: 1059B192201022, Proje Yöneticisi: Erdi Dasdemir.
-3.	YÖK YUDAB, Öncelikli Alanlarda Doktora Eğitimi Yapan Araştırmacılar İçin Yurt Dışı Doktora Sırası Araştırma Programı (Şubat 2019 - Aralık 2019), Proje Yöneticisi: Erdi Dasdemir.
-4.	Bi-Objective UAV Route Planning in Continuous Space (Ekim 2015 - Mart 2017), Air Force Office of Scientific Research, Air Force Material Command, USAF, Proje No: FA9550-16-1-0005, Proje Yöneticisi: Prof. Dr. Murat Köksalan, Araştırmacılar: Erdi Dasdemir, Dr. Diclehan Tezcaner Öztürk, Hannan Tureci.
-5.	Hacettepe Üniversitesi Hastaneleri Faturalandırma Sürecinin İyileştirilmesiyle Mali Kayıpların Azaltılması, TÜBİTAK 2209-A Sanayi Entegre Proje Destek Programı, Başvuru No: 1919B011202200, Proje Yürütücüsü: Erdi Daşdemir, Araştırmacılar: Murat Atalay, Volkan Bilgin, Macit Mete Oğuz.
+2.	Hacettepe Üniversitesi BAP, Lisansüstü Tez Projesi, "Çok Ürünlü Üretim Tesislerinde Çok Amaçlı İç Lojistik Optimizasyonu" (18 ay), Proje Yürütücüsü: Erdi Daşdemir, Araştırmacı: Doç. Dr. Diclehan Tezcaner Öztürk.
+3.	TÜBİTAK 2219, Yurt Dışı Doktora Sonrası Araştırma Burs Programı (Ekim 2022 - Ekim 2023), Proje No: 1059B192201022, Proje Yöneticisi: Erdi Dasdemir.
+4.	YÖK YUDAB, Öncelikli Alanlarda Doktora Eğitimi Yapan Araştırmacılar İçin Yurt Dışı Doktora Sırası Araştırma Programı (Şubat 2019 - Aralık 2019), Proje Yöneticisi: Erdi Dasdemir.
+5.	Bi-Objective UAV Route Planning in Continuous Space (Ekim 2015 - Mart 2017), Air Force Office of Scientific Research, Air Force Material Command, USAF, Proje No: FA9550-16-1-0005, Proje Yöneticisi: Prof. Dr. Murat Köksalan, Araştırmacılar: Erdi Dasdemir, Dr. Diclehan Tezcaner Öztürk, Hannan Tureci.
+6.	Hacettepe Üniversitesi Hastaneleri Faturalandırma Sürecinin İyileştirilmesiyle Mali Kayıpların Azaltılması, TÜBİTAK 2209-A Sanayi Entegre Proje Destek Programı, Başvuru No: 1919B011202200, Proje Yürütücüsü: Erdi Daşdemir, Araştırmacılar: Murat Atalay, Volkan Bilgin, Macit Mete Oğuz.
 
 ## Yayınlar
 Dergi yayınlarının tam listesi ve DOI bağlantıları yukarıdaki [Journal Publications](#journal-publications) bölümündedir. Ulusal yayın:
@@ -192,6 +195,7 @@ Konferans listesinin tamamı yukarıdaki [Conferences](#conferences) bölümünd
  - 1 Military OR
 
 ## Ödüller
+- INFORMS MCDM Genç Araştırmacı En İyi Makale Ödülü (2026). INFORMS Çok Kriterli Karar Verme Bölümü tarafından 2026 INFORMS Yıllık Toplantısı'nda (San Francisco) verildi. Makale: "Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm" (Murat Köksalan ve Diclehan Tezcaner Öztürk ile), European Journal of Operational Research, 2025.
 - INFORMS Koopman Ödülü (2024). INFORMS Askeri ve Güvenlik Topluluğu tarafından bir önceki yılın en iyi askeri yöneylem araştırması yayınına verilir. Makale: "Unmanned Aerial Vehicle Information Collection Missions with Uncertain Characteristics" (Michael D. Moskal II ve Rajan Batta ile).
 - "OMEGA - The International Journal of Management Science" dergisi 2022 "Best Reviewer Award" (yılın hakemi ödülü).
 - TÜBİTAK 2219 Bursu (2023)

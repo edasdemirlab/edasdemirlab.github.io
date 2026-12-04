@@ -61,6 +61,8 @@ current:
     link: ""
   - name: "Yarkın Özkütük"
     degree: "BSc"
+    role: "TÜBİTAK 3501 scholar"
+    role_tr: "TÜBİTAK 3501 bursiyeri"
     start: ""
     topic: "A time-expanded network flow model for fire evacuation routing in large buildings"
     topic_tr: "Büyük binalarda yangın tahliyesi rotalaması için zaman genişletilmiş ağ akış modeli"

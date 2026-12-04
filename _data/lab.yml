@@ -50,15 +50,6 @@ current:
     topic_tr: ""
     photo: ""
     link: ""
-  - name: "Mert Ali Yiğit"
-    degree: "BSc"
-    role: "TÜBİTAK 3501 scholar"
-    role_tr: "TÜBİTAK 3501 bursiyeri"
-    start: ""
-    topic: "Maximal covering location for wildfire surveillance: simulation and optimization"
-    topic_tr: "Orman yangını gözetlemesi için maksimum kapsama yer seçimi: simülasyon ve optimizasyon"
-    photo: ""
-    link: ""
   - name: "Yarkın Özkütük"
     degree: "BSc"
     role: "TÜBİTAK 3501 scholar"
@@ -100,7 +91,11 @@ coadvised: []
 #    topic_tr: ""
 
 # BSc (senior / graduation) projects supervised. Newest first.
-bsc: []
+bsc:
+  - year: ""
+    students: "Mert Ali Yiğit"
+    title: "Maximal covering location for wildfire surveillance: simulation and optimization. Worked 6 months as a TÜBİTAK 3501 scholar. Paper under review (major revision) at International Transactions in Operational Research."
+    title_tr: "Orman yangını gözetlemesi için maksimum kapsama yer seçimi: simülasyon ve optimizasyon. 6 ay TÜBİTAK 3501 bursiyeri olarak çalıştı. Makalesi International Transactions in Operational Research dergisinde değerlendirmede (majör revizyon)."
 #  - year: 2026
 #    students: "Name Surname, Name Surname"
 #    title: ""

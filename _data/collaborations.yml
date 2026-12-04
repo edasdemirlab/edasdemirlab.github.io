@@ -45,5 +45,14 @@
   show: false
 - partner: "Simulation Meets Optimization project (Philipp, František, Juha)"
   show: false
-- partner: "Bahar (Bilkent University)"
-  show: false
+- partner: "Bilkent University, Department of Industrial Engineering; Karlsruhe Institute of Technology (KIT)"
+  partner_tr: "Bilkent Üniversitesi, Endüstri Mühendisliği Bölümü; Karlsruhe Teknoloji Enstitüsü (KIT)"
+  country: "Türkiye, Germany"
+  country_tr: "Türkiye, Almanya"
+  people: "Bahar Y. Kara, Selin Doğan, Stefan Nickel"
+  status: "active"
+  years: ""
+  items:
+    - type: paper
+      text: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Working paper."
+      text_tr: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Çalışma makalesi."

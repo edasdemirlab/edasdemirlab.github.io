@@ -10,7 +10,7 @@
   <div class="collab">
     <div class="collab__head">
       <h3>{% if include.tr %}{{ c.partner_tr | default: c.partner }}{% else %}{{ c.partner }}{% endif %}</h3>
-      <span class="collab__meta">{% if include.tr %}{{ c.country_tr | default: c.country }}{% else %}{{ c.country }}{% endif %} · {% if include.tr %}{{ c.years | replace: "today", "günümüz" }}{% else %}{{ c.years }}{% endif %}</span>
+      <span class="collab__meta">{% if include.tr %}{{ c.country_tr | default: c.country }}{% else %}{{ c.country }}{% endif %}{% if c.years != "" %} · {% endif %}{% if include.tr %}{{ c.years | replace: "today", "günümüz" }}{% else %}{{ c.years }}{% endif %}</span>
     </div>
     {% if c.people %}<p class="collab__people">{{ c.people }}</p>{% endif %}
     <ul class="collab__items">

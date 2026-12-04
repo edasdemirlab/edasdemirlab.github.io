@@ -1,4 +1,4 @@
-# main links
+# main links (masthead). titleTR / urlTR are used on Turkish pages.
 main:
   - title: "Home"
     titleTR: "Ana Sayfa"
@@ -7,12 +7,17 @@ main:
     titleTR: "Hakkımda"
     description: "More about me"
     url: /personal/
-  - title: "Lab"
-    titleTR: "Laboratuvar"
+  - title: "Research Group"
+    titleTR: "Araştırma Grubu"
     url: /lab/
+    urlTR: /tr/lab/
   - title: "Projects"
     titleTR: "Projeler"
     url: /projects/
+  - title: "Collaborations"
+    titleTR: "İşbirlikleri"
+    url: /collaborations/
+    urlTR: /tr/isbirlikleri/
   - title: "Courses"
     titleTR: "Dersler"
     url: /courses/
@@ -23,3 +28,27 @@ main:
 courses:
   - title: EMU430- Data Analytics
     url: /emu430-data-analytics/
+
+# sidebar of the research group pages
+lab:
+  - title: "Research Group"
+    children:
+      - title: "Group home"
+        url: /lab/
+      - title: "Team"
+        url: /lab/team/
+      - title: "Join us"
+        url: /lab/join/
+  - title: "Araştırma Grubu"
+    children:
+      - title: "Ana sayfa"
+        url: /tr/lab/
+      - title: "Ekip"
+        url: /tr/lab/ekip/
+      - title: "Bize katıl"
+        url: /tr/lab/katil/
+
+# breadcrumb labels for page paths (pages that are not posts)
+crumbs:
+  "/lab/": "Research Group"
+  "/tr/lab/": "Araştırma Grubu"

@@ -1,0 +1,58 @@
+# Collaborations shown on /collaborations/ and /tr/isbirlikleri/.
+# status: "active" or "past". Each "items" entry has a type: visit, paper, project, talk.
+# Only add confirmed facts. Entries with show: false are kept here but hidden.
+- partner: "University at Buffalo (SUNY), Department of Industrial and Systems Engineering"
+  partner_tr: "Buffalo Üniversitesi (SUNY), Endüstri ve Sistem Mühendisliği Bölümü"
+  country: "USA"
+  country_tr: "ABD"
+  people: "Prof. Rajan Batta, Esther Jose"
+  status: "active"
+  years: "2019 - today"
+  items:
+    - type: visit
+      text: "Visiting researcher with Prof. Rajan Batta, February 2019 - January 2020 (YÖK YUDAB)."
+      text_tr: "Prof. Dr. Rajan Batta ile ziyaretçi araştırmacı, Şubat 2019 - Ocak 2020 (YÖK YUDAB)."
+    - type: visit
+      text: "Visiting faculty, October 2022 - October 2023 (TÜBİTAK 2219)."
+      text_tr: "Misafir öğretim üyesi, Ekim 2022 - Ekim 2023 (TÜBİTAK 2219)."
+    - type: paper
+      text: "Dasdemir, Jose, Batta (2026). Scheduling and routing with degradation-triggered job arrivals: An application to forest firefighting with an unmanned aerial vehicle fleet. European Journal of Operational Research."
+      link: "https://doi.org/10.1016/j.ejor.2025.09.019"
+    - type: paper
+      text: "Moskal, Dasdemir, Batta (2023). Unmanned Aerial Vehicle Information Collection Missions with Uncertain Characteristics. INFORMS Journal on Computing. INFORMS Koopman Prize 2024."
+      link: "https://doi.org/10.1287/ijoc.2022.1245"
+    - type: paper
+      text: "Dasdemir, Batta, Köksalan, Tezcaner Öztürk (2022). UAV Routing for Reconnaissance Mission: A Multi-Objective Orienteering Problem with Time-Dependent Prizes and Multiple Connections. Computers & Operations Research."
+      link: "https://doi.org/10.1016/j.cor.2022.105882"
+    - type: talk
+      text: "Joint talks at INFORMS 2019, CORS 2023, OR66 2024 and YAEM 2024."
+      text_tr: "INFORMS 2019, CORS 2023, OR66 2024 ve YAEM 2024'te ortak sunumlar."
+
+- partner: "University of Southampton, School of Mathematical Sciences"
+  partner_tr: "Southampton Üniversitesi, Matematik Bilimleri Okulu"
+  country: "UK"
+  country_tr: "İngiltere"
+  people: "Dr. Bismark Singh"
+  status: "active"
+  years: "2024 - today"
+  items:
+    - type: visit
+      text: "Visiting faculty, June 2024 - October 2024."
+      text_tr: "Misafir öğretim üyesi, Haziran 2024 - Ekim 2024."
+
+# Waiting for details from Erdi (hidden until filled):
+- partner: "Banu Lokman"
+  show: false
+- partner: "Simulation Meets Optimization project (Philipp, František, Juha)"
+  show: false
+- partner: "Bilkent University, Department of Industrial Engineering; Karlsruhe Institute of Technology (KIT)"
+  partner_tr: "Bilkent Üniversitesi, Endüstri Mühendisliği Bölümü; Karlsruhe Teknoloji Enstitüsü (KIT)"
+  country: "Türkiye, Germany"
+  country_tr: "Türkiye, Almanya"
+  people: "Bahar Y. Kara, Selin Doğan, Stefan Nickel"
+  status: "active"
+  years: ""
+  items:
+    - type: paper
+      text: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Working paper."
+      text_tr: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Çalışma makalesi."

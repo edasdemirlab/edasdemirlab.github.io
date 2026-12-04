@@ -1,0 +1,96 @@
+{% comment %}
+  Blocks of the research group pages. Numbers come from _data/lab.yml.
+  Params: section (stats | themes | team | theses | coadvised | bsc | cta), tr (true on Turkish pages).
+{% endcomment %}
+{% assign lab = site.data.lab %}
+{% case include.section %}
+
+{% when "stats" %}
+{% assign n_phd = lab.current | where: "degree", "PhD" | size %}
+{% assign n_ms = lab.current | where: "degree", "MS" | size %}
+{% assign n_grad = lab.alumni | where: "degree", "MS" | size %}
+{% assign n_proj = lab.projects | where: "funder", "TÜBİTAK 3501" | size %}
+<div class="stats">
+  <div class="stat"><b>{{ n_phd }}</b><span>{% if include.tr %}doktora öğrencisi{% else %}PhD student{% if n_phd != 1 %}s{% endif %}{% endif %}</span></div>
+  <div class="stat"><b>{{ n_ms }}</b><span>{% if include.tr %}yüksek lisans öğrencisi{% else %}MS student{% if n_ms != 1 %}s{% endif %}{% endif %}</span></div>
+  <div class="stat"><b>{{ n_grad }}</b><span>{% if include.tr %}yüksek lisans mezunu{% else %}MS graduate{% if n_grad != 1 %}s{% endif %}{% endif %}</span></div>
+  <div class="stat"><b>{{ n_proj }}</b><span>{% if include.tr %}TÜBİTAK 3501 projesi{% else %}TÜBİTAK 3501 project{% if n_proj != 1 %}s{% endif %}{% endif %}</span></div>
+</div>
+
+{% when "themes" %}
+<div class="themes">
+  <div class="theme">
+    <div class="theme__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 3v17h17"/><circle cx="7" cy="7" r="1.4" fill="currentColor"/><circle cx="10" cy="12" r="1.4" fill="currentColor"/><circle cx="14" cy="15" r="1.4" fill="currentColor"/><circle cx="19" cy="16.5" r="1.4" fill="currentColor"/></svg></div>
+    {% if include.tr %}
+    <div><h3>Çok amaçlı optimizasyon</h3><p>Çelişen amaçlar arasında iyi dengeyi bulan kesin yöntemler ve evrimsel algoritmalar.</p></div>
+    {% else %}
+    <div><h3>Multi-objective optimization</h3><p>Exact methods and evolutionary algorithms that find good trade-offs between conflicting goals.</p></div>
+    {% endif %}
+  </div>
+  <div class="theme">
+    <div class="theme__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19l5-7 5 3 6-10"/><circle cx="4" cy="19" r="1.8" fill="currentColor"/><circle cx="9" cy="12" r="1.8"/><circle cx="14" cy="15" r="1.8"/><path d="M17 5h3v3"/></svg></div>
+    {% if include.tr %}
+    <div><h3>İHA rotalama ve çizelgeleme</h3><p>Risk ve belirsizlik altında insansız hava aracı rota ve görev planlama.</p></div>
+    {% else %}
+    <div><h3>UAV routing and scheduling</h3><p>Route and mission planning for unmanned aerial vehicles under risk and uncertainty.</p></div>
+    {% endif %}
+  </div>
+  <div class="theme theme--fire">
+    <div class="theme__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.2 1.2-3.6 2.3-4.6.3 1.6 1 2.6 2 3 0-3 .2-5.6.7-8.4z"/></svg></div>
+    {% if include.tr %}
+    <div><h3>Orman yangınıyla mücadele</h3><p>Orman yangınlarında müdahale ve gözetleme planlaması.</p><span class="theme__proj">TÜBİTAK 3501 · 2025-2028</span></div>
+    {% else %}
+    <div><h3>Forest firefighting</h3><p>Response and surveillance planning for wildfires.</p><span class="theme__proj">TÜBİTAK 3501 · 2025-2028</span></div>
+    {% endif %}
+  </div>
+  <div class="theme">
+    <div class="theme__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="12" width="3.5" height="8" rx="1"/><rect x="10.25" y="7" width="3.5" height="13" rx="1"/><rect x="16.5" y="3.5" width="3.5" height="16.5" rx="1"/></svg></div>
+    {% if include.tr %}
+    <div><h3>Sanayi için analitik</h3><p>Sanayi ortaklarıyla geliştirilen tahmin ve optimizasyon modelleri.</p></div>
+    {% else %}
+    <div><h3>Analytics for industry</h3><p>Prediction and optimization models built with industry partners.</p></div>
+    {% endif %}
+  </div>
+</div>
+
+{% when "team" %}
+<div class="people">
+  <div class="person person--pi">
+    <img class="person__photo" src="{{ site.author.avatar | relative_url }}" alt="Erdi Daşdemir">
+    <b><a href="{{ '/personal/' | relative_url }}">Erdi Daşdemir</a></b>
+    <span class="deg deg--phd">{% if include.tr %}Yürütücü{% else %}PI{% endif %}</span>
+  </div>
+  {% for p in lab.current %}{% include lab_card.html p=p tr=include.tr %}{% endfor %}
+</div>
+
+{% when "theses" %}
+<ul class="theses">
+  {% for a in lab.alumni %}
+  <li><span class="yr">{{ a.year }}</span><div><b>{{ a.name }}</b> <span class="deg">{% if include.tr %}{% if a.degree == "PhD" %}Doktora{% else %}Yüksek lisans{% endif %}{% else %}{{ a.degree }}{% endif %}</span><span class="theses__title">{% if include.tr %}{{ a.thesis_tr }}{% else %}{{ a.thesis }}{% endif %}</span></div></li>
+  {% endfor %}
+</ul>
+
+{% when "coadvised" %}
+<div class="people">
+  {% for p in lab.coadvised %}{% include lab_card.html p=p tr=include.tr %}{% endfor %}
+</div>
+
+{% when "bsc" %}
+<ul class="theses">
+  {% for b in lab.bsc %}
+  <li><span class="yr">{{ b.year }}</span><div><b>{{ b.students }}</b> <span class="deg">BSc</span><span class="theses__title">{% if include.tr %}{{ b.title_tr | default: b.title }}{% else %}{{ b.title }}{% endif %}{% if b.partner and b.partner != "" %} ({{ b.partner }}){% endif %}</span></div></li>
+  {% endfor %}
+</ul>
+
+{% when "cta" %}
+<div class="notice--cta">
+  {% if include.tr %}
+  <div><h3>Yüksek lisans ve doktora öğrencisi kabul ediyoruz</h3><p>Matematiği, kod yazmayı ve gerçek problemleri seviyor musun? Hacettepe Üniversitesi Fen Bilimleri Enstitüsü'ne başvur, sonra özgeçmişini ve ilgilendiğin araştırma alanını bana yaz.</p></div>
+  <a class="btn btn--light" href="{{ '/tr/lab/katil/' | relative_url }}">Nasıl başvurulur &rarr;</a>
+  {% else %}
+  <div><h3>Now accepting MS and PhD students</h3><p>Do you like math, coding and real problems? Apply to the Graduate School of Science and Engineering of Hacettepe University, then write to me with your CV and the theme that interests you.</p></div>
+  <a class="btn btn--light" href="{{ '/lab/join/' | relative_url }}">How to apply &rarr;</a>
+  {% endif %}
+</div>
+
+{% endcase %}

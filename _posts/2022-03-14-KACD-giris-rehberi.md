@@ -1,4 +1,6 @@
 ---
+translation: /tutorials/MOOC-introductory-guide/
+locale: "tr-TR"
 title: "Kitlesel Açık Çevrimiçi Ders (KAÇD): Başlangıç Rehberi"
 layout: single
 classes: wide

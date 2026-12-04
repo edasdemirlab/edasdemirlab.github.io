@@ -1,4 +1,5 @@
 ---
+locale: "tr-TR"
 title: "Amerika'da araba almak"
 layout: single
 classes: wide

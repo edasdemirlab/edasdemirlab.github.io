@@ -1,15 +1,19 @@
+{% comment %}
+  One team member card: photo or initials, name, degree and research topic.
+  Params: p (an entry of site.data.lab.current or .coadvised), tr (true on Turkish pages).
+{% endcomment %}
 {% assign p = include.p %}
-<div class="lab-card">
+<div class="person">
   {% if p.photo and p.photo != "" %}
-  <img class="lab-card__photo" src="{{ p.photo | relative_url }}" alt="{{ p.name }}">
+  <img class="person__photo" src="{{ p.photo | relative_url }}" alt="{{ p.name }}">
   {% else %}
   {% assign parts = p.name | split: " " %}
-  <div class="lab-card__initials">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>
+  <div class="person__initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>
   {% endif %}
-  <div class="lab-card__body">
-    <strong>{% if p.link and p.link != "" %}<a href="{{ p.link }}" target="_blank">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</strong><br>
-    <span class="lab-card__degree">{% if p.degree == "PhD" %}{% if include.tr %}Doktora{% else %}PhD student{% endif %}{% else %}{% if include.tr %}Yüksek lisans{% else %}MS student{% endif %}{% endif %}{% if p.start and p.start != "" %}, {{ p.start }}{% endif %}</span><br>
-    {% if include.tr %}{% assign t = p.topic_tr %}{% else %}{% assign t = p.topic %}{% endif %}
-    {% if t and t != "" %}<span class="lab-card__topic">{{ t }}</span>{% endif %}
-  </div>
+  <b>{% if p.link and p.link != "" %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</b>
+  <span class="deg{% if p.degree == 'PhD' %} deg--phd{% endif %}">{% if include.tr %}{% case p.degree %}{% when "PhD" %}Doktora{% when "BSc" %}Lisans{% else %}Yüksek lisans{% endcase %}{% else %}{{ p.degree }}{% endif %}</span>
+  {% if p.role and p.role != "" %}<span class="person__note">{% if include.tr %}{{ p.role_tr | default: p.role }}{% else %}{{ p.role }}{% endif %}</span>{% endif %}
+  {% if include.tr %}{% assign t = p.topic_tr | default: p.topic %}{% else %}{% assign t = p.topic %}{% endif %}
+  {% if t and t != "" %}<span class="person__topic">{{ t }}</span>{% endif %}
+  {% if p.advisor and p.advisor != "" %}<span class="person__note">{% if include.tr %}Danışman: {{ p.advisor }}{% else %}Main advisor: {{ p.advisor }}{% endif %}{% if p.status and p.status != "ongoing" %} · {% if include.tr %}Mezun {% else %}Graduated {% endif %}{{ p.status }}{% endif %}</span>{% endif %}
 </div>

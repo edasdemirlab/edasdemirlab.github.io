@@ -1,4 +1,5 @@
 {% capture logo_path %}{{ site.logo }}{% endcapture %}
+{% assign page_lang = page.locale | default: site.locale | slice: 0,2 %}
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
@@ -8,18 +9,38 @@
           <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
         {% endunless %}
         <a class="site-title" href="{{ '/' | relative_url }}">
-          {{ site.masthead_title | default: site.title }}
-          {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle }}</span>{% endif %}
+          <span class="site-title__mark" aria-hidden="true">ED</span>{{ site.masthead_title | default: site.title }}
         </a>
         <ul class="visible-links">
           {%- for link in site.data.navigation.main -%}
+            {%- if page_lang == "tr" -%}
+              {%- assign link_title = link.titleTR | default: link.title -%}
+              {%- assign link_url = link.urlTR | default: link.url -%}
+            {%- else -%}
+              {%- assign link_title = link.title -%}
+              {%- assign link_url = link.url -%}
+            {%- endif -%}
+            {%- assign is_active = false -%}
+            {%- if link.url == "/" -%}
+              {%- if page.url == "/" -%}{%- assign is_active = true -%}{%- endif -%}
+            {%- elsif page.url contains link.url or link.urlTR and page.url contains link.urlTR -%}
+              {%- assign is_active = true -%}
+            {%- endif -%}
             <li class="masthead__menu-item">
-              <a href="{{ link.url | relative_url }}"{% if link.description %} title="{{ link.description }}"{% endif %}>{{link.title}} <span class="brxsmall"></span> <span class="masthead__menu-item-tr">{{link.titleTR}}</span></a>
-
-              <!-- <span style="font-size:80%;">{{link.titleTR}}</span> <a href="{{ link.url | relative_url }}"{% if link.description %} title="{{ link.description }}"{% endif %} style="font-size:60%; text-align:center;">{{link.titleTR}}</a>--->
+              <a href="{{ link_url | relative_url }}"{% if is_active %} class="active" aria-current="page"{% endif %}{% if link.description %} title="{{ link.description }}"{% endif %}>{{ link_title }}</a>
             </li>
           {%- endfor -%}
         </ul>
+        {% if page.translation %}
+        {% comment %} Language switch. It has the site-logo class so that the greedy nav script counts its width. {% endcomment %}
+        <div class="site-logo lang-switch" aria-label="Language">
+          {% if page_lang == "tr" %}
+          <a href="{{ page.translation | relative_url }}" hreflang="en" lang="en">EN</a><span class="is-current" lang="tr">TR</span>
+          {% else %}
+          <span class="is-current" lang="en">EN</span><a href="{{ page.translation | relative_url }}" hreflang="tr" lang="tr">TR</a>
+          {% endif %}
+        </div>
+        {% endif %}
         {% if site.search == true %}
         <button class="search__toggle" type="button">
           <span class="visually-hidden">{{ site.data.ui-text[site.locale].search_label | default: "Toggle search" }}</span>
@@ -35,5 +56,3 @@
     </div>
   </div>
 </div>
-
-<a style href="#"></a>

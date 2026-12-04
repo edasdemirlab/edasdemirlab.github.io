@@ -1,0 +1,26 @@
+{% comment %} Collaboration cards from _data/collaborations.yml. Params: tr (true on Turkish pages). {% endcomment %}
+{% assign statuses = "active,past" | split: "," %}
+{% for st in statuses %}
+{% assign group = site.data.collaborations | where: "status", st %}
+{% assign shown = group | where_exp: "c", "c.show != false" %}
+{% if shown.size > 0 %}
+<h2>{% if include.tr %}{% if st == "active" %}Devam eden işbirlikleri{% else %}Geçmiş işbirlikleri{% endif %}{% else %}{% if st == "active" %}Active collaborations{% else %}Past collaborations{% endif %}{% endif %}</h2>
+<div class="collabs">
+{% for c in shown %}
+  <div class="collab">
+    <div class="collab__head">
+      <h3>{% if include.tr %}{{ c.partner_tr | default: c.partner }}{% else %}{{ c.partner }}{% endif %}</h3>
+      <span class="collab__meta">{% if include.tr %}{{ c.country_tr | default: c.country }}{% else %}{{ c.country }}{% endif %}{% if c.years != "" %} · {% endif %}{% if include.tr %}{{ c.years | replace: "today", "günümüz" }}{% else %}{{ c.years }}{% endif %}</span>
+    </div>
+    {% if c.people %}<p class="collab__people">{{ c.people }}</p>{% endif %}
+    <ul class="collab__items">
+    {% for it in c.items %}
+      <li><span class="collab__type collab__type--{{ it.type }}">{% if include.tr %}{% case it.type %}{% when "visit" %}Ziyaret{% when "paper" %}Makale{% when "project" %}Proje{% else %}Sunum{% endcase %}{% else %}{% case it.type %}{% when "visit" %}Visit{% when "paper" %}Paper{% when "project" %}Project{% else %}Talks{% endcase %}{% endif %}</span>
+      <span>{% if include.tr %}{{ it.text_tr | default: it.text }}{% else %}{{ it.text }}{% endif %}{% if it.link %} <a href="{{ it.link }}">DOI</a>{% endif %}</span></li>
+    {% endfor %}
+    </ul>
+  </div>
+{% endfor %}
+</div>
+{% endif %}
+{% endfor %}

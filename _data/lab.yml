@@ -50,6 +50,15 @@ current:
     topic_tr: ""
     photo: ""
     link: ""
+  - name: "Mert Ali Yiğit"
+    degree: "BSc"
+    role: "TÜBİTAK 3501 scholar"
+    role_tr: "TÜBİTAK 3501 bursiyeri"
+    start: ""
+    topic: "Maximal covering location for wildfire surveillance: simulation and optimization"
+    topic_tr: "Orman yangını gözetlemesi için maksimum kapsama yer seçimi: simülasyon ve optimizasyon"
+    photo: ""
+    link: ""
 
 # Alumni: name, degree, year, thesis title, now (where they work), optional link
 alumni:

@@ -59,6 +59,13 @@ current:
     topic_tr: "Orman yangını gözetlemesi için maksimum kapsama yer seçimi: simülasyon ve optimizasyon"
     photo: ""
     link: ""
+  - name: "Yarkın Özkütük"
+    degree: "BSc"
+    start: ""
+    topic: "A time-expanded network flow model for fire evacuation routing in large buildings"
+    topic_tr: "Büyük binalarda yangın tahliyesi rotalaması için zaman genişletilmiş ağ akış modeli"
+    photo: ""
+    link: ""
 
 # Alumni: name, degree, year, thesis title, now (where they work), optional link
 alumni:

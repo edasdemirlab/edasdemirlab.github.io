@@ -18,4 +18,14 @@ translation: /lab/team/
 {% include lab_sections.html section="theses" tr=true %}
 {% endif %}
 
+{% if site.data.lab.coadvised.size > 0 %}
+## Ortak danışmanlık yaptığım öğrenciler
+{% include lab_sections.html section="coadvised" tr=true %}
+{% endif %}
+
+{% if site.data.lab.bsc.size > 0 %}
+## Lisans bitirme projeleri
+{% include lab_sections.html section="bsc" tr=true %}
+{% endif %}
+
 {% include lab_sections.html section="cta" tr=true %}

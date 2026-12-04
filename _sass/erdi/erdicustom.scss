@@ -1149,6 +1149,19 @@ a {
   object-fit: cover;
 }
 
+.person__topic,
+.person__note {
+  display: block;
+  margin-top: 0.45em;
+  color: $muted-text-color;
+  font-size: 0.74rem;
+  line-height: 1.4;
+}
+
+.person__note {
+  font-style: italic;
+}
+
 .person--pi {
   border-color: $primary-color;
   background: $ed-soft;
@@ -1319,4 +1332,79 @@ a {
   a:hover .nav__sub-title {
     color: $link-color-hover;
   }
+}
+
+
+// Collaborations page
+.collabs {
+  display: grid;
+  gap: 1em;
+  margin-bottom: 1.5em;
+}
+
+.collab {
+  padding: 1.1em 1.2em;
+  border: 1px solid $border-color;
+  border-radius: 10px;
+
+  h3 {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+}
+
+.collab__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.3em 1em;
+}
+
+.collab__meta {
+  color: $muted-text-color;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.collab__people {
+  margin: 0.3em 0 0.6em;
+  color: $primary-color;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.collab__items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: 4.6em minmax(0, 1fr);
+    gap: 0.7em;
+    margin: 0;
+    padding: 0.45em 0;
+    border-top: 1px solid $border-color;
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+}
+
+.collab__type {
+  align-self: start;
+  padding: 0.1em 0.4em;
+  border-radius: 4px;
+  background: $ed-soft2;
+  color: $primary-color;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.collab__type--paper {
+  background: $primary-color;
+  color: #fff;
 }

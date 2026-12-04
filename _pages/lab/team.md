@@ -18,4 +18,14 @@ translation: /tr/lab/ekip/
 {% include lab_sections.html section="theses" %}
 {% endif %}
 
+{% if site.data.lab.coadvised.size > 0 %}
+## Co-advised students
+{% include lab_sections.html section="coadvised" %}
+{% endif %}
+
+{% if site.data.lab.bsc.size > 0 %}
+## BSc projects
+{% include lab_sections.html section="bsc" %}
+{% endif %}
+
 {% include lab_sections.html section="cta" %}

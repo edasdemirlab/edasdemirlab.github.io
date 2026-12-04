@@ -1,6 +1,6 @@
 {% comment %}
   Blocks of the research group pages. Numbers come from _data/lab.yml.
-  Params: section (stats | themes | team | theses | cta), tr (true on Turkish pages).
+  Params: section (stats | themes | team | theses | coadvised | bsc | cta), tr (true on Turkish pages).
 {% endcomment %}
 {% assign lab = site.data.lab %}
 {% case include.section %}
@@ -67,6 +67,18 @@
 <ul class="theses">
   {% for a in lab.alumni %}
   <li><span class="yr">{{ a.year }}</span><div><b>{{ a.name }}</b> <span class="deg">{% if include.tr %}{% if a.degree == "PhD" %}Doktora{% else %}Yüksek lisans{% endif %}{% else %}{{ a.degree }}{% endif %}</span><span class="theses__title">{% if include.tr %}{{ a.thesis_tr }}{% else %}{{ a.thesis }}{% endif %}</span></div></li>
+  {% endfor %}
+</ul>
+
+{% when "coadvised" %}
+<div class="people">
+  {% for p in lab.coadvised %}{% include lab_card.html p=p tr=include.tr %}{% endfor %}
+</div>
+
+{% when "bsc" %}
+<ul class="theses">
+  {% for b in lab.bsc %}
+  <li><span class="yr">{{ b.year }}</span><div><b>{{ b.students }}</b> <span class="deg">BSc</span><span class="theses__title">{% if include.tr %}{{ b.title_tr | default: b.title }}{% else %}{{ b.title }}{% endif %}{% if b.partner and b.partner != "" %} ({{ b.partner }}){% endif %}</span></div></li>
   {% endfor %}
 </ul>
 

@@ -14,6 +14,10 @@ main:
   - title: "Projects"
     titleTR: "Projeler"
     url: /projects/
+  - title: "Collaborations"
+    titleTR: "İşbirlikleri"
+    url: /collaborations/
+    urlTR: /tr/isbirlikleri/
   - title: "Courses"
     titleTR: "Dersler"
     url: /courses/

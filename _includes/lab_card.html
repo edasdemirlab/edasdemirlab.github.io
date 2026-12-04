@@ -1,6 +1,6 @@
 {% comment %}
-  One team member card: photo or initials, name and degree only.
-  Params: p (an entry of site.data.lab.current), tr (true on Turkish pages).
+  One team member card: photo or initials, name, degree and research topic.
+  Params: p (an entry of site.data.lab.current or .coadvised), tr (true on Turkish pages).
 {% endcomment %}
 {% assign p = include.p %}
 <div class="person">
@@ -12,4 +12,7 @@
   {% endif %}
   <b>{% if p.link and p.link != "" %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</b>
   <span class="deg{% if p.degree == 'PhD' %} deg--phd{% endif %}">{% if include.tr %}{% if p.degree == "PhD" %}Doktora{% else %}Yüksek lisans{% endif %}{% else %}{{ p.degree }}{% endif %}</span>
+  {% if include.tr %}{% assign t = p.topic_tr | default: p.topic %}{% else %}{% assign t = p.topic %}{% endif %}
+  {% if t and t != "" %}<span class="person__topic">{{ t }}</span>{% endif %}
+  {% if p.advisor and p.advisor != "" %}<span class="person__note">{% if include.tr %}Danışman: {{ p.advisor }}{% else %}Main advisor: {{ p.advisor }}{% endif %}{% if p.status and p.status != "ongoing" %} · {% if include.tr %}Mezun {% else %}Graduated {% endif %}{{ p.status }}{% endif %}</span>{% endif %}
 </div>

@@ -39,8 +39,8 @@ current:
   - name: "Murat Seçmen"
     degree: "MS"
     start: ""
-    topic: ""
-    topic_tr: ""
+    topic: "Multi-objective in-plant logistics optimization in multi-product manufacturing facilities"
+    topic_tr: "Çok ürünlü üretim tesislerinde çok amaçlı iç lojistik optimizasyonu"
     photo: ""
     link: ""
   - name: "Mert Yıldız"
@@ -71,6 +71,23 @@ alumni:
     thesis: "Digital maturity assessment: A multi-criteria model and case application"
     thesis_tr: "Dijital olgunluk değerlendirmesi: Çok kriterli bir model ve örnek uygulama"
     now: ""
+
+# Co-advised students (Erdi is co-advisor). Same fields as current, plus advisor (main advisor) and status ("ongoing" or a graduation year).
+coadvised: []
+#  - name: ""
+#    degree: "MS"
+#    advisor: ""
+#    status: "ongoing"
+#    topic: ""
+#    topic_tr: ""
+
+# BSc (senior / graduation) projects supervised. Newest first.
+bsc: []
+#  - year: 2026
+#    students: "Name Surname, Name Surname"
+#    title: ""
+#    title_tr: ""
+#    partner: ""   # company or partner, optional
 
 # Funded projects of the group (counted on the group home page)
 projects:

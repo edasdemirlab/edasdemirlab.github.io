@@ -39,3 +39,23 @@
   flex: 1;
   margin: 0 10px; /* Adjust the margin as needed */
 }
+
+/* Talk details (abstract + photos) on the CV page */
+details.talk {
+  margin: 0.3em 0 0.6em;
+  font-size: 0.85em;
+  summary {
+    cursor: pointer;
+    color: $primary-color;
+    font-weight: 600;
+  }
+  p { margin: 0.5em 0; text-align: left; }
+}
+.talk__photos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.4em;
+  margin: 0.5em 0;
+  @media (max-width: 600px) { grid-template-columns: repeat(2, 1fr); }
+  img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; }
+}

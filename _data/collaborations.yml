@@ -136,7 +136,9 @@
   partner_tr: "Simulation Meets Optimization: Üretim ve Hizmet Sistemlerinde Veriye Dayalı Karar Desteği (Erasmus+ Karma Yoğun Program, BIP)"
   country: "Germany, Czechia, Finland, Türkiye"
   country_tr: "Almanya, Çekya, Finlandiya, Türkiye"
-  badge: "Erasmus+ BIP"
+  badge: "Blended Intensive Programme"
+  badge_tr: "Karma Yoğun Program"
+  badge_logo: /assets/images/collab/erasmus-plus.png
   partners:
     - flag: tr
       institution: "Hacettepe University"

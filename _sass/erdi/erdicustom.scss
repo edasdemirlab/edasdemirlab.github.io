@@ -1622,3 +1622,7 @@ a.bip__partner {
 }
 .collab { scroll-margin-top: 80px; }
 .collab:target { box-shadow: 0 0 0 2px $primary-color; }
+
+.bip__brand { display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.bip__logo { height: 34px; width: auto; display: block; }
+.bip__badge--sub { background: $ed-soft !important; color: #003399 !important; font-weight: 600; }

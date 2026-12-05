@@ -70,29 +70,43 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 12.	Dasdemir, E., Weiss, C., Testik, M., Knoth, S. (2016) "Evaluation of Phase I Analysis Scenarios on Phase II Performance of Control Charts for Autocorrelated Observations", Quality Engineering, 28(3): 293-304. [doi:10.1080/08982112.2015.1104540](https://doi.org/10.1080/08982112.2015.1104540)
 
 ## Conferences
-1.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Multi-objective UAV Routing", YAEM 2025, Ankara, Türkiye, 25-27 June 2025.
-2.	Dasdemir, E., Batta, R., Jose, E. "Aerial Forest Firefighting: Scheduling and Routing Under Fire Spread Conditions", YAEM 2024, Trabzon, Türkiye, 02-04 October 2024.
-3.	Dasdemir, E., Batta, R., Jose, E. "Scheduling and Routing for Aerial Firefighting under Degradation-Triggered Fire Spread", OR 66 Annual Conference, Bangor, UK, 10-12 September 2024.
-4.	Dasdemir, E., Batta, R., Jose, E. "Routing and Scheduling with Degradation-Triggered Job Arrivals: An Application to Aerial Forest Firefighting with a UAV Fleet", CORS 2023, Montreal, Canada, 29-31 May 2023.
-5.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Multi-objective Routing of UAVs in Continuous Terrain", YAEM 2021, Online, 04-07 July 2021.
-6.	Dasdemir, E., Batta, R., Köksalan, M., Tezcaner Öztürk, D. "UAV Routing to Maximize Information Gain in a Monitored Environment with Time and Radar Restrictions", INFORMS Annual Meeting 2019, Seattle, Washington, USA, 13-16 November 2019.
-7.	Dasdemir, E., Tezcaner Ozturk, D., Koksalan, M. "A Preference-Based Multi-Objective Evolutionary Algorithm Based Solution Approach to Bi and Three-Objective UAV Route Planning Problems in Continuous Space", 25th International Conference on Multiple Criteria Decision Making, Istanbul, Turkey, 16-21 June 2019.
-8.	Dasdemir, E., Batta, R., Tezcaner Öztürk, D., Koksalan, M. "Multi-objective Routing of UAVs", YAEM 2019, Ankara, Turkey, 12-14 June 2019.
-9.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Unmanned Air Vehicle Routing with Soft Time Windows", YAEM 2018, Eskisehir, Turkey, 26-29 June 2018.
-10.	Dasdemir, E., Testik, M. C., Testik, O. M., Tuncer Sakar, C. "A Multi-Objective Evolutionary Algorithm Approach to Employee Bus Transportation Problem", ICATCES'18, Safranbolu, Turkey, 11-13 May 2018.
-11.	Dasdemir, E., Tezcaner Ozturk, D., Koksalan, M. "A Preference-Based Evolutionary Algorithm and Implementation on UAV Route Planning in Continuous Space", MCDM 2017, Ottawa, Canada, 9-14 July 2017.
-12.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "An Evolutionary Algorithm for Multi-Objective UAV Routing", YAEM 2017, Istanbul, Turkey, 5-7 July 2017.
-13.	Dasdemir, E., Tezcaner Öztürk, D., Köksalan, M. "A Preference-Based Evolutionary Algorithm for Bi-Objective UAV Route Planning in Continuous Space", INFORMS Annual Meeting 2016, Nashville, Tennessee, USA, 13-16 November 2016.
-14.	Dasdemir, E., Tezcaner Öztürk, D., Köksalan, M. "A Preference-Based Multi-objective Evolutionary Algorithm for Bi-Objective UAV Route Planning in Continuous Space", Poster Presentation, 12th MCDA/M Summer School 2016, Recife, Pernambuco, Brazil, 18-29 July 2016.
-15.	Dasdemir, E., Weiss, C., Testik, M., Knoth, S. "Phase I Analysis of Autocorrelated Time Series Data", European Network for Business and Industrial Statistics (ENBIS) 14 Conference, Linz/Austria, 21-25 September 2014.
-16.	Aydın, O., Shaygan, A., Dasdemir, E. "A Cause and Effect Diagram and AHP Based Methodology for Selection of Quality Improvement Projects", European Network for Business and Industrial Statistics (ENBIS) 14 Conference, Linz/Austria, 21-25 September 2014.
-17.	Sonmez, V., Dasdemir, E., Testik, M., Aydin, O. "A Simulation Based Decision Support Tool for Hospital Bed Capacity Planning", Proceedings of Global Conference on Healthcare Systems Engineering (GCHSE) 2014, Istanbul/Turkey, 5-8 August 2014.
-18.	Dasdemir, E., Oguz, M., Atalay, M., Bilgin, V., Testik, M., Soydan, G. "Improving Hospital Billing Processes for Reducing Costs of Billing Errors", European Network for Business and Industrial Statistics (ENBIS) 13 Conference, Ankara/Turkey, 15-19 September 2013.
+1.	Dasdemir, E., Singh, B. "Optimization of Aerial Wildfire Suppression under Uncertain Fire Spread", invited talk, 24th Conference of the International Federation of Operational Research Societies (IFORS 2026), Vienna, Austria, 12-17 July 2026.
+	<details class="talk"><summary>Abstract and photos</summary>
+	<p>We study aerial wildfire initial attack as a two-stage stochastic routing and scheduling problem under uncertain fire spread. Aerial vehicles are assigned and routed to emerging ignitions whose growth and propagation depend on stochastic environmental conditions and intervention timing. The objective is to maximize preserved value through timely suppression. We develop an exact stochastic optimization model and a hybrid genetic algorithm with simulation-based fitness, plan-aware pruning, and greedy seeding. Results show the GA closely matches optimal solutions while running much faster.</p>
+	<div class="talk__photos"><a href="/assets/images/talks/ifors2026_talk.jpg"><img src="/assets/images/talks/ifors2026_talk.jpg" alt="Erdi Dasdemir presenting at IFORS 2026, University of Vienna" loading="lazy"></a><a href="/assets/images/talks/ifors2026_banner.jpg"><img src="/assets/images/talks/ifors2026_banner.jpg" alt="At the IFORS 2026 banner, University of Vienna main building" loading="lazy"></a><a href="/assets/images/talks/ifors2026_poster.jpg"><img src="/assets/images/talks/ifors2026_poster.jpg" alt="IFORS 2026 banner, 12-17 July 2026, Vienna" loading="lazy"></a><a href="/assets/images/talks/ifors2026_vienna.jpg"><img src="/assets/images/talks/ifors2026_vienna.jpg" alt="Schönbrunn Palace, Vienna, during IFORS 2026" loading="lazy"></a></div>
+	</details>
+2.	Dasdemir, E., Tezcaner Öztürk, D., Seçmen, M. "Multi-Objective Optimization of Intralogistics in Multi-Product Manufacturing Facilities", 24th Conference of the International Federation of Operational Research Societies (IFORS 2026), Vienna, Austria, 12-17 July 2026.
+	<details class="talk"><summary>Abstract</summary>
+	<p>We study a multi-objective intralogistics optimization problem arising in multi-product manufacturing facilities. The problem is to route transport vehicles so that parts are delivered between production stations in a timely and efficient manner, subject to vehicle capacity and route continuity constraints. The objectives are to minimize part delivery lead times and route durations simultaneously. We develop exact and heuristic solution approaches to address the problem and apply them to a real defense-industry case to identify efficient solutions.</p>
+	</details>
+3.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Multi-objective UAV Routing", YAEM 2025, Ankara, Türkiye, 25-27 June 2025.
+4.	Dasdemir, E., Batta, R., Jose, E. "Aerial Forest Firefighting: Scheduling and Routing Under Fire Spread Conditions", YAEM 2024, Trabzon, Türkiye, 02-04 October 2024.
+5.	Dasdemir, E., Batta, R., Jose, E. "Scheduling and Routing for Aerial Firefighting under Degradation-Triggered Fire Spread", OR 66 Annual Conference, Bangor, UK, 10-12 September 2024.
+6.	Dasdemir, E., Batta, R., Jose, E. "Routing and Scheduling with Degradation-Triggered Job Arrivals: An Application to Aerial Forest Firefighting with a UAV Fleet", CORS 2023, Montreal, Canada, 29-31 May 2023.
+7.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Multi-objective Routing of UAVs in Continuous Terrain", YAEM 2021, Online, 04-07 July 2021.
+8.	Dasdemir, E., Batta, R., Köksalan, M., Tezcaner Öztürk, D. "UAV Routing to Maximize Information Gain in a Monitored Environment with Time and Radar Restrictions", INFORMS Annual Meeting 2019, Seattle, Washington, USA, 13-16 November 2019.
+9.	Dasdemir, E., Tezcaner Ozturk, D., Koksalan, M. "A Preference-Based Multi-Objective Evolutionary Algorithm Based Solution Approach to Bi and Three-Objective UAV Route Planning Problems in Continuous Space", 25th International Conference on Multiple Criteria Decision Making, Istanbul, Turkey, 16-21 June 2019.
+10.	Dasdemir, E., Batta, R., Tezcaner Öztürk, D., Koksalan, M. "Multi-objective Routing of UAVs", YAEM 2019, Ankara, Turkey, 12-14 June 2019.
+11.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Unmanned Air Vehicle Routing with Soft Time Windows", YAEM 2018, Eskisehir, Turkey, 26-29 June 2018.
+12.	Dasdemir, E., Testik, M. C., Testik, O. M., Tuncer Sakar, C. "A Multi-Objective Evolutionary Algorithm Approach to Employee Bus Transportation Problem", ICATCES'18, Safranbolu, Turkey, 11-13 May 2018.
+13.	Dasdemir, E., Tezcaner Ozturk, D., Koksalan, M. "A Preference-Based Evolutionary Algorithm and Implementation on UAV Route Planning in Continuous Space", MCDM 2017, Ottawa, Canada, 9-14 July 2017.
+14.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "An Evolutionary Algorithm for Multi-Objective UAV Routing", YAEM 2017, Istanbul, Turkey, 5-7 July 2017.
+15.	Dasdemir, E., Tezcaner Öztürk, D., Köksalan, M. "A Preference-Based Evolutionary Algorithm for Bi-Objective UAV Route Planning in Continuous Space", INFORMS Annual Meeting 2016, Nashville, Tennessee, USA, 13-16 November 2016.
+16.	Dasdemir, E., Tezcaner Öztürk, D., Köksalan, M. "A Preference-Based Multi-objective Evolutionary Algorithm for Bi-Objective UAV Route Planning in Continuous Space", Poster Presentation, 12th MCDA/M Summer School 2016, Recife, Pernambuco, Brazil, 18-29 July 2016.
+17.	Dasdemir, E., Weiss, C., Testik, M., Knoth, S. "Phase I Analysis of Autocorrelated Time Series Data", European Network for Business and Industrial Statistics (ENBIS) 14 Conference, Linz/Austria, 21-25 September 2014.
+18.	Aydın, O., Shaygan, A., Dasdemir, E. "A Cause and Effect Diagram and AHP Based Methodology for Selection of Quality Improvement Projects", European Network for Business and Industrial Statistics (ENBIS) 14 Conference, Linz/Austria, 21-25 September 2014.
+19.	Sonmez, V., Dasdemir, E., Testik, M., Aydin, O. "A Simulation Based Decision Support Tool for Hospital Bed Capacity Planning", Proceedings of Global Conference on Healthcare Systems Engineering (GCHSE) 2014, Istanbul/Turkey, 5-8 August 2014.
+20.	Dasdemir, E., Oguz, M., Atalay, M., Bilgin, V., Testik, M., Soydan, G. "Improving Hospital Billing Processes for Reducing Costs of Billing Errors", European Network for Business and Industrial Statistics (ENBIS) 13 Conference, Ankara/Turkey, 15-19 September 2013.
 
 ## Teaching
 - Undergraduate: EMU430 Data Analytics, EMU415 Database Management Systems, EMU405-406 System Analysis and Design I-II.
 - Graduate: EMU679 Advanced Mathematical Modeling in Operations Research, EMU660 Decision Making with Analytics, MUY665 Business Analytics, MUY659 Production and Service Information Systems, MUY698 Term Project.
 - Supervision of graduate students: M.S. 3 completed and 8 ongoing. Ph.D. 1 ongoing.
+
+**Teaching abroad**
+- Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg/Germany, Erasmus+ BIP "Simulation Meets Optimization", physical week, 30 November - 4 December 2026.
+- Technical University of Liberec, Liberec/Czechia, Guest Lecturer, 1 week, May 2026.
+- Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg/Germany, Guest Lecturer, 1 week, November 2025.
 
 ## Referee - Peer Review
  - 4 OMEGA
@@ -187,6 +201,11 @@ Konferans listesinin tamamı yukarıdaki [Conferences](#conferences) bölümünd
 - Lisans: EMU430 Veri Analitiği, EMU415 Veri Tabanı Yönetim Sistemleri, EMU405-406 Sistem Analizi ve Tasarımı I-II.
 - Lisansüstü: EMU679 Yöneylem Araştırmasında İleri Matematiksel Modelleme, EMU660 Analitik ile Karar Verme, MUY665 İş Analitiği, MUY659 Üretim ve Hizmet Bilgi Sistemleri, MUY698 Dönem Projesi.
 - Lisansüstü tez danışmanlığı: Yüksek lisans 3 tamamlanan, 8 devam eden. Doktora 1 devam eden.
+
+**Yurt dışında verilen dersler**
+- Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Almanya, Erasmus+ BIP "Simulation Meets Optimization", yüz yüze hafta, 30 Kasım - 4 Aralık 2026.
+- Liberec Teknik Üniversitesi, Liberec, Çekya, Misafir Öğretim Üyesi, 1 hafta, Mayıs 2026.
+- Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Almanya, Misafir Öğretim Üyesi, 1 hafta, Kasım 2025.
 
 ## Dergi Hakemlikleri
  - 4 OMEGA

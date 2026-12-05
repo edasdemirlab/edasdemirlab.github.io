@@ -1947,3 +1947,8 @@ h1.page__title, .page__title { font-weight: 700 !important; }
 /* brand colour for green "success" buttons (CV download) */
 .btn--success { background-color: $primary-color !important; color: #fff !important; }
 .btn--success:hover { background-color: $ed-primary-dark !important; }
+.mh__search { flex: none; width: 46px; height: 46px; margin: 0; padding: 0; display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.35); border-radius: 11px; background: transparent; color: #fff; }
+.mh__search:hover { background: rgba(255,255,255,.1); }
+@media (max-width: 900px) { .mh__search { width: 42px; height: 42px; } }
+@media (max-width: 400px) { .mh__name { font-size: 18px; } .mh__top { gap: 8px; } }

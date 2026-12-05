@@ -34,6 +34,7 @@
       {% else %}<span class="is-current" lang="en">EN</span><a href="{{ page.translation | relative_url }}" hreflang="tr" lang="tr">TR</a>{% endif %}
     </div>
     {% endif %}
+    {% if site.search == true %}<button class="search__toggle mh__search" type="button"><span class="visually-hidden">{% if is_tr %}Sitede ara{% else %}Search the site{% endif %}</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>{% endif %}
     <a class="mh__cta" href="{{ join_url | relative_url }}">{% if is_tr %}Gruba katıl{% else %}Join the group{% endif %}</a>
     <button class="mh__burger" type="button" aria-controls="mh-drawer" aria-expanded="false"><span class="visually-hidden">{% if is_tr %}Menü{% else %}Menu{% endif %}</span><span class="mh__bars" aria-hidden="true"></span></button>
   </div>

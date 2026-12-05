@@ -40,6 +40,7 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 ## Work Experience
 -	Hacettepe University, Industrial Engineering Department, Ankara/Turkey, Assistant Professor, April 2022 - ongoing.
 -	Algopoly (Turkey), Optimization Consultant, November 2021 - ongoing.
+-	University of Portsmouth, Portsmouth/UK, Visiting Researcher (COST Action ROAR-NET Short-Term Scientific Mission, host: Dr. Banu Lokman), September 2026 (3 weeks).
 -	University of Southampton, School of Mathematical Sciences, Southampton/UK, Visiting Faculty, June 2024 - October 2024.
 -	University at Buffalo (SUNY), Department of Industrial and Systems Engineering, Buffalo/New York/US, Visiting Faculty, October 2022 - October 2023.
 -	University at Buffalo (SUNY), Department of Industrial and Systems Engineering, Buffalo/New York/US, Visiting Researcher, Supervisor: Professor Rajan Batta, February 2019 - January 2020.
@@ -112,6 +113,9 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 - YUDAB Scholarship (2019)
 - TÜBİTAK 2211 Scholarship (2015)
 
+## Research Networks
+- Working group member, COST Action CA22137 ROAR-NET (Randomised Optimisation Algorithms Research Network). [cost.eu/actions/CA22137](https://www.cost.eu/actions/CA22137/)
+
 ## Professional Certificates
 -	University of Michigan, Programming for Everybody (Python).
 -	University of Michigan, Python Data Structures.
@@ -152,6 +156,7 @@ Veri analitiği, matematiksel optimizasyon, çok amaçlı optimizasyon, evrimsel
 ## İş Tecrübesi
 -	Hacettepe Üniversitesi, Endüstri Mühendisliği Bölümü, Ankara, Türkiye, Dr. Öğretim Üyesi, Nisan 2022 - devam.
 -	Algopoly (Türkiye), Optimizasyon Danışmanı, Kasım 2021 - devam.
+-	Portsmouth Üniversitesi, Portsmouth, İngiltere, Ziyaretçi Araştırmacı (COST Action ROAR-NET Kısa Süreli Bilimsel Ziyaret, ev sahibi: Dr. Banu Lokman), Eylül 2026 (3 hafta).
 -	Southampton Üniversitesi, Matematik Bilimleri Okulu, Southampton, İngiltere, Misafir Öğretim Üyesi, Haziran 2024 - Ekim 2024.
 -	Buffalo Üniversitesi (SUNY), Endüstri ve Sistem Mühendisliği Bölümü, New York, ABD, Misafir Öğretim Üyesi, Ekim 2022 - Ekim 2023.
 -	Buffalo Üniversitesi (SUNY), Endüstri ve Sistem Mühendisliği Bölümü, New York, ABD, Ziyaretçi Araştırmacı, Danışman: Prof. Dr. Rajan Batta, Şubat 2019 - Ocak 2020.
@@ -201,6 +206,9 @@ Konferans listesinin tamamı yukarıdaki [Conferences](#conferences) bölümünd
 - TÜBİTAK 2219 Bursu (2023)
 - YUDAB Bursu (2019)
 - TÜBİTAK 2211 Bursu (2015)
+
+## Araştırma Ağları
+- Çalışma grubu üyesi, COST Action CA22137 ROAR-NET (Randomised Optimisation Algorithms Research Network). [cost.eu/actions/CA22137](https://www.cost.eu/actions/CA22137/)
 
 ## Profesyonel Sertifikalar
 -	University of Michigan, Programming for Everybody (Python).

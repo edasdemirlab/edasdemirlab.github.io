@@ -41,8 +41,17 @@
       text_tr: "Misafir öğretim üyesi, Haziran 2024 - Ekim 2024."
 
 # Waiting for details from Erdi (hidden until filled):
-- partner: "Banu Lokman"
-  show: false
+- partner: "University of Portsmouth"
+  partner_tr: "Portsmouth Üniversitesi"
+  country: "UK"
+  country_tr: "İngiltere"
+  people: "Dr. Banu Lokman"
+  status: "active"
+  years: "2026 - today"
+  items:
+    - type: visit
+      text: "COST Action Short-Term Scientific Mission, 3 weeks, September 2026. Topic: interpretable multi-objective optimization."
+      text_tr: "COST Action Kısa Süreli Bilimsel Ziyaret (STSM), 3 hafta, Eylül 2026. Konu: yorumlanabilir çok amaçlı optimizasyon."
 - partner: "Simulation Meets Optimization project (Philipp, František, Juha)"
   show: false
 - partner: "Bilkent University, Department of Industrial Engineering; Karlsruhe Institute of Technology (KIT)"

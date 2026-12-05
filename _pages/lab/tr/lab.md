@@ -12,7 +12,7 @@ header:
       url: /tr/lab/katil/
       class: btn--light
     - label: "Araştırmalarımız"
-      url: "#arastirma"
+      url: /tr/lab/arastirma/
 ---
 
 <p class="lead-p">Daşdemir Araştırma Grubu, Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü'nde Dr. Erdi Daşdemir'in ekibidir. Zor kararlar için matematiksel modeller ve algoritmalar geliştiriyoruz, sonra bunları gerçek sahada test ediyoruz.</p>
@@ -26,20 +26,17 @@ header:
 
 {% include lab_home.html section="proof" tr=true %}
 
-<h2 class="section-title" id="arastirma">Tüm araştırmalarımız <a href="/personal/#journal-publications">Özgeçmiş &rarr;</a></h2>
-<p class="section-sub">Projeler, makaleler ve öğrenci tezleri. Bir alan seçerek filtrele.</p>
-{% include lab_home.html section="research" tr=true %}
+<h2 class="section-title" id="arastirma">Araştırma alanları <a href="/tr/lab/arastirma/">Tüm araştırma &rarr;</a></h2>
+<p class="section-sub">Bir alan seç; projeleri, yayınları ve tezleri gör.</p>
+{% include lab_home.html section="areas" tr=true %}
 
 <h2 class="section-title">Ekip <a href="/tr/lab/ekip/">Tüm ekip &rarr;</a></h2>
 {% include lab_sections.html section="team" tr=true %}
 
+<h2 class="section-title">Son etkinlikler <a href="/tr/lab/etkinlikler/">Tüm etkinlikler ve ziyaretler &rarr;</a></h2>
+{% include events_timeline.html limit=4 tr=true %}
+
 <h2 class="section-title">Grupta hayat</h2>
 {% include lab_home.html section="life" tr=true %}
-
-<h2 class="section-title">Bizimle yolun</h2>
-{% include lab_home.html section="path" tr=true %}
-
-<h2 class="section-title">Sık sorulan sorular</h2>
-{% include lab_home.html section="faq" tr=true %}
 
 {% include lab_sections.html section="cta" tr=true %}

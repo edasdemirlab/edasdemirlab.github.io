@@ -22,7 +22,9 @@
   style="{% if page.header.overlay_color %}background-color: {{ page.header.overlay_color | default: 'transparent' }};{% endif %} {% if overlay_img_path %}background-image: {% if overlay_filter %}{{ overlay_filter }}, {% endif %}url('{{ overlay_img_path }}');{% endif %}"
 >
   {% if page.header.overlay_color or page.header.overlay_image %}
-    <div class="wrapper">
+    <div class="wrapper{% if page.header.photo %} hero--profile{% endif %}">
+      {% if page.header.photo %}<img class="hero__photo" src="{{ page.header.photo | relative_url }}" alt="{{ page.title | default: site.title }}">{% endif %}
+      {% if page.header.photo %}<div class="hero__text">{% endif %}
       {% if page.header.kicker %}<p class="hero__kicker">{{ page.header.kicker }}</p>{% endif %}
       <h1 id="page-title" class="page__title" itemprop="headline">
         {% if paginator and site.paginate_show_page_num %}
@@ -46,6 +48,13 @@
           <a href="{{ action.url | relative_url }}" class="btn {{ action.class | default: 'btn--light-outline' }} btn--large">{{ action.label | default: site.data.ui-text[site.locale].more_label | default: "Learn More" }}</a>
         {% endfor %}
         </p>
+      {% endif %}
+      {% if page.header.links %}
+        <div class="hero__links">{% for l in page.header.links %}<a href="{{ l.url | relative_url }}"{% if l.url contains "http" %} target="_blank" rel="noopener"{% endif %}><i class="{{ l.icon }}" aria-hidden="true"></i>{{ l.label }}</a>{% endfor %}</div>
+      {% endif %}
+      {% if page.header.photo %}</div>{% endif %}
+      {% if page.header.stats %}
+        <div class="hero__stats">{% for st in page.header.stats %}<a href="{{ st.url | relative_url }}"><b>{{ st.n }}</b><span>{{ st.label }}</span></a>{% endfor %}</div>
       {% endif %}
     </div>
   {% else %}

@@ -1,5 +1,5 @@
 ---
-title: "Research Group Team"
+title: "People"
 permalink: /lab/team/
 translation: /tr/lab/ekip/
 ---

@@ -30,19 +30,30 @@
   {% for p in lp.proof %}<div class="proof__item"><b>{{ p.big }}</b><span>{% if include.tr %}{{ p.label_tr }}{% else %}{{ p.label }}{% endif %}</span></div>{% endfor %}
 </div>
 
+{% when "areas" %}
+{% comment %} Research area cards. On the overview they link to the research page; on the research page they filter. {% endcomment %}
+<div class="areas">
+{% for t in rs.themes %}
+  <a class="area area--{{ t.key }}" href="{% if include.tr %}/tr/lab/arastirma/{% else %}/lab/research/{% endif %}?area={{ t.key }}#rx">
+    <b>{% if include.tr %}{{ t.name_tr }}{% else %}{{ t.name }}{% endif %}</b>
+    <span>{% if include.tr %}{{ t.text_tr }}{% else %}{{ t.text }}{% endif %}</span>
+    <em>{% if include.tr %}Çalışmaları gör{% else %}See the work{% endif %} &rarr;</em>
+  </a>
+{% endfor %}
+</div>
+
 {% when "research" %}
 <div class="rx" id="rx">
-  <div class="rx__filters" role="group" aria-label="{% if include.tr %}Alan seç{% else %}Filter by theme{% endif %}">
-    <button type="button" class="rx__f is-on" data-f="all">{% if include.tr %}Tümü{% else %}All{% endif %}</button>
-    {% for t in rs.themes %}<button type="button" class="rx__f rx__f--{{ t.key }}" data-f="{{ t.key }}">{% if include.tr %}{{ t.name_tr }}{% else %}{{ t.name }}{% endif %}</button>{% endfor %}
+  <div class="rx__areas" role="group" aria-label="{% if include.tr %}Alan seç{% else %}Filter by research area{% endif %}">
+    <button type="button" class="rx__card is-on" data-f="all"><b>{% if include.tr %}Tüm alanlar{% else %}All areas{% endif %}</b><span>{% if include.tr %}Her şeyi göster{% else %}Show everything{% endif %}</span></button>
+    {% for t in rs.themes %}<button type="button" class="rx__card rx__card--{{ t.key }}" data-f="{{ t.key }}"><b>{% if include.tr %}{{ t.name_tr }}{% else %}{{ t.name }}{% endif %}</b><span>{% if include.tr %}{{ t.text_tr }}{% else %}{{ t.text }}{% endif %}</span></button>{% endfor %}
   </div>
-  {% for t in rs.themes %}
-  <div class="rx__intro" data-t="{{ t.key }}" hidden>
-    <p>{% if include.tr %}{{ t.text_tr }}{% else %}{{ t.text }}{% endif %}</p>
+  <div class="rx__tabs" role="tablist">
+    <button type="button" role="tab" class="rx__tab is-on" data-tab="projects" aria-selected="true">{% if include.tr %}Projeler{% else %}Projects{% endif %} <span class="rx__n"></span></button>
+    <button type="button" role="tab" class="rx__tab" data-tab="papers" aria-selected="false">{% if include.tr %}Yayınlar{% else %}Publications{% endif %} <span class="rx__n"></span></button>
+    <button type="button" role="tab" class="rx__tab" data-tab="theses" aria-selected="false">{% if include.tr %}Tezler{% else %}Theses{% endif %} <span class="rx__n"></span></button>
   </div>
-  {% endfor %}
-
-  <h3 class="rx__h">{% if include.tr %}Projeler{% else %}Projects{% endif %}</h3>
+  <div class="rx__panel" data-tab="projects" id="projects">
   <ul class="rx__list">
   {% for x in rs.projects %}
     <li class="rx__item" data-themes="{{ x.themes | join: ' ' }}">
@@ -55,8 +66,8 @@
     </li>
   {% endfor %}
   </ul>
-
-  <h3 class="rx__h">{% if include.tr %}Makaleler{% else %}Papers{% endif %}</h3>
+  </div>
+  <div class="rx__panel" data-tab="papers" id="publications" hidden>
   <ul class="rx__list">
   {% for x in rs.papers %}
     <li class="rx__item" data-themes="{{ x.themes | join: ' ' }}">
@@ -70,8 +81,8 @@
     </li>
   {% endfor %}
   </ul>
-
-  <h3 class="rx__h">{% if include.tr %}Öğrenci tezleri ve projeleri{% else %}Student theses and projects{% endif %}</h3>
+  </div>
+  <div class="rx__panel" data-tab="theses" id="theses" hidden>
   <ul class="rx__list">
   {% for x in lab.current %}
     <li class="rx__item" data-themes="{{ x.themes | join: ' ' }}">
@@ -114,14 +125,19 @@
     </li>
   {% endfor %}
   </ul>
-  <p class="rx__empty" hidden>{% if include.tr %}Bu alanda kayıt yok.{% else %}No entries for this theme.{% endif %}</p>
+  </div>
+  <p class="rx__empty" hidden>{% if include.tr %}Bu alanda bu sekmede kayıt yok.{% else %}No entries for this area in this tab.{% endif %}</p>
 </div>
 <script>
-(function(){var r=document.getElementById('rx');if(!r)return;var bs=r.querySelectorAll('.rx__f');
-bs.forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;bs.forEach(function(x){x.classList.toggle('is-on',x===b)});
-r.querySelectorAll('.rx__intro').forEach(function(i){i.hidden=i.dataset.t!==f});
-r.querySelectorAll('.rx__list').forEach(function(l){var n=0;l.querySelectorAll('.rx__item').forEach(function(it){var on=f==='all'||(' '+it.dataset.themes+' ').indexOf(' '+f+' ')>=0;it.hidden=!on;if(on)n++});l.hidden=!n;l.previousElementSibling.hidden=!n;});
-});});})();
+(function(){var r=document.getElementById('rx');if(!r)return;var cards=r.querySelectorAll('.rx__card'),tabs=r.querySelectorAll('.rx__tab'),panels=r.querySelectorAll('.rx__panel'),f='all',tab='projects';
+function run(){var shown=0;cards.forEach(function(c){c.classList.toggle('is-on',c.dataset.f===f)});
+panels.forEach(function(p){var n=0;p.querySelectorAll('.rx__item').forEach(function(it){var on=f==='all'||(' '+it.dataset.themes+' ').indexOf(' '+f+' ')>=0;it.hidden=!on;if(on)n++});
+var t=r.querySelector('.rx__tab[data-tab="'+p.dataset.tab+'"]');t.querySelector('.rx__n').textContent=n;p.hidden=p.dataset.tab!==tab;if(p.dataset.tab===tab)shown=n;});
+tabs.forEach(function(t){var on=t.dataset.tab===tab;t.classList.toggle('is-on',on);t.setAttribute('aria-selected',on)});r.querySelector('.rx__empty').hidden=shown>0;}
+cards.forEach(function(c){c.addEventListener('click',function(){f=c.dataset.f;run()})});
+tabs.forEach(function(t){t.addEventListener('click',function(){tab=t.dataset.tab;run()})});
+var q=(location.search.match(/[?&]area=([a-z]+)/)||[])[1];if(q&&r.querySelector('.rx__card[data-f="'+q+'"]'))f=q;
+var h=location.hash.replace('#','');if(h==='publications')tab='papers';if(h==='theses')tab='theses';run();})();
 </script>
 
 {% when "life" %}

@@ -3,7 +3,8 @@ title: "İşbirlikleri"
 permalink: /tr/isbirlikleri/
 translation: /collaborations/
 layout: single
-author_profile: true
+author_profile: false
+classes: wide
 locale: tr-TR
 ---
 

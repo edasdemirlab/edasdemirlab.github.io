@@ -1,5 +1,5 @@
 ---
-title: "Araştırma Grubu Ekibi"
+title: "Ekip"
 permalink: /tr/lab/ekip/
 translation: /lab/team/
 ---

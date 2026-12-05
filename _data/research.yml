@@ -106,12 +106,6 @@ papers:
     themes: [industry]
 
 projects:
-  - years: "2025-2028"
-    title: "Optimization of Response and Surveillance in Forest Firefighting Using Operations Research Approaches"
-    title_tr: "Yöneylem Araştırması Yaklaşımları ile Orman Yangınlarıyla Mücadelede Müdahale ve Gözetlemenin Optimizasyonu"
-    funder: "TÜBİTAK 3501"
-    role: "PI"
-    themes: [fire, uav]
   - years: "2026-2029"
     title: "Simulation Meets Optimization: Data-Informed Decision Support in Production and Service Systems"
     title_tr: "Simulation Meets Optimization: Üretim ve Hizmet Sistemlerinde Veriye Dayalı Karar Desteği"
@@ -119,6 +113,12 @@ projects:
     role: "Coordinator"
     role_tr: "Koordinatör"
     themes: [industry]
+  - years: "2025-2028"
+    title: "Optimization of Response and Surveillance in Forest Firefighting Using Operations Research Approaches"
+    title_tr: "Yöneylem Araştırması Yaklaşımları ile Orman Yangınlarıyla Mücadelede Müdahale ve Gözetlemenin Optimizasyonu"
+    funder: "TÜBİTAK 3501"
+    role: "PI"
+    themes: [fire, uav]
   - years: "2022-2023"
     title: "Postdoctoral research at University at Buffalo (SUNY)"
     title_tr: "Buffalo Üniversitesi'nde (SUNY) doktora sonrası araştırma"

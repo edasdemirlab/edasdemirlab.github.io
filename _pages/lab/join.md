@@ -1,5 +1,5 @@
 ---
-title: "Join the Research Group"
+title: "Join us"
 permalink: /lab/join/
 translation: /tr/lab/katil/
 ---
@@ -14,7 +14,7 @@ translation: /tr/lab/katil/
 
 ## How to apply
 1. **Apply to the program.** MS and PhD admission is through the Graduate School of Science and Engineering (Fen Bilimleri Enstitüsü) of Hacettepe University. Check their calls for dates and requirements.
-2. **Write to me.** Send an email to edasdemir@hacettepe.edu.tr with your CV, transcript and a few lines on which of our [research themes](/lab/) interests you and why.
+2. **Write to me.** Send an email to edasdemir@hacettepe.edu.tr with your CV, transcript and a few lines on which of our [research areas](/lab/research/) interests you and why.
 
 ## Funding
 - TÜBİTAK BİDEB graduate scholarships (2210 for MS, 2211 for PhD). Check TÜBİTAK for current calls.
@@ -26,3 +26,9 @@ translation: /tr/lab/katil/
 - **{{ t.title }}** ({{ t.level }}). {{ t.summary }}
 {% endfor %}
 {% endif %}
+
+<h2 class="section-title">Your path with us</h2>
+{% include lab_home.html section="path" %}
+
+<h2 class="section-title">Questions students ask</h2>
+{% include lab_home.html section="faq" %}

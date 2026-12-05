@@ -300,9 +300,6 @@ defaults:
     values:
       author_profile: false
       classes: wide
-      sidebar:
-        - nav: "lab"
-        - text: '<div class="nav__pi"><img src="/assets/images/erdifoto/ed-vesika3.jpg" alt="Erdi Daşdemir"><div><b>Dr. Erdi Daşdemir</b><span>Principal investigator</span></div></div>'
   # research group pages (Turkish)
   - scope:
       path: "_pages/lab/tr"
@@ -311,6 +308,3 @@ defaults:
       locale: "tr-TR"
       author_profile: false
       classes: wide
-      sidebar:
-        - nav: "lab"
-        - text: '<div class="nav__pi"><img src="/assets/images/erdifoto/ed-vesika3.jpg" alt="Erdi Daşdemir"><div><b>Dr. Öğr. Üyesi Erdi Daşdemir</b><span>Yürütücü</span></div></div>'

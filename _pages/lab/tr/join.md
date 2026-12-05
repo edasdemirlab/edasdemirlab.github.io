@@ -1,5 +1,5 @@
 ---
-title: "Araştırma Grubuna Katıl"
+title: "Bize katıl"
 permalink: /tr/lab/katil/
 translation: /lab/join/
 ---
@@ -14,7 +14,7 @@ translation: /lab/join/
 
 ## Nasıl başvurulur
 1. **Programa başvur.** Yüksek lisans ve doktora kabulü Hacettepe Üniversitesi Fen Bilimleri Enstitüsü üzerinden yapılır. Tarih ve koşullar için enstitü ilanlarını takip et.
-2. **Bana yaz.** edasdemir@hacettepe.edu.tr adresine özgeçmişini, transkriptini ve hangi [araştırma alanımızla](/tr/lab/) neden ilgilendiğini anlatan birkaç satırı gönder.
+2. **Bana yaz.** edasdemir@hacettepe.edu.tr adresine özgeçmişini, transkriptini ve hangi [araştırma alanımızla](/tr/lab/arastirma/) neden ilgilendiğini anlatan birkaç satırı gönder.
 
 ## Burs ve destek
 - TÜBİTAK BİDEB lisansüstü bursları (yüksek lisans için 2210, doktora için 2211). Güncel çağrılar için TÜBİTAK'ı takip et.
@@ -26,3 +26,9 @@ translation: /lab/join/
 - **{{ t.title_tr }}** ({{ t.level }}). {{ t.summary_tr }}
 {% endfor %}
 {% endif %}
+
+<h2 class="section-title">Bizimle yolun</h2>
+{% include lab_home.html section="path" tr=true %}
+
+<h2 class="section-title">Sık sorulan sorular</h2>
+{% include lab_home.html section="faq" tr=true %}

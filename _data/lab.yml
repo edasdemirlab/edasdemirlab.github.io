@@ -82,7 +82,17 @@ alumni:
     now: ""
 
 # Co-advised students (Erdi is co-advisor). Same fields as current, plus advisor (main advisor) and status ("ongoing" or a graduation year).
-coadvised: []
+coadvised:
+  - name: "Burcu Altunoğlu Akınet"
+    degree: "PhD"
+    advisor: "Çağrı Koç"
+    status: "ongoing"
+    role: "PhD candidate. Thesis is part of the TÜBİTAK 3501 project."
+    role_tr: "Doktora adayı. Tezi TÜBİTAK 3501 projesinin bir parçası."
+    topic: "Resource allocation optimization for wildfire suppression"
+    topic_tr: "Orman yangını söndürmede kaynak tahsisi optimizasyonu"
+    photo: ""
+    link: ""
 #  - name: ""
 #    degree: "MS"
 #    advisor: ""

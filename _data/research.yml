@@ -1,0 +1,146 @@
+# All research of Erdi Daşdemir and the group, shown on /lab/ (research explorer).
+# themes: mo (multi-objective), uav (UAV routing), fire (wildfire), learn (learning + optimization), industry (industry and health analytics)
+# abstract / abstract_tr: optional, shown under an "Abstract" button.
+themes:
+  - key: mo
+    name: "Multi-objective optimization"
+    name_tr: "Çok amaçlı optimizasyon"
+    text: "Exact methods and evolutionary algorithms that find good trade-offs between conflicting goals."
+    text_tr: "Çelişen amaçlar arasında iyi dengeyi bulan kesin yöntemler ve evrimsel algoritmalar."
+  - key: uav
+    name: "UAV routing and scheduling"
+    name_tr: "İHA rotalama ve çizelgeleme"
+    text: "Route and mission planning for unmanned aerial vehicles under risk and uncertainty."
+    text_tr: "Risk ve belirsizlik altında insansız hava aracı rota ve görev planlama."
+  - key: fire
+    name: "Forest firefighting and disasters"
+    name_tr: "Orman yangını ve afetler"
+    text: "Response, surveillance and evacuation planning for wildfires and other disasters."
+    text_tr: "Orman yangınları ve diğer afetlerde müdahale, gözetleme ve tahliye planlaması."
+  - key: learn
+    name: "Learning meets optimization"
+    name_tr: "Öğrenme ve optimizasyon"
+    text: "Machine learning that makes optimization faster and smarter."
+    text_tr: "Optimizasyonu daha hızlı ve akıllı yapan makine öğrenmesi."
+  - key: industry
+    name: "Analytics for industry and health"
+    name_tr: "Sanayi ve sağlık için analitik"
+    text: "Prediction and optimization models built with industry and hospital partners."
+    text_tr: "Sanayi ve hastane ortaklarıyla geliştirilen tahmin ve optimizasyon modelleri."
+
+papers:
+  - year: 2026
+    title: "Scheduling and routing with degradation-triggered job arrivals: An application to forest firefighting with an unmanned aerial vehicle fleet"
+    authors: "Dasdemir, E., Jose, E., Batta, R."
+    venue: "European Journal of Operational Research"
+    link: "https://doi.org/10.1016/j.ejor.2025.09.019"
+    themes: [fire, uav]
+  - year: 2025
+    title: "UAV Mission Planning: Routing and Target Neutralization in Hostile Environments"
+    authors: "Atalay, M., Dasdemir, E., Testik, M. C."
+    venue: "Military Operations Research"
+    link: "https://doi.org/10.5711/1082598330305"
+    themes: [uav]
+  - year: 2025
+    title: "Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm"
+    authors: "Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D."
+    venue: "European Journal of Operational Research"
+    link: "https://doi.org/10.1016/j.ejor.2024.11.015"
+    themes: [mo, uav]
+    award: "INFORMS MCDM Junior Researcher Best Paper Award 2026"
+    award_tr: "2026 INFORMS MCDM Genç Araştırmacı En İyi Makale Ödülü"
+  - year: 2024
+    title: "Mathematical Optimization in Innovation Productivity: A Framework and A Case Study on UAV Border Patrolling in Türkiye"
+    authors: "Dasdemir, E."
+    venue: "Verimlilik Dergisi (Journal of Productivity)"
+    link: "https://doi.org/10.51551/verimlilik.1322882"
+    themes: [uav]
+  - year: 2023
+    title: "Bi-objective parameter setting problem of a genetic algorithm: an empirical study on traveling salesperson problem"
+    authors: "Akduran, Y., Dasdemir, E., Testik, M. C."
+    venue: "Applied Intelligence"
+    link: "https://doi.org/10.1007/s10489-023-04972-z"
+    themes: [mo, learn]
+  - year: 2023
+    title: "Unmanned Aerial Vehicle Information Collection Missions with Uncertain Characteristics"
+    authors: "Moskal, M. D., Dasdemir, E., Batta, R."
+    venue: "INFORMS Journal on Computing"
+    link: "https://doi.org/10.1287/ijoc.2022.1245"
+    themes: [uav]
+    award: "INFORMS Koopman Prize 2024"
+    award_tr: "2024 INFORMS Koopman Ödülü"
+  - year: 2022
+    title: "UAV Routing for Reconnaissance Mission: A Multi-Objective Orienteering Problem with Time-Dependent Prizes and Multiple Connections"
+    authors: "Dasdemir, E., Batta, R., Koksalan, M., Tezcaner Ozturk, D."
+    venue: "Computers & Operations Research"
+    link: "https://doi.org/10.1016/j.cor.2022.105882"
+    themes: [mo, uav]
+  - year: 2022
+    title: "A multi-objective open vehicle routing problem with overbooking: Exact and heuristic solution approaches for an employee transportation problem"
+    authors: "Dasdemir, E., Testik, M. C., Tezcaner Ozturk, D., Tuncer Sakar, C., Guleryuz, G., Testik, O. M."
+    venue: "OMEGA - The International Journal of Management Science"
+    link: "https://doi.org/10.1016/j.omega.2021.102587"
+    themes: [mo, industry]
+  - year: 2020
+    title: "A Flexible Reference Point-Based Multi-objective Evolutionary Algorithm: An Application to the UAV Route Planning Problem"
+    authors: "Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D."
+    venue: "Computers & Operations Research"
+    link: "https://doi.org/10.1016/j.cor.2019.104811"
+    themes: [mo, uav]
+  - year: 2019
+    title: "Next Generation Supply Chain and Stock Control with Internet of Things and RFID"
+    authors: "Dasdemir, S., Dasdemir, E."
+    venue: "Vergi Raporu"
+    themes: [industry]
+  - year: 2017
+    title: "Selecting Health Care Improvement Projects: A Methodology Integrating Cause-and-Effect Diagram and Analytical Hierarchy Process"
+    authors: "Aydın, O., Shaygan, A., Dasdemir, E., Soydan, G."
+    venue: "Quality Management in Health Care"
+    link: "https://doi.org/10.1097/QMH.0000000000000119"
+    themes: [industry]
+  - year: 2016
+    title: "Evaluation of Phase I Analysis Scenarios on Phase II Performance of Control Charts for Autocorrelated Observations"
+    authors: "Dasdemir, E., Weiss, C., Testik, M., Knoth, S."
+    venue: "Quality Engineering"
+    link: "https://doi.org/10.1080/08982112.2015.1104540"
+    themes: [industry]
+
+projects:
+  - years: "2025-2028"
+    title: "Optimization of Response and Surveillance in Forest Firefighting Using Operations Research Approaches"
+    title_tr: "Yöneylem Araştırması Yaklaşımları ile Orman Yangınlarıyla Mücadelede Müdahale ve Gözetlemenin Optimizasyonu"
+    funder: "TÜBİTAK 3501"
+    role: "PI"
+    themes: [fire, uav]
+  - years: "2026-2029"
+    title: "Simulation Meets Optimization: Data-Informed Decision Support in Production and Service Systems"
+    title_tr: "Simulation Meets Optimization: Üretim ve Hizmet Sistemlerinde Veriye Dayalı Karar Desteği"
+    funder: "Erasmus+ BIP"
+    role: "Coordinator"
+    role_tr: "Koordinatör"
+    themes: [industry]
+  - years: "2022-2023"
+    title: "Postdoctoral research at University at Buffalo (SUNY)"
+    title_tr: "Buffalo Üniversitesi'nde (SUNY) doktora sonrası araştırma"
+    funder: "TÜBİTAK 2219"
+    role: "PI"
+    themes: [fire, uav]
+  - years: "2019"
+    title: "Doctoral research visit at University at Buffalo (SUNY)"
+    title_tr: "Buffalo Üniversitesi'nde (SUNY) doktora araştırma ziyareti"
+    funder: "YÖK YUDAB"
+    role: "PI"
+    themes: [uav]
+  - years: "2015-2017"
+    title: "Bi-Objective UAV Route Planning in Continuous Space"
+    title_tr: "Sürekli Uzayda İki Amaçlı İHA Rota Planlama"
+    funder: "US Air Force Office of Scientific Research"
+    role: "Researcher"
+    role_tr: "Araştırmacı"
+    themes: [mo, uav]
+  - years: "2013"
+    title: "Minimizing the Financial Losses of Hacettepe University Hospitals: Improving Hospital Billing Process and Reducing Billing Errors"
+    title_tr: "Hacettepe Üniversitesi Hastanelerinin Finansal Kayıplarının Azaltılması: Faturalama Sürecinin İyileştirilmesi"
+    funder: "TÜBİTAK 2209-A"
+    role: "PI"
+    themes: [industry]

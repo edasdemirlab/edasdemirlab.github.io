@@ -15,5 +15,6 @@
   {% if p.role and p.role != "" %}<span class="person__note">{% if include.tr %}{{ p.role_tr | default: p.role }}{% else %}{{ p.role }}{% endif %}</span>{% endif %}
   {% if include.tr %}{% assign t = p.topic_tr | default: p.topic %}{% else %}{% assign t = p.topic %}{% endif %}
   {% if t and t != "" %}<span class="person__topic">{{ t }}</span>{% endif %}
+  {% include lab_abs.html x=p tr=include.tr %}
   {% if p.advisor and p.advisor != "" %}<span class="person__note">{% if include.tr %}Danışman: {{ p.advisor }}{% else %}Main advisor: {{ p.advisor }}{% endif %}{% if p.status and p.status != "ongoing" %} · {% if include.tr %}Mezun {% else %}Graduated {% endif %}{{ p.status }}{% endif %}</span>{% endif %}
 </div>

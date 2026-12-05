@@ -66,8 +66,28 @@
       text: "Short-Term Scientific Mission of COST Action ROAR-NET, 3 weeks, September 2026. Topic: interpretable multi-objective optimization."
       text_tr: "COST Action ROAR-NET Kısa Süreli Bilimsel Ziyareti (STSM), 3 hafta, Eylül 2026. Konu: yorumlanabilir çok amaçlı optimizasyon."
       link: "https://www.cost.eu/actions/CA22137/"
-- partner: "Simulation Meets Optimization project (Philipp, František, Juha)"
-  show: false
+- partner: "Simulation Meets Optimization (Erasmus+ Blended Intensive Programme)"
+  partner_tr: "Simulation Meets Optimization (Erasmus+ Karma Yoğun Program, BIP)"
+  country: "Germany, Czechia, Finland, Türkiye"
+  country_tr: "Almanya, Çekya, Finlandiya, Türkiye"
+  people: ""
+  status: "active"
+  years: ""
+  items:
+    - type: project
+      text: "Project coordinator, together with the three partner coordinators below."
+      text_tr: "Proje koordinatörü. Aşağıdaki üç ortak kurum koordinatörüyle birlikte."
+    - type: project
+      text: "Philipp Gölzer, Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany."
+      link: "https://cris.fau.de/persons/103392136/"
+    - type: project
+      text: "Dr. František Koblasa, Technical University of Liberec, Department of Manufacturing Systems and Automation, Czechia."
+      text_tr: "Dr. František Koblasa, Liberec Teknik Üniversitesi, Üretim Sistemleri ve Otomasyon Bölümü, Çekya."
+      link: "https://en.ksa.tul.cz/department/staff/employees/id:2948/ing-frantisek-koblasa-ph-d-"
+    - type: project
+      text: "Juha Hirvonen, Principal Lecturer, Seinäjoki University of Applied Sciences (SeAMK), School of Technology, Finland."
+      text_tr: "Juha Hirvonen, Baş Öğretim Görevlisi, Seinäjoki Uygulamalı Bilimler Üniversitesi (SeAMK), Teknoloji Okulu, Finlandiya."
+      link: "https://seamk.fi/en/research-and-development/digital-manufacturing/digital-factory"
 - partner: "Bilkent University, Department of Industrial Engineering; Karlsruhe Institute of Technology (KIT)"
   partner_tr: "Bilkent Üniversitesi, Endüstri Mühendisliği Bölümü; Karlsruhe Teknoloji Enstitüsü (KIT)"
   country: "Türkiye, Germany"

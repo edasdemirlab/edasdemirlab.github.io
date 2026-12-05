@@ -202,6 +202,25 @@
       text: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Working paper."
       text_tr: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Çalışma makalesi."
 
+- partner: "Hacettepe University Hospitals"
+  partner_tr: "Hacettepe Üniversitesi Hastaneleri"
+  country: "Türkiye"
+  country_tr: "Türkiye"
+  people: '<a href="https://avesis.hacettepe.edu.tr/gsoydan">Prof. Güray Soydan</a>, Amir Shaygan (now in Portland, USA)'
+  people_tr: '<a href="https://avesis.hacettepe.edu.tr/gsoydan">Prof. Dr. Güray Soydan</a>, Amir Shaygan (şu an Portland, ABD)'
+  status: "past"
+  years: "2013 - 2017"
+  items:
+    - type: project
+      text: "Minimizing the Financial Losses of Hacettepe University Hospitals: Improving Hospital Billing Process and Reducing Billing Errors. TÜBİTAK 2209-A Industry Integrated Project. PI: Erdi Dasdemir."
+      text_tr: "Hacettepe Üniversitesi Hastanelerinin Finansal Kayıplarının Azaltılması: Faturalama Sürecinin İyileştirilmesi ve Faturalama Hatalarının Azaltılması. TÜBİTAK 2209-A Sanayi Odaklı Proje. Yürütücü: Erdi Daşdemir."
+    - type: paper
+      text: "Aydın, Shaygan, Dasdemir, Soydan (2017). Selecting Health Care Improvement Projects: A Methodology Integrating Cause-and-Effect Diagram and Analytical Hierarchy Process. Quality Management in Health Care."
+      link: "https://doi.org/10.1097/QMH.0000000000000119"
+    - type: talk
+      text: "Joint talks at ENBIS-13 (Ankara, 2013) and ENBIS-14 (Linz, 2014)."
+      text_tr: "ENBIS-13 (Ankara, 2013) ve ENBIS-14 (Linz, 2014) ortak sunumlar."
+
 - partner: "Helmut Schmidt University, Hamburg"
   partner_tr: "Helmut Schmidt Üniversitesi, Hamburg"
   country: "Germany"

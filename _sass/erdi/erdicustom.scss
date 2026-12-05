@@ -1348,7 +1348,7 @@ $ed-gold: #e9b949;
 .collab__meta {
   color: $muted-text-color;
   font-size: 0.78rem;
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .collab__people {
@@ -1898,3 +1898,52 @@ $ed-th-mo: #0f4c5c; $ed-th-uav: #2f6db5; $ed-th-fire: #c8553d; $ed-th-learn: #7a
   .hero__stats span { font-size: 0.7rem; }
 }
 .hero__stats a { background: rgba(10,53,64,.72); backdrop-filter: blur(4px); }
+
+/* ==========================================================================
+   TYPE SCALE (one place for all text sizes). Added 2026-12 quality pass.
+   Body 17px (16 on phones). Secondary text 15px (14). Labels 13px (12.5).
+   Item titles 17px (16). Fonts: Source Serif 4 headings, Inter everything else.
+   ========================================================================== */
+:root { --fs-body: 17px; --fs-title: 17px; --fs-2: 15px; --fs-3: 13px; }
+@media (max-width: 600px) { :root { --fs-body: 16px; --fs-title: 16px; --fs-2: 14px; --fs-3: 12.5px; } }
+
+/* page titles: always bold serif */
+h1.page__title, .page__title { font-weight: 700 !important; }
+
+/* item titles */
+.rx__title, .event__title, .person > b, .bip__person, .collab__people, .theses__title,
+.page__content .feature__item h3 { font-size: var(--fs-title) !important; }
+
+/* secondary text: descriptions, meta lines, abstracts, authors */
+.rx__meta, .collab__meta, .event__meta, .event__award, .event__authors, .pill__body, .page__content .pill__body,
+.page__content .tl__text, .page__content .event .event__award, .areas span, .area span, .why__card p, .stat span, .path__step p,
+.faq__item p, .rx__abs p, .collab__abstract, .person__topic, .person__note, .rx__card span, .archive__item-excerpt,
+.feature__item p, .collab__items li > span:not(.collab__type), .author__bio p, .pubs .m, .bip__role, .bip__inst,
+.proof__item span, .hero__stats span, .cmap__stats span, .life__item figcaption, .page__content figcaption,
+.page__footer-copyright, .notice--cta p, .group-note, .section-sub, .page__content table, .page__content td, .page__content th {
+  font-size: var(--fs-2) !important;
+}
+.page__content figcaption { font-family: $global-font-family !important; }
+
+/* labels: tags, badges, buttons in text, dates, breadcrumbs */
+.event__badge, .tl__kind, .rx__tag, .rx__award, details.pill > summary, .feature__item .tag, .tag, .deg, .collab__type, .badge,
+.path__badge, .cmap__chipslabel, .cmap__chip, .cmap__seg button, .page__meta, .page__meta time, .page__meta-readtime,
+.page__date, .page__taxonomy, .page__taxonomy-item, .hero__kicker, .bip__badge, .rx__n, .back-to-top, .breadcrumbs,
+.toc .nav__title, .page__share-title, .page__share .btn, .tl__more, .area em, .section-title a, .rx__yr, .hero__links a,
+.lab-abs summary, .rx__abs summary {
+  font-size: var(--fs-3) !important;
+}
+.pill__count { font-size: 12px !important; }
+.pill__icon { font-size: 1em !important; }
+.breadcrumbs li, .breadcrumbs a { font-size: var(--fs-3) !important; }
+.page__content .btn, .notice--cta .btn, .page__share .btn, .page__share__up .btn { font-size: var(--fs-2) !important; }
+.page__hero--overlay .btn--large { font-size: 16px !important; }
+.toc .nav__items a, .toc li a strong { font-size: 14px !important; }
+
+/* long words and links never push the page sideways on phones */
+.page__content { overflow-wrap: break-word; }
+.page__content a, .collab, .collab * { overflow-wrap: anywhere; }
+.collab, .collabs { min-width: 0; max-width: 100%; }
+/* brand colour for green "success" buttons (CV download) */
+.btn--success { background-color: $primary-color !important; color: #fff !important; }
+.btn--success:hover { background-color: $ed-primary-dark !important; }

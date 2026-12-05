@@ -89,6 +89,64 @@ details.talk {
   border-radius: 4px;
   margin-right: 0.3em;
 }
-ol.event__talks { margin: 0 0 0.4em 1.2em; padding: 0; li { margin-bottom: 0.6em; } }
-.event__title { font-weight: 600; }
-.event__authors { font-size: 0.9em; }
+ul.event__talks {
+  list-style: none;
+  margin: 0 0 0.3em;
+  padding: 0;
+  li { margin: 0 0 0.7em; padding-left: 0.8em; border-left: 2px solid mix($primary-color, #fff, 25%); }
+}
+.event__title { display: block; font-weight: 600; line-height: 1.35; }
+.event__authors { display: block; font-size: 0.85em; opacity: 0.85; }
+
+/* Pill buttons for abstracts and photos */
+details.pill {
+  margin: 0.35em 0 0.2em;
+  > summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    list-style: none;
+    cursor: pointer;
+    user-select: none;
+    font-size: 0.68em;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: $primary-color;
+    background: mix($primary-color, #fff, 8%);
+    border: 1px solid mix($primary-color, #fff, 30%);
+    border-radius: 999px;
+    padding: 0.25em 0.8em 0.25em 0.6em;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+    &::-webkit-details-marker { display: none; }
+    &::after { content: "+"; font-weight: 700; margin-left: 0.15em; }
+    &:hover { background: mix($primary-color, #fff, 16%); }
+    &:focus-visible { outline: 2px solid $primary-color; outline-offset: 2px; }
+  }
+  &[open] > summary {
+    background: $primary-color;
+    color: #fff;
+    border-color: $primary-color;
+    &::after { content: "\2212"; }
+  }
+}
+.pill__icon { font-size: 0.95em; opacity: 0.8; }
+.pill__count {
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 999px;
+  padding: 0 0.45em;
+  font-size: 0.9em;
+}
+details.pill[open] .pill__count { background: rgba(255, 255, 255, 0.25); }
+.pill__body {
+  margin: 0.5em 0 0.3em;
+  padding: 0.6em 0.8em;
+  background: rgba(0, 0, 0, 0.025);
+  border-radius: 6px;
+  font-size: 0.78em;
+  line-height: 1.6;
+  text-align: left;
+}
+.pill--photos { margin-top: 0.2em; }
+.events { text-align: left; }
+.page__content .event p.pill__body { font-size: max(0.78em, 11.5px); }
+.page__content .event .event__award { font-size: max(0.78em, 11.5px); }

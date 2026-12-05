@@ -1,4 +1,5 @@
 ---
+hide_from_home: true
 locale: "tr-TR"
 title: "2010 Yazında Amerika'dan Yazdığım Mektup"
 layout: single
@@ -56,6 +57,7 @@ gallery:
   - url: /assets/images/postimages/amerikamektup/amerika-8.jpg
     image_path: /assets/images/postimages/amerikamektup/amerika-8.jpg
     alt: "amerika foto 8"
+hide_from_home: true
 ---
 
 # Geçmişten kalma bir mektup

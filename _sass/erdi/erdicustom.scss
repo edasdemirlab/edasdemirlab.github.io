@@ -1952,3 +1952,8 @@ h1.page__title, .page__title { font-weight: 700 !important; }
 .mh__search:hover { background: rgba(255,255,255,.1); }
 @media (max-width: 900px) { .mh__search { width: 42px; height: 42px; } }
 @media (max-width: 400px) { .mh__name { font-size: 18px; } .mh__top { gap: 8px; } }
+/* X (formerly Twitter) logo; Font Awesome 5 has no X icon */
+.ed-x { display: inline-block; width: 1em; height: 1em; vertical-align: -0.125em; background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zm-1.1 18h1.7L6.3 3.9H4.5z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zm-1.1 18h1.7L6.3 3.9H4.5z'/%3E%3C/svg%3E") center / contain no-repeat; }
+.ed-x.fa-fw { width: 1.25em; }

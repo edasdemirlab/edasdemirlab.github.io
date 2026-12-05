@@ -91,7 +91,7 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
-    - "https://twitter.com/erdi_dasdemir"
+    - "https://x.com/erdi_dasdemir"
     - "https://www.facebook.com/erdidas"
     - "https://instagram.com/erdidasdemirr"
     - "https://www.linkedin.com/in/erdidasdemir"
@@ -122,9 +122,9 @@ author:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin-in"
       url: "https://www.linkedin.com/in/erdidasdemir/"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter"
-      url: "https://twitter.com/erdi_dasdemir"
+    - label: "X"
+      icon: "ed-x fa-fw"
+      url: "https://x.com/erdi_dasdemir"
     - label: "CV (PDF)"
       icon: "far fa-fw fa-file-alt"
       url: "/assets/erdidocs/ErdiDasdemir-CV-English.pdf"
@@ -141,9 +141,9 @@ footer:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin-in"
       url: "https://www.linkedin.com/in/erdidasdemir/"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter"
-      url: "https://twitter.com/erdi_dasdemir"
+    - label: "X"
+      icon: "ed-x fa-fw"
+      url: "https://x.com/erdi_dasdemir"
 
 
 

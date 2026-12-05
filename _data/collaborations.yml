@@ -27,6 +27,10 @@
     - type: talk
       text: "Joint talks at INFORMS 2019, CORS 2023, OR66 2024 and YAEM 2024."
       text_tr: "INFORMS 2019, CORS 2023, OR66 2024 ve YAEM 2024'te ortak sunumlar."
+  photos:
+    - src: /assets/images/collab/informs2026_buffalo.jpg
+      alt: "With Esther Jose and Rajan Batta at the 2026 INFORMS Annual Meeting, San Francisco"
+      alt_tr: "Esther Jose ve Rajan Batta ile 2026 INFORMS Yıllık Toplantısı'nda, San Francisco"
 
 - partner: "University of Southampton, School of Mathematical Sciences"
   partner_tr: "Southampton Üniversitesi, Matematik Bilimleri Okulu"

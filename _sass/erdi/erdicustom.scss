@@ -1498,146 +1498,127 @@ a.bip__partner {
   img { height: 10px; width: auto; margin-right: 0.3em; vertical-align: baseline; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
 }
 
-/* Collaboration world map */
+/* Collaboration world map (interactive, light) */
 .cmap {
-  margin: 1em 0 2em;
-  padding: 0;
-  border-radius: 14px;
-  overflow: hidden;
-  background: radial-gradient(120% 90% at 70% 30%, #12404c 0%, #0a2830 55%, #071c22 100%);
-  box-shadow: 0 10px 30px rgba(7, 28, 34, 0.25);
+  --k: 1; --s: 1;
+  position: relative; display: block;
+  margin: 1em 0 2em; padding: 0;
+  background: #fff; border: 1px solid $ed-soft2; border-radius: 16px; overflow: hidden;
+  box-shadow: 0 1px 2px rgba(15, 76, 92, 0.04), 0 8px 24px rgba(15, 76, 92, 0.06);
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
   svg { display: block; width: 100%; height: auto; }
+  svg text { font-family: inherit; }
+  button { font-family: inherit; }
 }
-.cmap__land {
-  stroke: rgba(150, 215, 210, 0.28);
-  stroke-width: 3.4;
-  stroke-linecap: round;
-  fill: none;
+.cmap__head {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  padding: 12px 14px;
 }
+.page__content .cmap .cmap__stats {
+  display: flex; gap: 14px; margin: 0; font-size: 12.5px; color: #5b7178;
+  b { color: $primary-color; font-size: 15px; font-weight: 700; margin-right: 3px; }
+}
+.cmap__seg {
+  display: inline-flex; padding: 3px; border-radius: 10px; background: $ed-soft;
+  button {
+    border: 0; background: transparent; padding: 5px 12px; border-radius: 7px; cursor: pointer;
+    font-size: 12.5px; font-weight: 600; color: #5b7178; transition: background 0.2s, color 0.2s;
+    &[aria-pressed="true"] { background: #fff; color: $primary-color; box-shadow: 0 1px 3px rgba(15, 76, 92, 0.15); }
+    &:hover { color: $primary-color; }
+  }
+}
+.cmap__stage {
+  position: relative; touch-action: none; user-select: none; cursor: grab;
+  background: linear-gradient(180deg, #f5f9fa, #eef4f5);
+  border-top: 1px solid $ed-soft2; border-bottom: 1px solid $ed-soft2;
+}
+.cmap.is-dragging .cmap__stage { cursor: grabbing; }
+.cmap__bg { fill: transparent; }
+.cmap__landfill { fill: #dce6e9; stroke: #fff; stroke-width: 0.8; vector-effect: non-scaling-stroke; }
 .cmap__arc {
-  fill: none;
-  stroke: url(#cmapArc);
-  stroke-width: 1.6;
-  stroke-linecap: round;
-  stroke-dasharray: 100;
-  stroke-dashoffset: 100;
-  opacity: 0.9;
-  animation: cmap-draw 1.6s ease-out var(--d) forwards;
+  fill: none; stroke: $primary-color; stroke-width: 1.3; stroke-linecap: round; opacity: 0.4;
+  stroke-dasharray: 100; stroke-dashoffset: 100;
+  animation: cmap-draw 1.4s ease-out var(--d) forwards;
+  transition: opacity 0.3s, stroke 0.3s;
 }
 .cmap__flow {
-  fill: none;
-  stroke: #fff3d6;
-  stroke-width: 1.4;
-  stroke-linecap: round;
-  stroke-dasharray: 2 14;
-  opacity: 0;
-  animation: cmap-flow 2.4s linear var(--d) infinite;
+  fill: none; stroke: $primary-color; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 0.1 18;
+  opacity: 0; animation: cmap-flow 3s linear var(--d) infinite;
 }
-.cmap__dot { fill: #5fd3c6; stroke: #0a2830; stroke-width: 1.2; }
-.cmap__pulse { fill: none; stroke: #5fd3c6; stroke-width: 1.2; transform-box: fill-box; transform-origin: center; animation: cmap-pulse 2.6s ease-out var(--d, 0s) infinite; }
-.cmap__node { opacity: 0; animation: cmap-in 0.5s ease-out var(--d) forwards; cursor: default; }
-.cmap__homedot { fill: #ffcf6e; stroke: #fff; stroke-width: 1.5; }
-.cmap__pulse--home { stroke: #ffcf6e; }
+.cmap__hit, .cmap__dot, .cmap__homedot, .cmap__pulse { transition: r 0.15s; }
+.cmap__hit { fill: transparent; r: calc(14px * var(--s) / var(--k)); }
+.cmap__dot { fill: #fff; stroke: $primary-color; stroke-width: 2; vector-effect: non-scaling-stroke; r: calc(4.5px * var(--s) / var(--k)); }
+.cmap__homedot { fill: $primary-color; stroke: #fff; stroke-width: 2.5; vector-effect: non-scaling-stroke; r: calc(6px * var(--s) / var(--k)); }
+.cmap__pulse { fill: none; stroke: $primary-color; stroke-width: 1.5; vector-effect: non-scaling-stroke; r: calc(6px * var(--s) / var(--k));
+  transform-box: fill-box; transform-origin: center; animation: cmap-pulse 2.8s ease-out infinite; }
+.cmap__node { cursor: pointer; outline: none; opacity: 0; animation: cmap-in 0.4s ease-out var(--d, 0s) forwards; }
+.cmap__node:hover .cmap__dot, .cmap__node:focus-visible .cmap__dot { r: calc(6px * var(--s) / var(--k)); }
+.cmap__node.is-selected .cmap__dot { fill: $ed-accent; stroke: #fff; r: calc(6.5px * var(--s) / var(--k)); }
 .cmap__label {
-  fill: #d9f1ee;
-  font-family: inherit;
-  font-size: 13px;
-  font-weight: 600;
-  paint-order: stroke;
-  stroke: #0a2830;
-  stroke-width: 3px;
+  fill: #23363b; font-size: calc(12px * var(--s) / var(--k)); font-weight: 600;
+  paint-order: stroke; stroke: rgba(255, 255, 255, 0.95); stroke-width: calc(3.5px * var(--s) / var(--k)); stroke-linejoin: round;
+  pointer-events: none; transition: opacity 0.3s;
 }
-.cmap__label--home { fill: #ffcf6e; font-size: 15px; }
-.cmap__stats {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 1.6em;
-  padding: 0.7em 1em 0.9em;
-  color: #bfe3df;
-  font-size: 0.8em;
-  letter-spacing: 0.03em;
-  b { color: #ffcf6e; font-size: 1.35em; margin-right: 0.25em; }
+.cmap__label--home { fill: $primary-color; font-weight: 700; font-size: calc(13px * var(--s) / var(--k)); }
+.cmap__label--eu { opacity: 0; }
+.cmap.is-zoomed .cmap__label--eu { opacity: 1; }
+.cmap__node:hover .cmap__label, .cmap__node.is-selected .cmap__label { fill: $ed-accent; opacity: 1; }
+.cmap.has-selection .cmap__arc { opacity: 0.12; }
+.cmap.has-selection .cmap__flow { opacity: 0 !important; animation: none; }
+.cmap.has-selection .cmap__arc.is-selected { opacity: 1; stroke: $ed-accent; stroke-width: 2.2; }
+.cmap__zoom {
+  position: absolute; right: 10px; bottom: 10px; display: flex; flex-direction: column;
+  background: #fff; border-radius: 10px; box-shadow: 0 1px 3px rgba(15, 76, 92, 0.18); overflow: hidden;
+  button {
+    width: 32px; height: 32px; border: 0; background: #fff; cursor: pointer;
+    font-size: 18px; line-height: 1; color: $primary-color;
+    & + button { border-top: 1px solid $ed-soft2; }
+    &:hover { background: $ed-soft; }
+  }
 }
+.cmap__chips {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 12px 14px;
+}
+.cmap__chipslabel { font-size: 12px; color: #5b7178; margin-right: 4px; }
+.cmap__chip {
+  border: 1px solid #d5e1e4; background: #fff; color: #23363b; cursor: pointer;
+  padding: 4px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 500; line-height: 1.4;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  &:hover { border-color: $primary-color; color: $primary-color; }
+  &.is-active { background: $primary-color; border-color: $primary-color; color: #fff; }
+}
+.cmap__chip--home::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: $primary-color; margin-right: 6px; vertical-align: 1px; }
+.cmap__chip--home.is-active::before { background: #fff; }
+.cmap__panel {
+  display: none; position: relative;
+  margin: 0 14px 14px; padding: 16px 18px; border-radius: 12px;
+  background: $ed-soft; color: #23363b; font-size: 0.8rem; line-height: 1.55; text-align: left;
+  &.is-open { display: block; animation: cmap-in 0.25s ease-out; }
+  p { margin: 0 0 0.35em; }
+  ul { margin: 0.35em 0 0.5em 1.1em; padding: 0; }
+  li { margin: 0 0 0.25em; }
+  a { color: $primary-color; }
+}
+.cmap__close {
+  position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; border-radius: 50%;
+  border: 0; background: #fff; color: #5b7178; font-size: 18px; line-height: 1; cursor: pointer;
+  &:hover { color: $primary-color; }
+}
+.page__content .cmap .cmap__ptitle { font-family: inherit; font-size: 1.2em; font-weight: 700; color: $primary-color; margin: 0 36px 0 0; }
+.page__content .cmap .cmap__pinst { color: #5b7178; font-size: 0.92em; }
+.cmap__pcard { background: #fff; border-radius: 10px; padding: 12px 14px; margin-top: 10px; }
+.cmap__pname { font-weight: 700; span { font-weight: 500; color: #7a8d92; font-size: 0.9em; } }
+.cmap__ppeople { color: #2c4b52; }
+.cmap__pchips .collab__type { margin-right: 4px; }
+.cmap__more { font-weight: 600; font-size: 0.92em; text-decoration: none; }
 @keyframes cmap-draw { to { stroke-dashoffset: 0; } }
-@keyframes cmap-flow { 0% { opacity: 0.85; stroke-dashoffset: 0; } 100% { opacity: 0.85; stroke-dashoffset: -64; } }
-@keyframes cmap-pulse { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(3.2); opacity: 0; } }
+@keyframes cmap-flow { 0% { opacity: 0.9; stroke-dashoffset: 0; } 100% { opacity: 0.9; stroke-dashoffset: -72; } }
+@keyframes cmap-pulse { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(3); opacity: 0; } }
 @keyframes cmap-in { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
   .cmap__arc { animation: none; stroke-dashoffset: 0; }
   .cmap__flow, .cmap__pulse { animation: none; opacity: 0; }
   .cmap__node { animation: none; opacity: 1; }
 }
-@media (max-width: 600px) { .cmap__label { font-size: 17px; } }
-.cmap__frame { fill: none; stroke: rgba(255, 207, 110, 0.45); stroke-width: 1; stroke-dasharray: 3 3; }
-.cmap__leader { fill: none; stroke: rgba(255, 207, 110, 0.35); stroke-width: 1; stroke-dasharray: 3 3; }
-.cmap__insetbg { fill: rgba(7, 28, 34, 0.88); stroke: rgba(255, 207, 110, 0.45); stroke-width: 1; }
-.cmap__land--inset { stroke-width: 2.6; stroke: rgba(150, 215, 210, 0.32); }
-.cmap__insettitle { fill: #ffcf6e; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
-.cmap__sublabel { fill: #bfe3df; font-size: 11px; paint-order: stroke; stroke: #0a2830; stroke-width: 3px; }
-.cmap__stats { font-family: inherit; }
-.cmap, .cmap svg text { font-family: -apple-system, "Inter", "Segoe UI", Roboto, sans-serif; }
-
-/* Interactive map additions */
-.cmap { --k: 1; position: relative; display: block; }
-.cmap__stage { position: relative; touch-action: none; user-select: none; cursor: grab; }
-.cmap.is-dragging .cmap__stage { cursor: grabbing; }
-.cmap__bg { fill: transparent; }
-.cmap__landfill { fill: rgba(95, 211, 198, 0.05); stroke: rgba(150, 215, 210, 0.22); stroke-width: 0.6; vector-effect: non-scaling-stroke; opacity: 0; transition: opacity 0.4s; }
-.cmap.is-zoomed .cmap__landfill { opacity: 1; }
-.cmap.is-zoomed .cmap__land { opacity: 0.35; }
-.cmap__land { transition: opacity 0.4s; }
-.cmap__dot, .cmap__hit, .cmap__homedot, .cmap__pulse, .cmap__glow {
-  transform-box: fill-box; transform-origin: center; scale: calc(1 / var(--k));
-}
-.cmap__hit { fill: transparent; }
-.cmap__node { cursor: pointer; outline: none; }
-.cmap__node:hover .cmap__dot, .cmap__node:focus-visible .cmap__dot { fill: #ffcf6e; }
-.cmap__node.is-selected .cmap__dot { fill: #ffcf6e; stroke: #fff; stroke-width: 1.5; }
-.cmap__label { font-size: calc(13px / var(--k)); stroke-width: calc(3px / var(--k)); pointer-events: none; }
-.cmap__label--home { font-size: calc(15px / var(--k)); }
-.cmap__label--eu { opacity: 0; transition: opacity 0.3s; }
-.cmap.is-zoomed .cmap__label--eu { opacity: 1; }
-.cmap__node:hover .cmap__label, .cmap__node.is-selected .cmap__label { fill: #ffcf6e; opacity: 1; }
-.cmap__eu { cursor: zoom-in; outline: none; transition: opacity 0.3s; }
-.cmap__eu rect { fill: rgba(255, 207, 110, 0.04); stroke: rgba(255, 207, 110, 0.55); stroke-width: 1; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
-.cmap__eu text { fill: #ffcf6e; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; }
-.cmap__eu:hover rect, .cmap__eu:focus-visible rect { fill: rgba(255, 207, 110, 0.1); }
-.cmap.is-zoomed .cmap__eu { opacity: 0; pointer-events: none; }
-.cmap.has-selection .cmap__arc:not(.is-selected) { opacity: 0.25; }
-.cmap__arc.is-selected { stroke-width: 2.6; opacity: 1; }
-.cmap__controls {
-  position: absolute; top: 10px; right: 10px; display: flex; gap: 4px;
-  button {
-    min-width: 30px; height: 30px; padding: 0 8px; border-radius: 8px; cursor: pointer;
-    font: 600 13px/1 -apple-system, "Inter", "Segoe UI", Roboto, sans-serif;
-    color: #d9f1ee; background: rgba(7, 28, 34, 0.75); border: 1px solid rgba(150, 215, 210, 0.35);
-    backdrop-filter: blur(4px);
-    &:hover, &:focus-visible { color: #0a2830; background: #ffcf6e; border-color: #ffcf6e; }
-  }
-}
-.cmap .cmap__hint {
-  margin: 4px 14px 8px; font-size: 11px; line-height: 1.4; color: rgba(217, 241, 238, 0.7); text-align: center;
-}
-.cmap__panel {
-  display: none;
-  margin: 0 12px 4px; padding: 14px 16px; border-radius: 12px;
-  background: rgba(255, 255, 255, 0.97); color: #1d2b2f;
-  font-size: 0.8rem; line-height: 1.5; text-align: left;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-  &.is-open { display: block; animation: cmap-in 0.25s ease-out; }
-  p { margin: 0 0 0.4em; }
-  ul { margin: 0.3em 0 0.4em 1.1em; padding: 0; }
-  li { margin: 0 0 0.25em; }
-  a { color: $primary-color; }
-}
-.cmap__close { float: right; border: 0; background: none; font-size: 22px; line-height: 1; cursor: pointer; color: #567; padding: 0 2px; }
-.cmap__ptitle { font-size: 1.25em; font-weight: 700; color: $primary-color; }
-.cmap__pinst { opacity: 0.75; font-size: 0.92em; }
-.cmap__pcard { border-top: 1px solid #e3ecec; padding-top: 0.6em; margin-top: 0.6em; }
-.cmap__pname { font-weight: 700; span { font-weight: 400; opacity: 0.65; font-size: 0.9em; } }
-.cmap__ppeople { color: #2c4b52; }
-.cmap__pchips .collab__type { margin-right: 4px; }
-.cmap__more { font-weight: 600; font-size: 0.92em; }
 .collab { scroll-margin-top: 80px; }
-.collab:target { box-shadow: 0 0 0 2px #ffcf6e; }
+.collab:target { box-shadow: 0 0 0 2px $primary-color; }

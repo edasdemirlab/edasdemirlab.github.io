@@ -14,17 +14,21 @@
   var W = 1000, H = 500;
   var view = { x: 0, y: 0, w: W, h: H };
   var anim = null;
+  var seg = [].slice.call(fig.querySelectorAll('.cmap__seg button'));
+  var chips = [].slice.call(fig.querySelectorAll('.cmap__chip'));
 
   function apply() {
     svg.setAttribute('viewBox', view.x + ' ' + view.y + ' ' + view.w + ' ' + view.h);
-    var k = W / view.w;
+    var k = W / view.w, sc = W / (svg.getBoundingClientRect().width || W);
     fig.style.setProperty('--k', k);
+    fig.style.setProperty('--s', sc);
     svg.querySelectorAll('.cmap__label').forEach(function (t) {
       var x = +t.dataset.x, y = +t.dataset.y;
-      t.setAttribute('x', x + (+t.dataset.dx) / k);
-      t.setAttribute('y', y + (+t.dataset.dy) / k);
+      t.setAttribute('x', x + (+t.dataset.dx) * sc / k);
+      t.setAttribute('y', y + (+t.dataset.dy) * sc / k);
     });
     fig.classList.toggle('is-zoomed', k > 2.2);
+    seg.forEach(function (b) { b.setAttribute('aria-pressed', String((b.dataset.act === 'eu') === (k > 2.2))); });
   }
   function clamp(v) {
     v.w = Math.min(W, Math.max(W / 14, v.w)); v.h = v.w * H / W;
@@ -76,7 +80,7 @@
   svg.addEventListener('dblclick', function (e) { var p = toSvg(e); zoomAt(p.x, p.y, 2, 350); });
   fig.addEventListener('pointerdown', function () { fig.classList.add('is-active'); });
 
-  fig.querySelectorAll('.cmap__controls button').forEach(function (b) {
+  fig.querySelectorAll('[data-act]').forEach(function (b) {
     b.addEventListener('click', function () {
       var a = b.dataset.act, cx = view.x + view.w / 2, cy = view.y + view.h / 2;
       if (a === 'in') zoomAt(cx, cy, 1.6, 300);
@@ -85,10 +89,6 @@
       else { go({ x: 0, y: 0, w: W }, 600); close(); }
     });
   });
-  var euBox = svg.querySelector('.cmap__eu');
-  function euGo() { go(euView(), 600); }
-  euBox.addEventListener('click', function () { if (!moved) euGo(); });
-  euBox.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); euGo(); } });
 
   // panel
   function esc(s) { return String(s == null ? '' : s); }
@@ -97,6 +97,7 @@
     panel.classList.remove('is-open'); panel.innerHTML = '';
     svg.querySelectorAll('.is-selected').forEach(function (n) { n.classList.remove('is-selected'); });
     fig.classList.remove('has-selection');
+    chips.forEach(function (b) { b.classList.remove('is-active'); });
   }
   function open(key) {
     var c = byKey[key]; if (!c) return;
@@ -121,11 +122,23 @@
     panel.innerHTML = h; panel.classList.add('is-open'); fig.classList.add('has-selection');
     panel.querySelector('.cmap__close').addEventListener('click', close);
     svg.querySelectorAll('[data-key]').forEach(function (n) { n.classList.toggle('is-selected', n.dataset.key === key); });
+    chips.forEach(function (b) { b.classList.toggle('is-active', b.dataset.key === key); });
   }
   svg.querySelectorAll('.cmap__node').forEach(function (n) {
     n.addEventListener('click', function (e) { e.stopPropagation(); if (moved) return; open(n.dataset.key); fig.classList.add('is-active'); });
     n.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(n.dataset.key); } });
   });
+  chips.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var c = byKey[b.dataset.key];
+      if (b.classList.contains('is-active')) { close(); return; }
+      var w = c.eu ? 300 : (c.key === 'ankara' ? 420 : 480);
+      if (c.key !== 'ankara' && !c.eu) w = Math.max(w, view.w > 600 ? 480 : view.w);
+      go({ x: c.x - w / 2, y: c.y - (w * H / W) / 2, w: w }, 650);
+      open(c.key);
+    });
+  });
+  window.addEventListener('resize', apply);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   apply();
 })();

@@ -122,8 +122,8 @@ coadvised:
 bsc:
   - year: 2026
     students: "Selin Doğan"
-    title: "Online ambulance dispatch with preemption: an event-driven optimization framework. Bilkent University, co-supervised with Bahar Y. Kara. Now MSc student at TU Delft."
-    title_tr: "Önceliklendirmeli çevrimiçi ambulans sevki: olay güdümlü bir optimizasyon çerçevesi. Bilkent Üniversitesi, Bahar Y. Kara ile ortak danışmanlık. Şu an TU Delft'te yüksek lisans öğrencisi."
+    title: "Online ambulance dispatch with preemption: an event-driven optimization framework. Research course project at Bilkent University, co-supervised with Bahar Y. Kara. Now MSc student at TU Delft."
+    title_tr: "Önceliklendirmeli çevrimiçi ambulans sevki: olay güdümlü bir optimizasyon çerçevesi. Bilkent Üniversitesi'nde araştırma dersi projesi, Bahar Y. Kara ile ortak danışmanlık. Şu an TU Delft'te yüksek lisans öğrencisi."
   - year: 2026
     students: "Mert Ali Yiğit"
     title: "Maximal covering location for wildfire surveillance: simulation and optimization. Worked 6 months as a TÜBİTAK 3501 scholar. Paper under review (major revision) at International Transactions in Operational Research."

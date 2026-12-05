@@ -24,7 +24,7 @@ translation: /lab/team/
 {% endif %}
 
 {% if site.data.lab.bsc.size > 0 %}
-## Lisans bitirme projeleri
+## Lisans öğrenci projeleri
 {% include lab_sections.html section="bsc" tr=true %}
 {% endif %}
 

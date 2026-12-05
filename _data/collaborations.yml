@@ -5,7 +5,8 @@
   partner_tr: "Buffalo Üniversitesi (SUNY), Endüstri ve Sistem Mühendisliği Bölümü"
   country: "USA"
   country_tr: "ABD"
-  people: "Prof. Rajan Batta, Esther Jose"
+  people: 'Prof. Rajan Batta, Michael D. Moskal II, <a href="https://www.engineering.iastate.edu/people/profile/estherjo">Esther Jose</a> (now at Iowa State University)'
+  people_tr: 'Prof. Dr. Rajan Batta, Michael D. Moskal II, <a href="https://www.engineering.iastate.edu/people/profile/estherjo">Esther Jose</a> (şu an Iowa State University)'
   status: "active"
   years: "2019 - today"
   items:
@@ -31,6 +32,57 @@
     - src: /assets/images/collab/informs2026_buffalo.jpg
       alt: "With Esther Jose and Rajan Batta at the 2026 INFORMS Annual Meeting, San Francisco"
       alt_tr: "Esther Jose ve Rajan Batta ile 2026 INFORMS Yıllık Toplantısı'nda, San Francisco"
+
+- partner: "Prof. Murat Köksalan, Middle East Technical University and University of Michigan"
+  partner_tr: "Prof. Dr. Murat Köksalan, Orta Doğu Teknik Üniversitesi ve Michigan Üniversitesi"
+  country: "Türkiye, USA"
+  country_tr: "Türkiye, ABD"
+  people: '<a href="https://michiganross.umich.edu/faculty-research/faculty/murat-koksalan">Murat Köksalan</a> (Ross School of Business, University of Michigan), <a href="https://ie.hacettepe.edu.tr/index.php?lang=en&id=academics">Diclehan Tezcaner Öztürk</a> (Hacettepe University)'
+  status: "active"
+  years: "2015 - today"
+  items:
+    - type: project
+      text: "Bi-Objective UAV Route Planning in Continuous Space, Air Force Office of Scientific Research (AFOSR), 2015 - 2017. PI: Murat Köksalan. Researchers: Erdi Dasdemir, Diclehan Tezcaner Öztürk, Hannan Tureci."
+      text_tr: "Bi-Objective UAV Route Planning in Continuous Space, Air Force Office of Scientific Research (AFOSR), 2015 - 2017. Yürütücü: Murat Köksalan. Araştırmacılar: Erdi Daşdemir, Diclehan Tezcaner Öztürk, Hannan Tureci."
+    - type: paper
+      text: "Dasdemir, Köksalan, Tezcaner Öztürk (2025). Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm. European Journal of Operational Research. INFORMS MCDM Junior Researcher Best Paper Award 2026."
+      link: "https://doi.org/10.1016/j.ejor.2024.11.015"
+    - type: paper
+      text: "Dasdemir, Batta, Köksalan, Tezcaner Öztürk (2022). UAV Routing for Reconnaissance Mission: A Multi-Objective Orienteering Problem with Time-Dependent Prizes and Multiple Connections. Computers & Operations Research."
+      link: "https://doi.org/10.1016/j.cor.2022.105882"
+    - type: paper
+      text: "Dasdemir, Köksalan, Tezcaner Öztürk (2020). A Flexible Reference Point-Based Multi-objective Evolutionary Algorithm: An Application to the UAV Route Planning Problem. Computers & Operations Research."
+      link: "https://doi.org/10.1016/j.cor.2019.104811"
+    - type: talk
+      text: "Joint talks at INFORMS 2016, 2019 and 2026, MCDM 2017 and 2019, the MCDA/M Summer School 2016, and YAEM 2017, 2018, 2019, 2021 and 2025."
+      text_tr: "INFORMS 2016, 2019 ve 2026, MCDM 2017 ve 2019, MCDA/M Yaz Okulu 2016 ve YAEM 2017, 2018, 2019, 2021 ve 2025'te ortak sunumlar."
+
+- partner: "Hacettepe University, Department of Industrial Engineering (colleagues)"
+  partner_tr: "Hacettepe Üniversitesi, Endüstri Mühendisliği Bölümü (bölüm arkadaşları)"
+  country: "Türkiye"
+  country_tr: "Türkiye"
+  people: '<a href="https://ie.hacettepe.edu.tr/index.php?lang=en&id=academics">Diclehan Tezcaner Öztürk, Murat Caner Testik, Özlem Müge Testik, Ceren Tuncer Şakar, Çağrı Koç, Volkan Sönmez</a>'
+  status: "active"
+  years: ""
+  items:
+    - type: project
+      text: "Hacettepe University BAP graduate thesis project, Multi-Objective In-Plant Logistics Optimization in Multi-Product Manufacturing Facilities. PI: Erdi Dasdemir. Researcher: Diclehan Tezcaner Öztürk."
+      text_tr: "Hacettepe Üniversitesi BAP lisansüstü tez projesi, Çok Ürünlü Üretim Tesislerinde Çok Amaçlı İç Lojistik Optimizasyonu. Yürütücü: Erdi Daşdemir. Araştırmacı: Diclehan Tezcaner Öztürk."
+    - type: project
+      text: "Co-advising graduate students: İrem Çatalkaya and Nimet Sevinç (main advisor Diclehan Tezcaner Öztürk), Burcu Altunoğlu Akınet (main advisor Çağrı Koç)."
+      text_tr: "Ortak tez danışmanlığı: İrem Çatalkaya ve Nimet Sevinç (ana danışman Diclehan Tezcaner Öztürk), Burcu Altunoğlu Akınet (ana danışman Çağrı Koç)."
+    - type: paper
+      text: "Atalay, Dasdemir, Testik (2025). UAV Mission Planning: Routing and Target Neutralization in Hostile Environments. Military Operations Research."
+      link: "https://doi.org/10.5711/1082598330305"
+    - type: paper
+      text: "Akduran, Dasdemir, Testik (2023). Bi-objective parameter setting problem of a genetic algorithm: an empirical study on traveling salesperson problem. Applied Intelligence."
+      link: "https://doi.org/10.1007/s10489-023-04972-z"
+    - type: paper
+      text: "Dasdemir, Testik, Tezcaner Öztürk, Tuncer Şakar, Güleryüz, Testik (2022). A multi-objective open vehicle routing problem with overbooking: Exact and heuristic solution approaches for an employee transportation problem. OMEGA."
+      link: "https://doi.org/10.1016/j.omega.2021.102587"
+    - type: talk
+      text: "Joint talks at IFORS 2026 (with Tezcaner Öztürk and Seçmen), INFORMS 2026 (with Altunoğlu and Koç), ICATCES 2018 (with the Testiks and Tuncer Şakar), GCHSE 2014 (with Sönmez and Testik) and ENBIS 2013 (with Testik)."
+      text_tr: "IFORS 2026 (Tezcaner Öztürk ve Seçmen ile), INFORMS 2026 (Altunoğlu ve Koç ile), ICATCES 2018 (Testik'ler ve Tuncer Şakar ile), GCHSE 2014 (Sönmez ve Testik ile) ve ENBIS 2013 (Testik ile) ortak sunumlar."
 
 - partner: "University of Southampton, School of Mathematical Sciences"
   partner_tr: "Southampton Üniversitesi, Matematik Bilimleri Okulu"
@@ -149,3 +201,18 @@
     - type: paper
       text: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Working paper."
       text_tr: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Çalışma makalesi."
+
+- partner: "Helmut Schmidt University, Hamburg"
+  partner_tr: "Helmut Schmidt Üniversitesi, Hamburg"
+  country: "Germany"
+  country_tr: "Almanya"
+  people: '<a href="https://www.hsu-hh.de/statistik/en/">Prof. Christian H. Weiß</a>, <a href="https://www.hsu-hh.de/compstat/sven-knoth">Prof. Sven Knoth</a>'
+  status: "past"
+  years: "2014 - 2016"
+  items:
+    - type: paper
+      text: "Dasdemir, Weiss, Testik, Knoth (2016). Evaluation of Phase I Analysis Scenarios on Phase II Performance of Control Charts for Autocorrelated Observations. Quality Engineering."
+      link: "https://doi.org/10.1080/08982112.2015.1104540"
+    - type: talk
+      text: "Phase I Analysis of Autocorrelated Time Series Data. ENBIS-14, Linz, 2014."
+      text_tr: "Phase I Analysis of Autocorrelated Time Series Data. ENBIS-14, Linz, 2014."

@@ -10,7 +10,7 @@
   var byKey = {};
   cities.forEach(function (c) { byKey[c.key] = c; });
   var T = tr ? { visit: 'Ziyaret', paper: 'Makale', project: 'Proje', talk: 'Sunum', close: 'Kapat', more: 'Ayrıntılar aşağıda', none: 'Bu şehir için kayıt yok.' }
-             : { visit: 'Visit', paper: 'Paper', project: 'Project', talk: 'Talks', close: 'Close', more: 'Full details below', none: 'No entries for this city.' };
+             : { visit: 'Visit', paper: 'Paper', project: 'Project', talk: 'Talk', close: 'Close', more: 'Full details below', none: 'No entries for this city.' };
   var W = 1000, H = 500;
   var view = { x: 0, y: 0, w: W, h: H };
   var anim = null;
@@ -114,7 +114,7 @@
       if (people) h += '<p class="cmap__ppeople">' + people + '</p>';
       var counts = {};
       (d.items || []).forEach(function (it) { counts[it.type] = (counts[it.type] || 0) + 1; });
-      h += '<p class="cmap__pchips">' + Object.keys(counts).map(function (t) { return '<span class="collab__type collab__type--' + t + '">' + counts[t] + ' ' + (T[t] || t) + '</span>'; }).join(' ') + '</p>';
+      h += '<p class="cmap__pchips">' + Object.keys(counts).map(function (t) { return '<span class="collab__type collab__type--' + t + '">' + counts[t] + ' ' + (T[t] || t) + (!tr && counts[t] > 1 ? 's' : '') + '</span>'; }).join(' ') + '</p>';
       var items = (d.items || []).slice(0, 4).map(function (it) { var tx = tr ? (it.text_tr || it.text) : it.text; return '<li>' + esc(tx).replace(/\. [^.]*$/, '') + (it.link ? ' <a href="' + it.link + '">' + (it.link.indexOf('doi.org') >= 0 ? 'DOI' : '↗') + '</a>' : '') + '</li>'; }).join('');
       if (items) h += '<ul>' + items + '</ul>';
       h += '<a class="cmap__more" href="#' + 'c-' + slug(d.partner) + '">' + T.more + ' ↓</a></div>';

@@ -211,12 +211,12 @@
       text_tr: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Çalışma makalesi."
 
 - partner: "Hacettepe University Hospitals"
-  cities: [ankara]
+  cities: [ankara, portland]
   partner_tr: "Hacettepe Üniversitesi Hastaneleri"
   country: "Türkiye"
   country_tr: "Türkiye"
-  people: '<a href="https://avesis.hacettepe.edu.tr/gsoydan">Prof. Güray Soydan</a>, Amir Shaygan (now in Portland, USA)'
-  people_tr: '<a href="https://avesis.hacettepe.edu.tr/gsoydan">Prof. Dr. Güray Soydan</a>, Amir Shaygan (şu an Portland, ABD)'
+  people: '<a href="https://avesis.hacettepe.edu.tr/gsoydan">Prof. Güray Soydan</a>, Dr. Amir Shaygan (now Oregon Health & Science University, Portland, USA)'
+  people_tr: '<a href="https://avesis.hacettepe.edu.tr/gsoydan">Prof. Dr. Güray Soydan</a>, Dr. Amir Shaygan (şu an Oregon Health & Science University, Portland, ABD)'
   status: "past"
   years: "2013 - 2017"
   items:

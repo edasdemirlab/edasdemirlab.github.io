@@ -13,12 +13,14 @@
       <span class="collab__meta">{% if include.tr %}{{ c.country_tr | default: c.country }}{% else %}{{ c.country }}{% endif %}{% if c.years != "" %} · {% endif %}{% if include.tr %}{{ c.years | replace: "today", "günümüz" }}{% else %}{{ c.years }}{% endif %}</span>
     </div>
     {% if c.people and c.people != "" %}<p class="collab__people">{{ c.people }}</p>{% endif %}
+    {% if c.abstract %}<p class="collab__abstract">{% if include.tr %}{{ c.abstract_tr | default: c.abstract }}{% else %}{{ c.abstract }}{% endif %}{% if c.more_link %} <a href="{{ c.more_link }}">{% if include.tr %}Bölüm sayfasında daha fazla bilgi{% else %}More information on the department page{% endif %}</a>{% endif %}</p>{% endif %}
     <ul class="collab__items">
     {% for it in c.items %}
       <li><span class="collab__type collab__type--{{ it.type }}">{% if include.tr %}{% case it.type %}{% when "visit" %}Ziyaret{% when "paper" %}Makale{% when "project" %}Proje{% else %}Sunum{% endcase %}{% else %}{% case it.type %}{% when "visit" %}Visit{% when "paper" %}Paper{% when "project" %}Project{% else %}Talks{% endcase %}{% endif %}</span>
       <span>{% if include.tr %}{{ it.text_tr | default: it.text }}{% else %}{{ it.text }}{% endif %}{% if it.link %} <a href="{{ it.link }}">{% if it.link contains "doi.org" %}DOI{% else %}{% if include.tr %}Bağlantı{% else %}Link{% endif %}{% endif %}</a>{% endif %}</span></li>
     {% endfor %}
     </ul>
+    {% if c.photos %}<div class="collab__photos">{% for ph in c.photos %}{% if include.tr %}{% assign alt = ph.alt_tr | default: ph.alt %}{% else %}{% assign alt = ph.alt %}{% endif %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{{ alt }}" loading="lazy"></a>{% endfor %}</div>{% endif %}
   </div>
 {% endfor %}
 </div>

@@ -1408,3 +1408,24 @@ a {
   background: $primary-color;
   color: #fff;
 }
+
+.collab p.collab__abstract {
+  margin: 0.5em 0 0.7em;
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+.collab__photos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  @media (max-width: 600px) { grid-template-columns: repeat(2, 1fr); }
+  gap: 0.5em;
+  margin-top: 0.8em;
+  a { display: block; }
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+}

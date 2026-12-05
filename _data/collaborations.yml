@@ -66,28 +66,48 @@
       text: "Short-Term Scientific Mission of COST Action ROAR-NET, 3 weeks, September 2026. Topic: interpretable multi-objective optimization."
       text_tr: "COST Action ROAR-NET Kısa Süreli Bilimsel Ziyareti (STSM), 3 hafta, Eylül 2026. Konu: yorumlanabilir çok amaçlı optimizasyon."
       link: "https://www.cost.eu/actions/CA22137/"
-- partner: "Simulation Meets Optimization (Erasmus+ Blended Intensive Programme)"
-  partner_tr: "Simulation Meets Optimization (Erasmus+ Karma Yoğun Program, BIP)"
+- partner: "Simulation Meets Optimization: Data-Informed Decision Support in Production and Service Systems (Erasmus+ BIP)"
+  partner_tr: "Simulation Meets Optimization: Üretim ve Hizmet Sistemlerinde Veriye Dayalı Karar Desteği (Erasmus+ Karma Yoğun Program, BIP)"
   country: "Germany, Czechia, Finland, Türkiye"
   country_tr: "Almanya, Çekya, Finlandiya, Türkiye"
   people: ""
   status: "active"
-  years: ""
+  years: "2026 - 2029"
+  abstract: "A four-year Erasmus+ Blended Intensive Programme run by four universities in four countries. Students from all partners build a production line model in Plant Simulation. Then they use optimization to set buffer capacities and lot sizes, and balance throughput against work-in-process inventory. Each edition has an online phase and one physical week at the host. Hosts: TH Nürnberg 2026, Hacettepe 2027, TU Liberec 2028, SeAMK 2029. Students earn 6 ECTS."
+  abstract_tr: "Dört ülkeden dört üniversitenin yürüttüğü dört yıllık bir Erasmus+ Karma Yoğun Programı. Tüm ortak kurumlardan öğrenciler Plant Simulation ile bir üretim hattı modeli kurar. Sonra optimizasyon ile tampon kapasitelerini ve parti büyüklüklerini belirler, çıktı ile süreç içi stok arasında denge kurar. Her yıl bir çevrim içi dönem ve ev sahibi kurumda bir yüz yüze hafta vardır. Ev sahipleri: TH Nürnberg 2026, Hacettepe 2027, TU Liberec 2028, SeAMK 2029. Öğrenciler 6 AKTS kazanır."
+  more_link: "https://ie.hacettepe.edu.tr/index.php?lang=en&id=bip"
   items:
     - type: project
-      text: "Project coordinator, together with the three partner coordinators below."
-      text_tr: "Proje koordinatörü. Aşağıdaki üç ortak kurum koordinatörüyle birlikte."
+      text: "Project coordinator for Hacettepe, together with the three partner coordinators below. I teach the optimization part (mathematical modelling with Gurobi)."
+      text_tr: "Hacettepe proje koordinatörü. Aşağıdaki üç ortak kurum koordinatörüyle birlikte. Optimizasyon kısmını (Gurobi ile matematiksel modelleme) ben veriyorum."
+    - type: visit
+      text: "2026 edition: physical week completed at TH Nürnberg, 30 November to 4 December 2026. 25 students, 10 of them from Hacettepe Industrial Engineering."
+      text_tr: "2026 dönemi: yüz yüze hafta TH Nürnberg'de tamamlandı, 30 Kasım - 4 Aralık 2026. 25 öğrenci, 10'u Hacettepe Endüstri Mühendisliği'nden."
     - type: project
-      text: "Philipp Gölzer, Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany."
-      link: "https://cris.fau.de/persons/103392136/"
+      text: "Prof. Dr.-Ing. Philipp Gölzer, Technische Hochschule Nürnberg Georg Simon Ohm, Germany (simulation)."
+      text_tr: "Prof. Dr.-Ing. Philipp Gölzer, Technische Hochschule Nürnberg Georg Simon Ohm, Almanya (simülasyon)."
+      link: "https://www.th-nuernberg.de/en/"
     - type: project
-      text: "Dr. František Koblasa, Technical University of Liberec, Department of Manufacturing Systems and Automation, Czechia."
-      text_tr: "Dr. František Koblasa, Liberec Teknik Üniversitesi, Üretim Sistemleri ve Otomasyon Bölümü, Çekya."
+      text: "Dr. František Koblasa, Technical University of Liberec, Department of Manufacturing Systems and Automation, Czechia (multi-objective optimization)."
+      text_tr: "Dr. František Koblasa, Liberec Teknik Üniversitesi, Üretim Sistemleri ve Otomasyon Bölümü, Çekya (çok amaçlı optimizasyon)."
       link: "https://en.ksa.tul.cz/department/staff/employees/id:2948/ing-frantisek-koblasa-ph-d-"
     - type: project
-      text: "Juha Hirvonen, Principal Lecturer, Seinäjoki University of Applied Sciences (SeAMK), School of Technology, Finland."
-      text_tr: "Juha Hirvonen, Baş Öğretim Görevlisi, Seinäjoki Uygulamalı Bilimler Üniversitesi (SeAMK), Teknoloji Okulu, Finlandiya."
+      text: "Juha Hirvonen, Principal Lecturer, Seinäjoki University of Applied Sciences (SeAMK), School of Technology, Finland (reinforcement learning applications)."
+      text_tr: "Juha Hirvonen, Baş Öğretim Görevlisi, Seinäjoki Uygulamalı Bilimler Üniversitesi (SeAMK), Teknoloji Okulu, Finlandiya (pekiştirmeli öğrenme uygulamaları)."
       link: "https://seamk.fi/en/research-and-development/digital-manufacturing/digital-factory"
+  photos:
+    - src: /assets/images/collab/bip2026_class.jpg
+      alt: "Programme coordinators with the BIP 2026 class in the lab at TH Nürnberg"
+      alt_tr: "Program koordinatörleri ve BIP 2026 sınıfı, TH Nürnberg laboratuvarında"
+    - src: /assets/images/collab/bip2026_teaching.jpg
+      alt: "Erdi Dasdemir teaching the optimization session in Nürnberg"
+      alt_tr: "Erdi Daşdemir Nürnberg'de optimizasyon dersini anlatıyor"
+    - src: /assets/images/collab/bip2026_hacettepe_team.jpg
+      alt: "Hacettepe students at TH Nürnberg, BIP 2026"
+      alt_tr: "Hacettepe öğrencileri TH Nürnberg'de, BIP 2026"
+    - src: /assets/images/collab/bip2026_group_evening.jpg
+      alt: "All BIP 2026 participants in front of TH Nürnberg"
+      alt_tr: "Tüm BIP 2026 katılımcıları TH Nürnberg önünde"
 - partner: "Bilkent University, Department of Industrial Engineering; Karlsruhe Institute of Technology (KIT)"
   partner_tr: "Bilkent Üniversitesi, Endüstri Mühendisliği Bölümü; Karlsruhe Teknoloji Enstitüsü (KIT)"
   country: "Türkiye, Germany"

@@ -12,7 +12,22 @@
       <h3>{% if include.tr %}{{ c.partner_tr | default: c.partner }}{% else %}{{ c.partner }}{% endif %}</h3>
       <span class="collab__meta">{% if include.tr %}{{ c.country_tr | default: c.country }}{% else %}{{ c.country }}{% endif %}{% if c.years != "" %} · {% endif %}{% if include.tr %}{{ c.years | replace: "today", "günümüz" }}{% else %}{{ c.years }}{% endif %}</span>
     </div>
-    {% if c.people and c.people != "" %}<p class="collab__people">{{ c.people }}</p>{% endif %}
+    {% if c.people and c.people != "" %}<p class="collab__people">{% if include.tr %}{{ c.people_tr | default: c.people }}{% else %}{{ c.people }}{% endif %}</p>{% endif %}
+    {% if c.partners %}
+    <div class="bip">
+      {% if c.badge %}<div class="bip__bar"><span class="bip__badge">{{ c.badge }}</span><span class="bip__flags">{% for pt in c.partners %}<img src="{{ '/assets/images/collab/flags/' | append: pt.flag | append: '.svg' | relative_url }}" alt="">{% endfor %}</span></div>{% endif %}
+      <div class="bip__partners">
+      {% for pt in c.partners %}
+        <a class="bip__partner" href="{{ pt.link }}">
+          {% if pt.photo %}<img class="bip__photo" src="{{ pt.photo | relative_url }}" alt="{{ pt.person }}">{% else %}{% assign nm = pt.person | split: " " %}<span class="bip__photo bip__photo--initials">{{ nm[-2] | slice: 0 }}{{ nm[-1] | slice: 0 }}</span>{% endif %}
+          <span class="bip__person">{% if include.tr %}{{ pt.person_tr | default: pt.person }}{% else %}{{ pt.person }}{% endif %}</span>
+          <span class="bip__role">{% if include.tr %}{{ pt.role_tr | default: pt.role }}{% else %}{{ pt.role }}{% endif %}</span>
+          <span class="bip__inst"><img src="{{ '/assets/images/collab/flags/' | append: pt.flag | append: '.svg' | relative_url }}" alt="">{% if include.tr %}{{ pt.institution_tr | default: pt.institution }}{% else %}{{ pt.institution }}{% endif %}</span>
+        </a>
+      {% endfor %}
+      </div>
+    </div>
+    {% endif %}
     {% if c.abstract %}<p class="collab__abstract">{% if include.tr %}{{ c.abstract_tr | default: c.abstract }}{% else %}{{ c.abstract }}{% endif %}{% if c.more_link %} <a href="{{ c.more_link }}">{% if include.tr %}Bölüm sayfasında daha fazla bilgi{% else %}More information on the department page{% endif %}</a>{% endif %}</p>{% endif %}
     <ul class="collab__items">
     {% for it in c.items %}

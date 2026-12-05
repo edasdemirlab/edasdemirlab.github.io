@@ -1711,3 +1711,11 @@ a.bip__partner {
 }
 .life__item > a { display: block; height: 100%; }
 .rx [hidden], .rx__item[hidden] { display: none !important; }
+
+/* small phones: keep masthead inside 360 px */
+@media (max-width: 400px) {
+  .masthead__inner-wrap { padding-left: 0.6em; padding-right: 0.6em; }
+  .masthead a.site-title { margin-right: 0.4em; font-size: 0.95em; }
+  .lang-switch { margin: 0 0.15em 0 0.3em; }
+  .lang-switch a { padding: 0.2em 0.5em; }
+}

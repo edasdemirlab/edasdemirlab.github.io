@@ -7,7 +7,7 @@
 <h2>{% if include.tr %}{% if st == "active" %}Devam eden işbirlikleri{% else %}Geçmiş işbirlikleri{% endif %}{% else %}{% if st == "active" %}Active collaborations{% else %}Past collaborations{% endif %}{% endif %}</h2>
 <div class="collabs">
 {% for c in shown %}
-  <div class="collab">
+  {% assign cid = c.partner | slugify: "latin" %}<div class="collab" id="c-{{ cid }}">
     <div class="collab__head">
       <h3>{% if include.tr %}{{ c.partner_tr | default: c.partner }}{% else %}{{ c.partner }}{% endif %}</h3>
       <span class="collab__meta">{% if include.tr %}{{ c.country_tr | default: c.country }}{% else %}{{ c.country }}{% endif %}{% if c.years != "" %} · {% endif %}{% if include.tr %}{{ c.years | replace: "today", "günümüz" }}{% else %}{{ c.years }}{% endif %}</span>

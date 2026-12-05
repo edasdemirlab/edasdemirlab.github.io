@@ -1577,3 +1577,67 @@ a.bip__partner {
 .cmap__sublabel { fill: #bfe3df; font-size: 11px; paint-order: stroke; stroke: #0a2830; stroke-width: 3px; }
 .cmap__stats { font-family: inherit; }
 .cmap, .cmap svg text { font-family: -apple-system, "Inter", "Segoe UI", Roboto, sans-serif; }
+
+/* Interactive map additions */
+.cmap { --k: 1; position: relative; display: block; }
+.cmap__stage { position: relative; touch-action: none; user-select: none; cursor: grab; }
+.cmap.is-dragging .cmap__stage { cursor: grabbing; }
+.cmap__bg { fill: transparent; }
+.cmap__landfill { fill: rgba(95, 211, 198, 0.05); stroke: rgba(150, 215, 210, 0.22); stroke-width: 0.6; vector-effect: non-scaling-stroke; opacity: 0; transition: opacity 0.4s; }
+.cmap.is-zoomed .cmap__landfill { opacity: 1; }
+.cmap.is-zoomed .cmap__land { opacity: 0.35; }
+.cmap__land { transition: opacity 0.4s; }
+.cmap__dot, .cmap__hit, .cmap__homedot, .cmap__pulse, .cmap__glow {
+  transform-box: fill-box; transform-origin: center; scale: calc(1 / var(--k));
+}
+.cmap__hit { fill: transparent; }
+.cmap__node { cursor: pointer; outline: none; }
+.cmap__node:hover .cmap__dot, .cmap__node:focus-visible .cmap__dot { fill: #ffcf6e; }
+.cmap__node.is-selected .cmap__dot { fill: #ffcf6e; stroke: #fff; stroke-width: 1.5; }
+.cmap__label { font-size: calc(13px / var(--k)); stroke-width: calc(3px / var(--k)); pointer-events: none; }
+.cmap__label--home { font-size: calc(15px / var(--k)); }
+.cmap__label--eu { opacity: 0; transition: opacity 0.3s; }
+.cmap.is-zoomed .cmap__label--eu { opacity: 1; }
+.cmap__node:hover .cmap__label, .cmap__node.is-selected .cmap__label { fill: #ffcf6e; opacity: 1; }
+.cmap__eu { cursor: zoom-in; outline: none; transition: opacity 0.3s; }
+.cmap__eu rect { fill: rgba(255, 207, 110, 0.04); stroke: rgba(255, 207, 110, 0.55); stroke-width: 1; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+.cmap__eu text { fill: #ffcf6e; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; }
+.cmap__eu:hover rect, .cmap__eu:focus-visible rect { fill: rgba(255, 207, 110, 0.1); }
+.cmap.is-zoomed .cmap__eu { opacity: 0; pointer-events: none; }
+.cmap.has-selection .cmap__arc:not(.is-selected) { opacity: 0.25; }
+.cmap__arc.is-selected { stroke-width: 2.6; opacity: 1; }
+.cmap__controls {
+  position: absolute; top: 10px; right: 10px; display: flex; gap: 4px;
+  button {
+    min-width: 30px; height: 30px; padding: 0 8px; border-radius: 8px; cursor: pointer;
+    font: 600 13px/1 -apple-system, "Inter", "Segoe UI", Roboto, sans-serif;
+    color: #d9f1ee; background: rgba(7, 28, 34, 0.75); border: 1px solid rgba(150, 215, 210, 0.35);
+    backdrop-filter: blur(4px);
+    &:hover, &:focus-visible { color: #0a2830; background: #ffcf6e; border-color: #ffcf6e; }
+  }
+}
+.cmap .cmap__hint {
+  margin: 4px 14px 8px; font-size: 11px; line-height: 1.4; color: rgba(217, 241, 238, 0.7); text-align: center;
+}
+.cmap__panel {
+  display: none;
+  margin: 0 12px 4px; padding: 14px 16px; border-radius: 12px;
+  background: rgba(255, 255, 255, 0.97); color: #1d2b2f;
+  font-size: 0.8rem; line-height: 1.5; text-align: left;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  &.is-open { display: block; animation: cmap-in 0.25s ease-out; }
+  p { margin: 0 0 0.4em; }
+  ul { margin: 0.3em 0 0.4em 1.1em; padding: 0; }
+  li { margin: 0 0 0.25em; }
+  a { color: $primary-color; }
+}
+.cmap__close { float: right; border: 0; background: none; font-size: 22px; line-height: 1; cursor: pointer; color: #567; padding: 0 2px; }
+.cmap__ptitle { font-size: 1.25em; font-weight: 700; color: $primary-color; }
+.cmap__pinst { opacity: 0.75; font-size: 0.92em; }
+.cmap__pcard { border-top: 1px solid #e3ecec; padding-top: 0.6em; margin-top: 0.6em; }
+.cmap__pname { font-weight: 700; span { font-weight: 400; opacity: 0.65; font-size: 0.9em; } }
+.cmap__ppeople { color: #2c4b52; }
+.cmap__pchips .collab__type { margin-right: 4px; }
+.cmap__more { font-weight: 600; font-size: 0.92em; }
+.collab { scroll-margin-top: 80px; }
+.collab:target { box-shadow: 0 0 0 2px #ffcf6e; }

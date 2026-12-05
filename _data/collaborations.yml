@@ -2,6 +2,7 @@
 # status: "active" or "past". Each "items" entry has a type: visit, paper, project, talk.
 # Only add confirmed facts. Entries with show: false are kept here but hidden.
 - partner: "University at Buffalo (SUNY), Department of Industrial and Systems Engineering"
+  cities: [buffalo, ames]
   partner_tr: "Buffalo Üniversitesi (SUNY), Endüstri ve Sistem Mühendisliği Bölümü"
   country: "USA"
   country_tr: "ABD"
@@ -34,6 +35,7 @@
       alt_tr: "Esther Jose ve Rajan Batta ile 2026 INFORMS Yıllık Toplantısı'nda, San Francisco"
 
 - partner: "Prof. Murat Köksalan, Middle East Technical University and University of Michigan"
+  cities: [annarbor, ankara]
   partner_tr: "Prof. Dr. Murat Köksalan, Orta Doğu Teknik Üniversitesi ve Michigan Üniversitesi"
   country: "Türkiye, USA"
   country_tr: "Türkiye, ABD"
@@ -58,6 +60,7 @@
       text_tr: "INFORMS 2016, 2019 ve 2026, MCDM 2017 ve 2019, MCDA/M Yaz Okulu 2016 ve YAEM 2017, 2018, 2019, 2021 ve 2025'te ortak sunumlar."
 
 - partner: "Hacettepe University, Department of Industrial Engineering (colleagues)"
+  cities: [ankara]
   partner_tr: "Hacettepe Üniversitesi, Endüstri Mühendisliği Bölümü (bölüm arkadaşları)"
   country: "Türkiye"
   country_tr: "Türkiye"
@@ -85,6 +88,7 @@
       text_tr: "IFORS 2026 (Tezcaner Öztürk ve Seçmen ile), INFORMS 2026 (Altunoğlu ve Koç ile), ICATCES 2018 (Testik'ler ve Tuncer Şakar ile), GCHSE 2014 (Sönmez ve Testik ile) ve ENBIS 2013 (Testik ile) ortak sunumlar."
 
 - partner: "University of Southampton, School of Mathematical Sciences"
+  cities: [southampton]
   partner_tr: "Southampton Üniversitesi, Matematik Bilimleri Okulu"
   country: "UK"
   country_tr: "İngiltere"
@@ -100,6 +104,7 @@
       text_tr: "Dasdemir, Singh. Optimization of Aerial Wildfire Suppression under Uncertain Fire Spread. Davetli sunum, IFORS 2026, Viyana, Temmuz 2026."
 
 - partner: "COST Action CA22137 ROAR-NET (Randomised Optimisation Algorithms Research Network)"
+  cities: [portsmouth]
   partner_tr: "COST Action CA22137 ROAR-NET (Rastgeleleştirilmiş Optimizasyon Algoritmaları Araştırma Ağı)"
   country: "Europe"
   country_tr: "Avrupa"
@@ -114,6 +119,7 @@
 
 # Waiting for details from Erdi (hidden until filled):
 - partner: "University of Portsmouth"
+  cities: [portsmouth]
   partner_tr: "Portsmouth Üniversitesi"
   country: "UK"
   country_tr: "İngiltere"
@@ -126,6 +132,7 @@
       text_tr: "COST Action ROAR-NET Kısa Süreli Bilimsel Ziyareti (STSM), 3 hafta, Eylül 2026. Konu: yorumlanabilir çok amaçlı optimizasyon."
       link: "https://www.cost.eu/actions/CA22137/"
 - partner: "Simulation Meets Optimization: Data-Informed Decision Support in Production and Service Systems (Erasmus+ BIP)"
+  cities: [nurnberg, liberec, seinajoki, ankara]
   partner_tr: "Simulation Meets Optimization: Üretim ve Hizmet Sistemlerinde Veriye Dayalı Karar Desteği (Erasmus+ Karma Yoğun Program, BIP)"
   country: "Germany, Czechia, Finland, Türkiye"
   country_tr: "Almanya, Çekya, Finlandiya, Türkiye"
@@ -191,6 +198,7 @@
       alt: "All BIP 2026 participants in front of TH Nürnberg"
       alt_tr: "Tüm BIP 2026 katılımcıları TH Nürnberg önünde"
 - partner: "Bilkent University, Department of Industrial Engineering; Karlsruhe Institute of Technology (KIT)"
+  cities: [ankara, karlsruhe]
   partner_tr: "Bilkent Üniversitesi, Endüstri Mühendisliği Bölümü; Karlsruhe Teknoloji Enstitüsü (KIT)"
   country: "Türkiye, Germany"
   country_tr: "Türkiye, Almanya"
@@ -203,6 +211,7 @@
       text_tr: "Doğan, Dasdemir, Kara, Nickel. Online Ambulance Dispatch with Preemption: An Event-Driven Optimization Framework. Çalışma makalesi."
 
 - partner: "Hacettepe University Hospitals"
+  cities: [ankara]
   partner_tr: "Hacettepe Üniversitesi Hastaneleri"
   country: "Türkiye"
   country_tr: "Türkiye"
@@ -222,6 +231,7 @@
       text_tr: "ENBIS-13 (Ankara, 2013) ve ENBIS-14 (Linz, 2014) ortak sunumlar."
 
 - partner: "Helmut Schmidt University, Hamburg"
+  cities: [hamburg]
   partner_tr: "Helmut Schmidt Üniversitesi, Hamburg"
   country: "Germany"
   country_tr: "Almanya"

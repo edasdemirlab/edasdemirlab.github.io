@@ -40,6 +40,19 @@
       text: "Visiting faculty, June 2024 - October 2024."
       text_tr: "Misafir öğretim üyesi, Haziran 2024 - Ekim 2024."
 
+- partner: "COST Action CA22137 ROAR-NET (Randomised Optimisation Algorithms Research Network)"
+  partner_tr: "COST Action CA22137 ROAR-NET (Rastgeleleştirilmiş Optimizasyon Algoritmaları Araştırma Ağı)"
+  country: "Europe"
+  country_tr: "Avrupa"
+  people: ""
+  status: "active"
+  years: ""
+  items:
+    - type: project
+      text: "Working group member. A European research network on randomised optimisation algorithms, such as evolutionary algorithms and metaheuristics."
+      text_tr: "Çalışma grubu üyesi. Evrimsel algoritmalar ve metasezgiseller gibi rastgeleleştirilmiş optimizasyon algoritmaları üzerine bir Avrupa araştırma ağı."
+      link: "https://www.cost.eu/actions/CA22137/"
+
 # Waiting for details from Erdi (hidden until filled):
 - partner: "University of Portsmouth"
   partner_tr: "Portsmouth Üniversitesi"
@@ -50,8 +63,9 @@
   years: "2026 - today"
   items:
     - type: visit
-      text: "COST Action Short-Term Scientific Mission, 3 weeks, September 2026. Topic: interpretable multi-objective optimization."
-      text_tr: "COST Action Kısa Süreli Bilimsel Ziyaret (STSM), 3 hafta, Eylül 2026. Konu: yorumlanabilir çok amaçlı optimizasyon."
+      text: "Short-Term Scientific Mission of COST Action ROAR-NET, 3 weeks, September 2026. Topic: interpretable multi-objective optimization."
+      text_tr: "COST Action ROAR-NET Kısa Süreli Bilimsel Ziyareti (STSM), 3 hafta, Eylül 2026. Konu: yorumlanabilir çok amaçlı optimizasyon."
+      link: "https://www.cost.eu/actions/CA22137/"
 - partner: "Simulation Meets Optimization project (Philipp, František, Juha)"
   show: false
 - partner: "Bilkent University, Department of Industrial Engineering; Karlsruhe Institute of Technology (KIT)"

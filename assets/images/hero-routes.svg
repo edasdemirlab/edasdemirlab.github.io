@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0a3540"/><stop offset=".55" stop-color="#0f4c5c"/><stop offset="1" stop-color="#156074"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+  </defs>
+  <rect width="1200" height="380" fill="url(#g)"/>
+  <rect width="1200" height="380" fill="url(#grid)"/>
+  <!-- Pareto front -->
+  <g transform="translate(790 55) scale(.82)">
+    <path d="M20 20 V300 H460" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="1.5"/>
+    <path d="M60 40 C 90 170, 170 240, 440 270" fill="none" stroke="#fff" stroke-opacity=".18" stroke-dasharray="4 6"/>
+    <g fill="#fff" fill-opacity=".14">
+      <circle cx="120" cy="120" r="4"/><circle cx="170" cy="80" r="4"/><circle cx="230" cy="150" r="4"/><circle cx="300" cy="120" r="4"/><circle cx="260" cy="210" r="4"/><circle cx="350" cy="190" r="4"/><circle cx="400" cy="150" r="4"/><circle cx="200" cy="230" r="4"/>
+    </g>
+    <g fill="#f4a58f">
+      <circle cx="62" cy="48" r="5"/><circle cx="78" cy="110" r="5"/><circle cx="108" cy="165" r="5"/><circle cx="150" cy="205" r="5"/><circle cx="210" cy="236" r="5"/><circle cx="290" cy="256" r="5"/><circle cx="370" cy="266" r="5"/><circle cx="440" cy="270" r="5"/>
+    </g>
+  </g>
+  <!-- UAV route -->
+  <path d="M830 330 L890 262 L950 296 L1000 200 L1065 160 L1120 70 L1180 100" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.6"/>
+  <g fill="#0a3540" stroke="#fff" stroke-opacity=".6" stroke-width="1.6">
+    <circle cx="830" cy="330" r="5"/><circle cx="890" cy="262" r="5"/><circle cx="950" cy="296" r="5"/><circle cx="1000" cy="200" r="5"/><circle cx="1065" cy="160" r="5"/><circle cx="1120" cy="70" r="5"/><circle cx="1180" cy="100" r="5"/>
+  </g>
+</svg>

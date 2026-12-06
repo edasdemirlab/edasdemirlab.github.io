@@ -1,0 +1,20 @@
+{% comment %} Conference event boxes from _data/conferences.yml. Abstracts and photos open on click. {% endcomment %}
+<div class="events">
+{% for e in site.data.conferences %}
+<div class="event">
+  <div class="event__head"><span class="event__name">{{ e.name }}</span><span class="event__meta">{{ e.place }} · {{ e.date }}</span></div>
+  {% if e.award %}<div class="event__award"><span class="event__badge">Award</span> Received the <a href="{{ e.award.link }}">{{ e.award.name }}</a> {{ e.award.text }}</div>{% endif %}
+  <ul class="event__talks">
+  {% for t in e.talks %}
+    <li><span class="event__title">{{ t.title }}</span>
+      <span class="event__authors">{{ t.authors }}{% if t.note %} · {{ t.note }}{% endif %}</span>
+      {% if t.abstract %}<details class="pill"><summary><span class="pill__icon">¶</span>Abstract</summary><p class="pill__body">{{ t.abstract }}</p></details>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+  {% if e.photos %}<details class="pill pill--photos"><summary><span class="pill__icon">▣</span>Photos <span class="pill__count">{{ e.photos | size }}</span></summary>
+    <div class="talk__photos">{% for ph in e.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{{ ph.alt }}" loading="lazy"></a>{% endfor %}</div>
+  </details>{% endif %}
+</div>
+{% endfor %}
+</div>

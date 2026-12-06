@@ -12,15 +12,15 @@
 
 # theme                  : "minimal-mistakes-jekyll" #activate for local hosting
 remote_theme           : "mmistakes/minimal-mistakes" #activate for github hosting
-minimal_mistakes_skin    : "contrast" #"dark" # "air", "aqua", "contrast", "default", "dirt", "neon", "mint", "plum", "sunrise"
+minimal_mistakes_skin    : "default" #"contrast", "dark" # "air", "aqua", "contrast", "default", "dirt", "neon", "mint", "plum", "sunrise"
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Dr. Dasdemir's Analytics Lab"
+title                    : "Erdi Daşdemir"
 title_separator          : "-"
 subtitle                 : # "Version 1.0" # site tagline that appears below site title in masthead
-name                     : "Erdi Dasdemir"
-description              : "A lab and blog for open source materials and tutorials on data analytics, programming and optimization."
+name                     : "Erdi Daşdemir"
+description              : "Erdi Daşdemir, Assistant Professor of Industrial Engineering at Hacettepe University. Research, teaching notes and tutorials on optimization and data analytics."
 url                      : "https://www.erdidasdemir.com"  #"https://www.edasdemirlab.github.io" #"https://erdidasdemir.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "edasdemirlab/edasdemirlab.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -91,7 +91,7 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
-    - "https://twitter.com/erdi_dasdemir"
+    - "https://x.com/erdi_dasdemir"
     - "https://www.facebook.com/erdidas"
     - "https://instagram.com/erdidasdemirr"
     - "https://www.linkedin.com/in/erdidasdemir"
@@ -107,64 +107,43 @@ analytics:
 
 # Site Author
 author:
-  name             : "Erdi Dasdemir (Ph.D.)"
+  name             : "Erdi Daşdemir, Ph.D."
   avatar           : "/assets/images/erdifoto/ed-vesika3.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Data and Optimization Scientist \n Assistant Professor"
-  location         : #"Turkey"
+  bio              : "Assistant Professor of Industrial Engineering. Operations research and optimization."
+  location         : "Ankara, Türkiye"
   email            : edasdemir@hacettepe.edu.tr
   links:
-    - label: "Email"
-      icon: "fas fa-fw fa-envelope-square"
-      url: #"mailto:edasdemir@hacettepe.edu.tr"  # author.email above already shows an Email link
-    - label: "ORCID"
-      icon: "fab fa-fw fa-orcid"
-      url: "https://orcid.org/0000-0003-3277-4177"
     - label: "Google Scholar"
       icon: "fas fa-fw fa-graduation-cap"
       url: "https://scholar.google.com/citations?user=EljRQW8AAAAJ"
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
-      url: #"https://erdidasdemir.com"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/edasdemirlab"
-    - label: "Linkedin"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0000-0003-3277-4177"
+    - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin-in"
       url: "https://www.linkedin.com/in/erdidasdemir/"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/erdi_dasdemir"
-    - label: "Youtube"
-      icon: "fab fa-fw fa-youtube"
-      url: "https://www.youtube.com/channel/UCelz8jQ2TuGDsm5ZS6MtxJQ"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/erdidasdemirr"
-    - label: "Facebook"
-      icon: "fab fa-fw fa-facebook-square"
-      url: #"https://facebook.com/erdidas"
+    - label: "X"
+      icon: "ed-x fa-fw"
+      url: "https://x.com/erdi_dasdemir"
+    - label: "CV (PDF)"
+      icon: "far fa-fw fa-file-alt"
+      url: "/assets/erdidocs/ErdiDasdemir-CV-English.pdf"
 
 # Site Footer
 footer:
   links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/edasdemirlab"
-    - label: "Linkedin"
+    - label: "Google Scholar"
+      icon: "fas fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=EljRQW8AAAAJ"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0000-0003-3277-4177"
+    - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin-in"
       url: "https://www.linkedin.com/in/erdidasdemir/"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/erdi_dasdemir"
-    - label: "Youtube"
-      icon: "fab fa-fw fa-youtube"
-      url: "https://www.youtube.com/channel/UCelz8jQ2TuGDsm5ZS6MtxJQ"
-    - label: "Facebook"
-      icon: "fab fa-fw fa-facebook-square"
-      url: #"https://facebook.com/erdidas"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/erdidasdemirr"
+    - label: "X"
+      icon: "ed-x fa-fw"
+      url: "https://x.com/erdi_dasdemir"
 
 
 
@@ -234,8 +213,7 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-paginate: 8 # amount of posts to show
-paginate_path: /page:num/
+# paginate removed 2026-12: home shows the 3 newest posts, the rest are under Posts
 timezone: Turkey # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
@@ -307,9 +285,6 @@ defaults:
       share: true
       related: true
       show_date: true
-
-
-defaults:
   # _pages
   - scope:
       path: ""
@@ -317,3 +292,18 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # research group pages (English)
+  - scope:
+      path: "_pages/lab"
+      type: pages
+    values:
+      author_profile: false
+      classes: wide
+  # research group pages (Turkish)
+  - scope:
+      path: "_pages/lab/tr"
+      type: pages
+    values:
+      locale: "tr-TR"
+      author_profile: false
+      classes: wide

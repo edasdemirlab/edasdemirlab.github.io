@@ -1,0 +1,158 @@
+{% comment %}
+  Research group home page blocks. Data: _data/lab_page.yml, _data/research.yml, _data/lab.yml.
+  Params: section (why | proof | research | life | path | faq), tr (true on Turkish pages).
+{% endcomment %}
+{% assign lp = site.data.lab_page %}
+{% assign rs = site.data.research %}
+{% assign lab = site.data.lab %}
+{% case include.section %}
+
+{% when "why" %}
+<div class="why">
+  {% for w in lp.why %}
+  <div class="why__card">
+    <span class="why__icon why__icon--{{ w.icon }}" aria-hidden="true">{% case w.icon %}
+      {% when "fire" %}<svg viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.2 1.2-3.6 2.3-4.6.3 1.6 1 2.6 2 3 0-3 .2-5.6.7-8.4z"/></svg>
+      {% when "globe" %}<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+      {% when "mic" %}<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+      {% when "award" %}<svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 21l5-3 5 3-1.5-7"/></svg>
+      {% when "factory" %}<svg viewBox="0 0 24 24"><path d="M3 21V10l6 4V10l6 4V5h6v16z"/></svg>
+      {% else %}<svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+    {% endcase %}</span>
+    <h3>{% if include.tr %}{{ w.title_tr }}{% else %}{{ w.title }}{% endif %}</h3>
+    <p>{% if include.tr %}{{ w.text_tr }}{% else %}{{ w.text }}{% endif %}</p>
+  </div>
+  {% endfor %}
+</div>
+
+{% when "proof" %}
+<div class="proof">
+  {% for p in lp.proof %}<div class="proof__item"><b>{{ p.big }}</b><span>{% if include.tr %}{{ p.label_tr }}{% else %}{{ p.label }}{% endif %}</span></div>{% endfor %}
+</div>
+
+{% when "areas" %}
+{% comment %} Research area cards. On the overview they link to the research page; on the research page they filter. {% endcomment %}
+<div class="areas">
+{% for t in rs.themes %}
+  <a class="area area--{{ t.key }}" href="{% if include.tr %}/tr/lab/arastirma/{% else %}/lab/research/{% endif %}?area={{ t.key }}#rx">
+    <b>{% if include.tr %}{{ t.name_tr }}{% else %}{{ t.name }}{% endif %}</b>
+    <span>{% if include.tr %}{{ t.text_tr }}{% else %}{{ t.text }}{% endif %}</span>
+    <em>{% if include.tr %}Çalışmaları gör{% else %}See the work{% endif %} &rarr;</em>
+  </a>
+{% endfor %}
+</div>
+
+{% when "research" %}
+<div class="rx" id="rx">
+  <div class="rx__areas" role="group" aria-label="{% if include.tr %}Alan seç{% else %}Filter by research area{% endif %}">
+    <button type="button" class="rx__card is-on" data-f="all"><b>{% if include.tr %}Tüm alanlar{% else %}All areas{% endif %}</b><span>{% if include.tr %}Her şeyi göster{% else %}Show everything{% endif %}</span></button>
+    {% for t in rs.themes %}<button type="button" class="rx__card rx__card--{{ t.key }}" data-f="{{ t.key }}"><b>{% if include.tr %}{{ t.name_tr }}{% else %}{{ t.name }}{% endif %}</b><span>{% if include.tr %}{{ t.text_tr }}{% else %}{{ t.text }}{% endif %}</span></button>{% endfor %}
+  </div>
+  <div class="rx__tabs" role="tablist">
+    <button type="button" role="tab" class="rx__tab is-on" data-tab="projects" aria-selected="true">{% if include.tr %}Projeler{% else %}Projects{% endif %} <span class="rx__n"></span></button>
+    <button type="button" role="tab" class="rx__tab" data-tab="papers" aria-selected="false">{% if include.tr %}Yayınlar{% else %}Publications{% endif %} <span class="rx__n"></span></button>
+    <button type="button" role="tab" class="rx__tab" data-tab="theses" aria-selected="false">{% if include.tr %}Tezler{% else %}Theses{% endif %} <span class="rx__n"></span></button>
+  </div>
+  <div class="rx__panel" data-tab="projects" id="projects">
+  <ul class="rx__list">
+  {% for x in rs.projects %}
+    <li class="rx__item" data-themes="{{ x.themes | join: ' ' }}">
+      <span class="rx__yr">{{ x.years }}</span>
+      <div class="rx__body">
+        <span class="rx__title">{% if include.tr %}{{ x.title_tr | default: x.title }}{% else %}{{ x.title }}{% endif %}</span>
+        <span class="rx__meta"><span class="rx__tag rx__tag--project">{{ x.funder }}</span> {% if include.tr %}{{ x.role_tr | default: x.role | replace: "PI", "Yürütücü" }}{% else %}{{ x.role }}{% endif %}</span>
+        {% include lab_abs.html x=x tr=include.tr %}
+      </div>
+    </li>
+  {% endfor %}
+  </ul>
+  </div>
+  <div class="rx__panel" data-tab="papers" id="publications" hidden>
+  <ul class="rx__list">
+  {% for x in rs.papers %}
+    <li class="rx__item" data-themes="{{ x.themes | join: ' ' }}">
+      <span class="rx__yr">{{ x.year }}</span>
+      <div class="rx__body">
+        <span class="rx__title">{% if x.link %}<a href="{{ x.link }}">{{ x.title }}</a>{% else %}{{ x.title }}{% endif %}</span>
+        <span class="rx__meta">{{ x.authors }} · <i>{{ x.venue }}</i></span>
+        {% if x.award %}<span class="rx__award">★ {% if include.tr %}{{ x.award_tr }}{% else %}{{ x.award }}{% endif %}</span>{% endif %}
+        {% include lab_abs.html x=x tr=include.tr %}
+      </div>
+    </li>
+  {% endfor %}
+  </ul>
+  </div>
+  <div class="rx__panel" data-tab="theses" id="theses" hidden>
+  <ul class="rx__list">
+  {% for x in lab.current %}
+    <li class="rx__item" data-themes="{{ x.themes | join: ' ' }}">
+      <span class="rx__yr rx__yr--now">{% if include.tr %}sürüyor{% else %}ongoing{% endif %}</span>
+      <div class="rx__body">
+        <span class="rx__title">{% if include.tr %}{{ x.topic_tr | default: x.topic }}{% else %}{{ x.topic }}{% endif %}</span>
+        <span class="rx__meta"><span class="rx__tag">{% if include.tr %}{% case x.degree %}{% when "PhD" %}Doktora{% when "BSc" %}Lisans{% else %}Yüksek lisans{% endcase %}{% else %}{{ x.degree }}{% endif %}</span> {{ x.name }}</span>
+        {% include lab_abs.html x=x tr=include.tr %}
+      </div>
+    </li>
+  {% endfor %}
+  {% for x in lab.coadvised %}
+    <li class="rx__item" data-themes="{{ x.themes | join: ' ' }}">
+      <span class="rx__yr rx__yr--now">{% if x.status == "ongoing" %}{% if include.tr %}sürüyor{% else %}ongoing{% endif %}{% else %}{{ x.status }}{% endif %}</span>
+      <div class="rx__body">
+        <span class="rx__title">{% if include.tr %}{{ x.topic_tr | default: x.topic }}{% else %}{{ x.topic }}{% endif %}</span>
+        <span class="rx__meta"><span class="rx__tag">{% if include.tr %}{% if x.degree == "PhD" %}Doktora{% else %}Yüksek lisans{% endif %}{% else %}{{ x.degree }}{% endif %}</span> {{ x.name }} · {% if include.tr %}ortak danışman (danışman: {{ x.advisor }}){% else %}co-advised (main advisor {{ x.advisor }}){% endif %}</span>
+        {% include lab_abs.html x=x tr=include.tr %}
+      </div>
+    </li>
+  {% endfor %}
+  {% for x in lab.alumni %}
+    <li class="rx__item" data-themes="{{ x.themes | join: ' ' }}">
+      <span class="rx__yr">{{ x.year }}</span>
+      <div class="rx__body">
+        <span class="rx__title">{% if include.tr %}{{ x.thesis_tr | default: x.thesis }}{% else %}{{ x.thesis }}{% endif %}</span>
+        <span class="rx__meta"><span class="rx__tag rx__tag--done">{% if include.tr %}YL tezi, tamamlandı{% else %}MS thesis, completed{% endif %}</span> {{ x.name }}</span>
+        {% include lab_abs.html x=x tr=include.tr %}
+      </div>
+    </li>
+  {% endfor %}
+  {% for x in lab.bsc %}
+    <li class="rx__item" data-themes="{{ x.themes | join: ' ' }}">
+      <span class="rx__yr">{{ x.year }}</span>
+      <div class="rx__body">
+        <span class="rx__title">{% if include.tr %}{{ x.title_tr | default: x.title }}{% else %}{{ x.title }}{% endif %}</span>
+        <span class="rx__meta"><span class="rx__tag rx__tag--done">{% if include.tr %}Lisans projesi{% else %}BSc project{% endif %}</span> {{ x.students }}</span>
+        {% include lab_abs.html x=x tr=include.tr %}
+      </div>
+    </li>
+  {% endfor %}
+  </ul>
+  </div>
+  <p class="rx__empty" hidden>{% if include.tr %}Bu alanda bu sekmede kayıt yok.{% else %}No entries for this area in this tab.{% endif %}</p>
+</div>
+<script>
+(function(){var r=document.getElementById('rx');if(!r)return;var cards=r.querySelectorAll('.rx__card'),tabs=r.querySelectorAll('.rx__tab'),panels=r.querySelectorAll('.rx__panel'),f='all',tab='projects';
+function run(){var shown=0;cards.forEach(function(c){c.classList.toggle('is-on',c.dataset.f===f)});
+panels.forEach(function(p){var n=0;p.querySelectorAll('.rx__item').forEach(function(it){var on=f==='all'||(' '+it.dataset.themes+' ').indexOf(' '+f+' ')>=0;it.hidden=!on;if(on)n++});
+var t=r.querySelector('.rx__tab[data-tab="'+p.dataset.tab+'"]');t.querySelector('.rx__n').textContent=n;p.hidden=p.dataset.tab!==tab;if(p.dataset.tab===tab)shown=n;});
+tabs.forEach(function(t){var on=t.dataset.tab===tab;t.classList.toggle('is-on',on);t.setAttribute('aria-selected',on)});r.querySelector('.rx__empty').hidden=shown>0;}
+cards.forEach(function(c){c.addEventListener('click',function(){f=c.dataset.f;run()})});
+tabs.forEach(function(t){t.addEventListener('click',function(){tab=t.dataset.tab;run()})});
+var q=(location.search.match(/[?&]area=([a-z]+)/)||[])[1];if(q&&r.querySelector('.rx__card[data-f="'+q+'"]'))f=q;
+var h=location.hash.replace('#','');if(h==='publications')tab='papers';if(h==='theses')tab='theses';run();})();
+</script>
+
+{% when "life" %}
+<div class="life">
+  {% for ph in lp.life %}<figure class="life__item{% if forloop.first %} life__item--big{% endif %}"><a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}"{% if ph.pos %} style="object-position: {{ ph.pos }}"{% endif %} alt="{% if include.tr %}{{ ph.alt_tr }}{% else %}{{ ph.alt }}{% endif %}" loading="lazy"></a><figcaption>{% if include.tr %}{{ ph.alt_tr }}{% else %}{{ ph.alt }}{% endif %}</figcaption></figure>{% endfor %}
+</div>
+
+{% when "path" %}
+<ol class="path">
+  {% for s in lp.path %}<li class="path__step"><span class="path__badge">{% if include.tr %}{{ s.step_tr }}{% else %}{{ s.step }}{% endif %}</span><h3>{% if include.tr %}{{ s.title_tr }}{% else %}{{ s.title }}{% endif %}</h3><p>{% if include.tr %}{{ s.text_tr }}{% else %}{{ s.text }}{% endif %}</p></li>{% endfor %}
+</ol>
+
+{% when "faq" %}
+<div class="faq">
+  {% for f in lp.faq %}<details class="faq__item"><summary>{% if include.tr %}{{ f.q_tr }}{% else %}{{ f.q }}{% endif %}</summary><p>{% if include.tr %}{{ f.a_tr }}{% else %}{{ f.a }}{% endif %}</p></details>{% endfor %}
+</div>
+
+{% endcase %}

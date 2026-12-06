@@ -1,25 +1,62 @@
-# main links
+# main links (masthead). titleTR / urlTR are used on Turkish pages.
 main:
   - title: "Home"
     titleTR: "Ana Sayfa"
     url: /
-  - title: "Personal"
+    urlTR: /tr/
+    icon: home
+  - title: "About me"
     titleTR: "Hakkımda"
-    description: "More about me"
+    description: "CV and more about me"
     url: /personal/
-  - title: "Lab"
-    titleTR: "Laboratuvar"
+    icon: person
+  - title: "Dasdemir Lab"
+    titleTR: "Daşdemir Lab"
     url: /lab/
-  - title: "Projects"
-    titleTR: "Projeler"
-    url: /projects/
-  - title: "Courses"
+    urlTR: /tr/lab/
+    icon: group
+    match: ["/lab/", "/tr/lab/", "/collaborations/", "/tr/isbirlikleri/"]
+    children:
+      - title: "Overview"
+        titleTR: "Genel bakış"
+        url: /lab/
+        urlTR: /tr/lab/
+      - title: "Research"
+        titleTR: "Araştırma"
+        url: /lab/research/
+        urlTR: /tr/lab/arastirma/
+      - title: "People"
+        titleTR: "Ekip"
+        url: /lab/team/
+        urlTR: /tr/lab/ekip/
+      - title: "Events and visits"
+        titleTR: "Etkinlikler ve ziyaretler"
+        url: /lab/events/
+        urlTR: /tr/lab/etkinlikler/
+      - title: "Collaborations"
+        titleTR: "İşbirlikleri"
+        url: /collaborations/
+        urlTR: /tr/isbirlikleri/
+      - title: "Join us"
+        titleTR: "Bize katıl"
+        url: /lab/join/
+        urlTR: /tr/lab/katil/
+  - title: "Teaching"
     titleTR: "Dersler"
     url: /courses/
+    icon: teach
+    match: ["/courses/", "/emu430"]
   - title: "Posts"
     titleTR: "Yazılar"
     url: /date-archive/
+    icon: posts
+    match: ["/date-archive/", "/categories/", "/tags/", "/20"]
 
 courses:
   - title: EMU430- Data Analytics
     url: /emu430-data-analytics/
+
+# breadcrumb labels for page paths (pages that are not posts)
+crumbs:
+  "/lab/": "Dasdemir Lab"
+  "/tr/lab/": "Daşdemir Lab"

@@ -1,39 +1,91 @@
-{% capture logo_path %}{{ site.logo }}{% endcapture %}
+{% comment %}
+  Two-row dark header (design A4). Row 1: name, language switch, Join button, phone menu button.
+  Row 2: main menu from _data/navigation.yml (main). Items with children get a dropdown.
+  On lab pages a third row shows the lab sub menu.
+{% endcomment %}
+{% assign page_lang = page.locale | default: site.locale | slice: 0,2 %}
+{% assign is_tr = false %}{% if page_lang == "tr" %}{% assign is_tr = true %}{% endif %}
+{% capture join_url %}{% if is_tr %}/tr/lab/katil/{% else %}/lab/join/{% endif %}{% endcapture %}
+{% capture home_url %}{% if is_tr %}/tr/lab/{% else %}/{% endif %}{% endcapture %}
 
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        {% unless logo_path == empty %}
-          <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
-        {% endunless %}
-        <a class="site-title" href="{{ '/' | relative_url }}">
-          {{ site.masthead_title | default: site.title }}
-          {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle }}</span>{% endif %}
-        </a>
-        <ul class="visible-links">
-          {%- for link in site.data.navigation.main -%}
-            <li class="masthead__menu-item">
-              <a href="{{ link.url | relative_url }}"{% if link.description %} title="{{ link.description }}"{% endif %}>{{link.title}} <span class="brxsmall"></span> <span class="masthead__menu-item-tr">{{link.titleTR}}</span></a>
+{%- comment -%} find the active main item {%- endcomment -%}
+{% assign active_main = "" %}{% assign section_item = nil %}
+{% for link in site.data.navigation.main %}
+  {% assign hit = false %}
+  {% if link.url == "/" %}
+    {% if page.url == "/" or page.url == "/tr/" %}{% assign hit = true %}{% endif %}
+  {% elsif link.icon == "posts" and page.collection == "posts" %}
+    {% assign hit = true %}
+  {% else %}
+    {% if page.url contains link.url %}{% assign hit = true %}{% endif %}
+    {% if link.urlTR and page.url contains link.urlTR %}{% assign hit = true %}{% endif %}
+    {% for m in link.match %}{% if page.url contains m %}{% assign hit = true %}{% endif %}{% endfor %}
+  {% endif %}
+  {% if hit %}{% assign active_main = link.title %}{% if link.children %}{% assign section_item = link %}{% endif %}{% endif %}
+{% endfor %}
 
-              <!-- <span style="font-size:80%;">{{link.titleTR}}</span> <a href="{{ link.url | relative_url }}"{% if link.description %} title="{{ link.description }}"{% endif %} style="font-size:60%; text-align:center;">{{link.titleTR}}</a>--->
-            </li>
-          {%- endfor -%}
+<header class="masthead mh" id="site-header">
+  <div class="mh__top">
+    <a class="mh__logo" href="{% if is_tr %}{{ '/tr/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}"><span class="mh__mark" aria-hidden="true">ED</span><span class="mh__name">{{ site.masthead_title | default: site.title }}</span></a>
+    <span class="mh__sp"></span>
+    {% if page.translation %}
+    <div class="mh__lng" aria-label="Language">
+      {% if is_tr %}<a href="{{ page.translation | relative_url }}" hreflang="en" lang="en">EN</a><span class="is-current" lang="tr">TR</span>
+      {% else %}<span class="is-current" lang="en">EN</span><a href="{{ page.translation | relative_url }}" hreflang="tr" lang="tr">TR</a>{% endif %}
+    </div>
+    {% endif %}
+    {% if site.search == true %}<button class="search__toggle mh__search" type="button"><span class="visually-hidden">{% if is_tr %}Sitede ara{% else %}Search the site{% endif %}</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>{% endif %}
+    <a class="mh__cta" href="{{ join_url | relative_url }}">{% if is_tr %}Gruba katıl{% else %}Join the group{% endif %}</a>
+    <button class="mh__burger" type="button" aria-controls="mh-drawer" aria-expanded="false"><span class="visually-hidden">{% if is_tr %}Menü{% else %}Menu{% endif %}</span><span class="mh__bars" aria-hidden="true"></span></button>
+  </div>
+  <nav class="mh__row" aria-label="{% if is_tr %}Ana menü{% else %}Main menu{% endif %}">
+    <ul class="mh__list">
+    {% for link in site.data.navigation.main %}
+      {% if is_tr %}{% assign t = link.titleTR | default: link.title %}{% assign u = link.urlTR | default: link.url %}{% else %}{% assign t = link.title %}{% assign u = link.url %}{% endif %}
+      <li class="mh__item{% if link.children %} has-sub{% endif %}{% if active_main == link.title %} is-on{% endif %}">
+        <a href="{{ u | relative_url }}"{% if active_main == link.title %} aria-current="page"{% endif %}>{% include nav_icon.html name=link.icon size=26 %}<span>{{ t }}</span>{% if link.children %}<span class="mh__caret" aria-hidden="true">▾</span>{% endif %}</a>
+        {% if link.children %}
+        <ul class="mh__sub">
+          {% for c in link.children %}{% if is_tr %}{% assign ct = c.titleTR | default: c.title %}{% assign cu = c.urlTR | default: c.url %}{% else %}{% assign ct = c.title %}{% assign cu = c.url %}{% endif %}
+          <li><a href="{{ cu | relative_url }}"{% if page.url == cu %} aria-current="page"{% endif %}>{{ ct }}</a></li>
+          {% endfor %}
         </ul>
-        {% if site.search == true %}
-        <button class="search__toggle" type="button">
-          <span class="visually-hidden">{{ site.data.ui-text[site.locale].search_label | default: "Toggle search" }}</span>
-          <i class="fas fa-search"></i>
-        </button>
         {% endif %}
-        <button class="greedy-nav__toggle hidden" type="button">
-          <span class="visually-hidden">{{ site.data.ui-text[site.locale].menu_label | default: "Toggle menu" }}</span>
-          <div class="navicon"></div>
-        </button>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
+      </li>
+    {% endfor %}
+    </ul>
+  </nav>
+  {% if section_item %}
+  <nav class="mh__sec" aria-label="{% if is_tr %}Daşdemir Lab menüsü{% else %}Dasdemir Lab menu{% endif %}">
+    <div class="mh__sec-in">
+      <span class="mh__sec-label">{% if is_tr %}{{ section_item.titleTR }}{% else %}{{ section_item.title }}{% endif %}</span>
+      {% for c in section_item.children %}{% if is_tr %}{% assign ct = c.titleTR | default: c.title %}{% assign cu = c.urlTR | default: c.url %}{% else %}{% assign ct = c.title %}{% assign cu = c.url %}{% endif %}
+      <a href="{{ cu | relative_url }}"{% if page.url == cu %} class="is-on" aria-current="page"{% endif %}>{{ ct }}</a>
+      {% endfor %}
+    </div>
+  </nav>
+  {% endif %}
+</header>
+
+<div class="mh-drawer" id="mh-drawer" hidden>
+  <div class="mh-drawer__p" role="dialog" aria-modal="true" aria-label="{% if is_tr %}Menü{% else %}Menu{% endif %}">
+    <div class="mh-drawer__top"><b>{{ site.masthead_title | default: site.title }}</b><button type="button" class="mh-drawer__x"><span class="visually-hidden">{% if is_tr %}Kapat{% else %}Close{% endif %}</span><span aria-hidden="true">×</span></button></div>
+    {% for link in site.data.navigation.main %}
+      {% if is_tr %}{% assign t = link.titleTR | default: link.title %}{% assign u = link.urlTR | default: link.url %}{% else %}{% assign t = link.title %}{% assign u = link.url %}{% endif %}
+      <a class="mh-drawer__a{% if active_main == link.title %} is-on{% endif %}" href="{{ u | relative_url }}">{% include nav_icon.html name=link.icon size=22 %}{{ t }}</a>
+      {% if link.children %}{% for c in link.children offset: 1 %}{% if is_tr %}{% assign ct = c.titleTR | default: c.title %}{% assign cu = c.urlTR | default: c.url %}{% else %}{% assign ct = c.title %}{% assign cu = c.url %}{% endif %}
+      <a class="mh-drawer__s{% if page.url == cu %} is-on{% endif %}" href="{{ cu | relative_url }}">{{ ct }}</a>
+      {% endfor %}{% endif %}
+    {% endfor %}
+    <div class="mh-drawer__foot">
+      {% if page.translation %}<div class="mh__lng mh__lng--light">{% if is_tr %}<a href="{{ page.translation | relative_url }}" lang="en">EN</a><span class="is-current">TR</span>{% else %}<span class="is-current">EN</span><a href="{{ page.translation | relative_url }}" lang="tr">TR</a>{% endif %}</div>{% endif %}
+      <a class="mh__cta" href="{{ join_url | relative_url }}">{% if is_tr %}Gruba katıl{% else %}Join the group{% endif %}</a>
     </div>
   </div>
 </div>
-
-<a style href="#"></a>
+<script>
+(function(){var d=document.getElementById('mh-drawer'),b=document.querySelector('.mh__burger');if(!d||!b)return;
+function set(o){d.hidden=!o;b.setAttribute('aria-expanded',o);document.documentElement.classList.toggle('mh-open',o);if(o)d.querySelector('.mh-drawer__x').focus();}
+b.addEventListener('click',function(){set(true)});d.querySelector('.mh-drawer__x').addEventListener('click',function(){set(false)});
+d.addEventListener('click',function(e){if(e.target===d)set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!d.hidden){set(false);b.focus();}});})();
+</script>

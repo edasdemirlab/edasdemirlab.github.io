@@ -13,7 +13,7 @@
 {% for link in site.data.navigation.main %}
   {% assign hit = false %}
   {% if link.url == "/" %}
-    {% if page.url == "/" %}{% assign hit = true %}{% endif %}
+    {% if page.url == "/" or page.url == "/tr/" %}{% assign hit = true %}{% endif %}
   {% elsif link.icon == "posts" and page.collection == "posts" %}
     {% assign hit = true %}
   {% else %}
@@ -26,7 +26,7 @@
 
 <header class="masthead mh" id="site-header">
   <div class="mh__top">
-    <a class="mh__logo" href="{{ '/' | relative_url }}"><span class="mh__mark" aria-hidden="true">ED</span><span class="mh__name">{{ site.masthead_title | default: site.title }}</span></a>
+    <a class="mh__logo" href="{% if is_tr %}{{ '/tr/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}"><span class="mh__mark" aria-hidden="true">ED</span><span class="mh__name">{{ site.masthead_title | default: site.title }}</span></a>
     <span class="mh__sp"></span>
     {% if page.translation %}
     <div class="mh__lng" aria-label="Language">

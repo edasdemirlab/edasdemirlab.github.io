@@ -3,6 +3,7 @@ main:
   - title: "Home"
     titleTR: "Ana Sayfa"
     url: /
+    urlTR: /tr/
     icon: home
   - title: "About me"
     titleTR: "Hakkımda"

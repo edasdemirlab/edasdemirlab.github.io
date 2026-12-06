@@ -4,7 +4,8 @@ layout: archive
 
 {{ content }}
 
-<h2 class="section-title" id="recent-posts">{{ site.data.ui-text[site.locale].recent_posts | default: "Recent Posts" }} <a href="{{ '/date-archive/' | relative_url }}">All posts &rarr;</a></h2>
+{% assign home_tr = false %}{% if page.locale contains "tr" %}{% assign home_tr = true %}{% endif %}
+<h2 class="section-title" id="recent-posts">{% if home_tr %}Son yazılar{% else %}Recent posts{% endif %} <a href="{{ '/date-archive/' | relative_url }}">{% if home_tr %}Tüm yazılar{% else %}All posts{% endif %} &rarr;</a></h2>
 
 {% comment %} Newest 3 posts. Posts with hide_from_home: true stay under Posts only. {% endcomment %}
 {% assign posts = site.posts | where_exp: "p", "p.hide_from_home != true" %}

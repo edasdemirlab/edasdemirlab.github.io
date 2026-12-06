@@ -4,19 +4,13 @@ layout: archive
 
 {{ content }}
 
-<h3 class="archive__subtitle">{{ site.data.ui-text[site.locale].recent_posts | default: "Recent Posts" }}</h3>
+<h2 class="section-title" id="recent-posts">{{ site.data.ui-text[site.locale].recent_posts | default: "Recent Posts" }} <a href="{{ '/date-archive/' | relative_url }}">All posts &rarr;</a></h2>
 
-{% if paginator %}
-  {% assign posts = paginator.posts %}
-{% else %}
-  {% assign posts = site.posts %}
-{% endif %}
-
+{% comment %} Newest 3 posts. Posts with hide_from_home: true stay under Posts only. {% endcomment %}
+{% assign posts = site.posts | where_exp: "p", "p.hide_from_home != true" %}
 {% assign entries_layout = page.entries_layout | default: 'list' %}
 <div class="entries-{{ entries_layout }}">
-  {% for post in posts %}
+  {% for post in posts limit: 3 %}
     {% include archive-single.html type=entries_layout %}
   {% endfor %}
 </div>
-
-{% include paginator.html %}

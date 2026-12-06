@@ -1,0 +1,43 @@
+{% comment %} Collaboration cards from _data/collaborations.yml. Params: tr (true on Turkish pages). {% endcomment %}
+{% assign statuses = "active,past" | split: "," %}
+{% for st in statuses %}
+{% assign group = site.data.collaborations | where: "status", st %}
+{% assign shown = group | where_exp: "c", "c.show != false" %}
+{% if shown.size > 0 %}
+<h2>{% if include.tr %}{% if st == "active" %}Devam eden işbirlikleri{% else %}Geçmiş işbirlikleri{% endif %}{% else %}{% if st == "active" %}Active collaborations{% else %}Past collaborations{% endif %}{% endif %}</h2>
+<div class="collabs">
+{% for c in shown %}
+  {% assign cid = c.partner | slugify: "latin" %}<div class="collab" id="c-{{ cid }}">
+    <div class="collab__head">
+      <h3>{% if include.tr %}{{ c.partner_tr | default: c.partner }}{% else %}{{ c.partner }}{% endif %}</h3>
+      <span class="collab__meta">{% if include.tr %}{{ c.country_tr | default: c.country }}{% else %}{{ c.country }}{% endif %}{% if c.years != "" %} · {% endif %}{% if include.tr %}{{ c.years | replace: "today", "günümüz" }}{% else %}{{ c.years }}{% endif %}</span>
+    </div>
+    {% if c.people and c.people != "" %}<p class="collab__people">{% if include.tr %}{{ c.people_tr | default: c.people }}{% else %}{{ c.people }}{% endif %}</p>{% endif %}
+    {% if c.partners %}
+    <div class="bip">
+      {% if c.badge %}<div class="bip__bar">{% if c.badge_logo %}<span class="bip__brand"><img class="bip__logo" src="{{ c.badge_logo | relative_url }}" alt="Erasmus+"><span class="bip__badge bip__badge--sub">{% if include.tr %}{{ c.badge_tr | default: c.badge }}{% else %}{{ c.badge }}{% endif %}</span></span>{% else %}<span class="bip__badge">{{ c.badge }}</span>{% endif %}<span class="bip__flags">{% for pt in c.partners %}<img src="{{ '/assets/images/collab/flags/' | append: pt.flag | append: '.svg' | relative_url }}" alt="">{% endfor %}</span></div>{% endif %}
+      <div class="bip__partners">
+      {% for pt in c.partners %}
+        <a class="bip__partner" href="{{ pt.link }}">
+          {% if pt.photo %}<img class="bip__photo" src="{{ pt.photo | relative_url }}" alt="{{ pt.person }}">{% else %}{% assign nm = pt.person | split: " " %}<span class="bip__photo bip__photo--initials">{{ nm[-2] | slice: 0 }}{{ nm[-1] | slice: 0 }}</span>{% endif %}
+          <span class="bip__person">{% if include.tr %}{{ pt.person_tr | default: pt.person }}{% else %}{{ pt.person }}{% endif %}</span>
+          <span class="bip__role">{% if include.tr %}{{ pt.role_tr | default: pt.role }}{% else %}{{ pt.role }}{% endif %}</span>
+          <span class="bip__inst"><img src="{{ '/assets/images/collab/flags/' | append: pt.flag | append: '.svg' | relative_url }}" alt="">{% if include.tr %}{{ pt.institution_tr | default: pt.institution }}{% else %}{{ pt.institution }}{% endif %}</span>
+        </a>
+      {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+    {% if c.abstract %}<p class="collab__abstract">{% if include.tr %}{{ c.abstract_tr | default: c.abstract }}{% else %}{{ c.abstract }}{% endif %}{% if c.more_link %} <a href="{{ c.more_link }}">{% if include.tr %}Bölüm sayfasında daha fazla bilgi{% else %}More information on the department page{% endif %}</a>{% endif %}</p>{% endif %}
+    <ul class="collab__items">
+    {% for it in c.items %}
+      <li><span class="collab__type collab__type--{{ it.type }}">{% if include.tr %}{% case it.type %}{% when "visit" %}Ziyaret{% when "paper" %}Makale{% when "project" %}Proje{% else %}Sunum{% endcase %}{% else %}{% case it.type %}{% when "visit" %}Visit{% when "paper" %}Paper{% when "project" %}Project{% else %}Talks{% endcase %}{% endif %}</span>
+      <span>{% if include.tr %}{{ it.text_tr | default: it.text }}{% else %}{{ it.text }}{% endif %}{% if it.link %} <a href="{{ it.link }}">{% if it.link contains "doi.org" %}DOI{% else %}{% if include.tr %}Bağlantı{% else %}Link{% endif %}{% endif %}</a>{% endif %}</span></li>
+    {% endfor %}
+    </ul>
+    {% if c.photos %}<div class="collab__photos">{% for ph in c.photos %}{% if include.tr %}{% assign alt = ph.alt_tr | default: ph.alt %}{% else %}{% assign alt = ph.alt %}{% endif %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{{ alt }}" loading="lazy"></a>{% endfor %}</div>{% endif %}
+  </div>
+{% endfor %}
+</div>
+{% endif %}
+{% endfor %}

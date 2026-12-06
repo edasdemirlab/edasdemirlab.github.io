@@ -1,0 +1,108 @@
+# Text blocks of the research group home page (/lab/ and /tr/lab/). Facts only. No emails.
+why:
+  - icon: fire
+    title: "Funded, real-world projects"
+    title_tr: "Destekli, gerçek projeler"
+    text: "Our TÜBİTAK 3501 project (2025-2028) plans wildfire response and surveillance. Students join it as paid scholars, from BSc onward."
+    text_tr: "TÜBİTAK 3501 projemiz (2025-2028) orman yangınlarında müdahale ve gözetlemeyi planlıyor. Öğrenciler lisanstan itibaren bursiyer olarak katılıyor."
+  - icon: globe
+    title: "An international network"
+    title_tr: "Uluslararası ağ"
+    text: "We work with partners in 12 cities and 6 countries. In 2026, 10 of our department's students joined our Erasmus+ program week in Nürnberg."
+    text_tr: "12 şehir ve 6 ülkede ortaklarla çalışıyoruz. 2026'da bölümümüzden 10 öğrenci Nürnberg'deki Erasmus+ program haftamıza katıldı."
+  - icon: mic
+    title: "Present your work abroad"
+    title_tr: "Çalışmanı yurt dışında sun"
+    text: "In 2026 our students co-authored talks at IFORS in Vienna and INFORMS in San Francisco."
+    text_tr: "2026'da öğrencilerimiz Viyana'daki IFORS ve San Francisco'daki INFORMS konferanslarında sunumların ortak yazarı oldu."
+  - icon: award
+    title: "Award-winning research"
+    title_tr: "Ödüllü araştırma"
+    text: "Our multi-objective work won the INFORMS MCDM Junior Researcher Best Paper Award 2026 (EJOR paper)."
+    text_tr: "Çok amaçlı çalışmamız 2026 INFORMS MCDM Genç Araştırmacı En İyi Makale Ödülü'nü kazandı (EJOR makalesi)."
+  - icon: factory
+    title: "Problems from industry"
+    title_tr: "Sanayiden problemler"
+    text: "Theses come from defense logistics, power plants, construction sites, factories and TV broadcasting."
+    text_tr: "Tezler savunma lojistiği, elektrik santralleri, inşaat sahaları, fabrikalar ve televizyon yayıncılığından geliyor."
+  - icon: code
+    title: "Skills that last"
+    title_tr: "Kalıcı beceriler"
+    text: "You learn modeling, Python, Gurobi, evolutionary algorithms and machine learning for optimization."
+    text_tr: "Modelleme, Python, Gurobi, evrimsel algoritmalar ve optimizasyon için makine öğrenmesi öğrenirsin."
+
+proof:
+  - big: "2026"
+    label: "INFORMS MCDM Junior Researcher Best Paper Award"
+    label_tr: "INFORMS MCDM Genç Araştırmacı En İyi Makale Ödülü"
+  - big: "EJOR · IJOC · Omega · C&OR"
+    label: "Journals where we publish"
+    label_tr: "Yayın yaptığımız dergiler"
+  - big: "Koopman Prize"
+    label: "INFORMS Military and Security Society, 2024"
+    label_tr: "INFORMS Askeri ve Güvenlik Topluluğu, 2024"
+  - big: "TU Delft"
+    label: "Where a BSc project student went for her MSc"
+    label_tr: "Lisans proje öğrencimizin yüksek lisans için gittiği yer"
+
+life:
+  - src: /assets/images/collab/bip2026_class.jpg
+    alt: "Erasmus+ BIP week, TH Nürnberg, 2026"
+    alt_tr: "Erasmus+ BIP haftası, TH Nürnberg, 2026"
+  - src: /assets/images/collab/bip2026_hacettepe_team.jpg
+    alt: "Hacettepe students at TH Nürnberg, 2026"
+    alt_tr: "Hacettepe öğrencileri TH Nürnberg'de, 2026"
+  - src: /assets/images/collab/bip2026_teaching.jpg
+    pos: "50% 65%"
+    alt: "Teaching optimization at TH Nürnberg, 2026"
+    alt_tr: "TH Nürnberg'de optimizasyon dersi, 2026"
+  - src: /assets/images/talks/informs2026_award.jpg
+    pos: "30% 85%"
+    alt: "INFORMS MCDM award, San Francisco, 2026"
+    alt_tr: "INFORMS MCDM ödülü, San Francisco, 2026"
+  - src: /assets/images/talks/ifors2026_talk.jpg
+    pos: "50% 80%"
+    alt: "Wildfire talk at IFORS, Vienna, 2026"
+    alt_tr: "IFORS'ta orman yangını sunumu, Viyana, 2026"
+  - src: /assets/images/talks/informs2026_talk.jpg
+    pos: "50% 85%"
+    alt: "Invited session talk at INFORMS, San Francisco, 2026"
+    alt_tr: "INFORMS davetli oturum sunumu, San Francisco, 2026"
+
+path:
+  - step: "BSc"
+    step_tr: "Lisans"
+    title: "Start early"
+    title_tr: "Erken başla"
+    text: "Join a funded project as a TÜBİTAK scholar, or do your graduation or research course project with us."
+    text_tr: "TÜBİTAK bursiyeri olarak bir projeye katıl ya da bitirme veya araştırma dersi projeni bizimle yap."
+  - step: "MS"
+    step_tr: "Yüksek lisans"
+    title: "Own a real problem"
+    title_tr: "Gerçek bir problemi üstlen"
+    text: "Write a thesis on a real problem, present it at a conference and turn it into a journal paper."
+    text_tr: "Gerçek bir problem üzerine tez yaz, bir konferansta sun ve bir dergi makalesine dönüştür."
+  - step: "PhD"
+    step_tr: "Doktora"
+    title: "Lead a research line"
+    title_tr: "Bir araştırma hattına liderlik et"
+    text: "Build new methods, work with our partners abroad and mentor younger students."
+    text_tr: "Yeni yöntemler geliştir, yurt dışındaki ortaklarımızla çalış ve genç öğrencilere yol göster."
+
+faq:
+  - q: "Do I need an industrial engineering degree?"
+    q_tr: "Endüstri mühendisliği mezunu olmam gerekiyor mu?"
+    a: "No. Mathematics, computer science, statistics and other engineering graduates are welcome."
+    a_tr: "Hayır. Matematik, bilgisayar, istatistik ve diğer mühendislik mezunlarına da açığız."
+  - q: "How good must my coding be?"
+    q_tr: "Ne kadar iyi kod yazmam gerekiyor?"
+    a: "Basic Python or R is enough to start. You will learn solvers such as Gurobi with us."
+    a_tr: "Başlamak için temel Python veya R yeterli. Gurobi gibi çözücüleri bizimle öğrenirsin."
+  - q: "Is there funding?"
+    q_tr: "Burs imkânı var mı?"
+    a: "Project scholarships open when our funded projects have positions. TÜBİTAK BİDEB 2210 (MS) and 2211 (PhD) are also good options."
+    a_tr: "Destekli projelerimizde pozisyon açıldığında proje bursu veriyoruz. TÜBİTAK BİDEB 2210 (YL) ve 2211 (doktora) de iyi seçenekler."
+  - q: "How do I start?"
+    q_tr: "Nasıl başlarım?"
+    a: "Read the join page, then write to me with your CV and the theme that interests you."
+    a_tr: "Katılım sayfasını oku, sonra özgeçmişin ve ilgilendiğin alanla bana yaz."

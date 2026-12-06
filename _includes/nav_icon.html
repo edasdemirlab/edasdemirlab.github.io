@@ -1,0 +1,8 @@
+{%- capture p -%}{%- case include.name -%}
+{%- when "home" -%}<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>
+{%- when "person" -%}<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>
+{%- when "group" -%}<circle cx="8" cy="9" r="3"/><circle cx="17" cy="9" r="3"/><path d="M2 20c1-3 3.5-5 6-5s5 2 6 5M13 15.5c1.2-.3 2.6-.5 4-.5 2.5 0 4.5 2 5 5"/>
+{%- when "teach" -%}<path d="M2 8l10-4 10 4-10 4z"/><path d="M6 10v5c3 2 9 2 12 0v-5"/>
+{%- when "posts" -%}<path d="M5 4h11l3 3v13H5z"/><path d="M9 10h6M9 14h6"/>
+{%- endcase -%}{%- endcapture -%}
+<svg class="nav-ic" width="{{ include.size | default: 24 }}" height="{{ include.size | default: 24 }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ p }}</svg>

@@ -1,26 +1,75 @@
 ---
 layout: home
-author_profile: true
+author_profile: false
 classes: wide
 entries_layout: grid
+excerpt: "Assistant Professor working on operations research: multi-objective optimization, evolutionary algorithms, UAV routing and forest firefighting."
+header:
+  overlay_image: /assets/images/hero-routes.svg
+  overlay_filter: "linear-gradient(90deg, rgba(10,53,64,.95) 0%, rgba(10,53,64,.75) 55%, rgba(10,53,64,.35) 100%)"
+  kicker: "Industrial Engineering · Hacettepe University"
+  photo: /assets/images/erdifoto/ed-vesika3.jpg
+  links:
+    - label: "Google Scholar"
+      icon: "fas fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=EljRQW8AAAAJ"
+    - label: "ORCID"
+      icon: "fab fa-orcid"
+      url: "https://orcid.org/0000-0003-3277-4177"
+    - label: "LinkedIn"
+      icon: "fab fa-linkedin-in"
+      url: "https://www.linkedin.com/in/erdidasdemir/"
+    - label: "CV (PDF)"
+      icon: "far fa-file-alt"
+      url: "/assets/erdidocs/ErdiDasdemir-CV-English.pdf"
+    - label: "Email"
+      icon: "fas fa-envelope"
+      url: "mailto:edasdemir@hacettepe.edu.tr"
+  stats:
+    - n: 12
+      label: "journal papers"
+      url: /lab/research/#publications
+    - n: 2
+      label: "INFORMS prizes"
+      url: /lab/events/
+    - n: 12
+      label: "partner cities"
+      url: /collaborations/
+  actions:
+    - label: "Join the research group"
+      url: /lab/
+      class: btn--light
+    - label: "Read my posts"
+      url: "#recent-posts"
 ---
 
-<img src="/assets/images/erdifoto/ed-banner.png" alt="AddOptimizationToYourLife" class="erdi_homebanner">
+{% if true %}
+<div class="home-intro">
+  <p class="lead-p">I build mathematical models and algorithms that help people make hard decisions: where to send firefighting teams, how to route drones, how to run a factory with less waste. I do this with my students in the <a href="/lab/">Dasdemir Research Group</a> and with partners in industry and at universities abroad. If you want to study with me or work together, please <a href="mailto:edasdemir@hacettepe.edu.tr">write to me</a>.</p>
+</div>
 
-<article class="erdi_decreasefontsize erdi_justify">
-  <p>
-    Hello! Welcome to my analytics lab. Here I share my research, teaching notes, tutorials and the projects I build with mathematical optimization and data analytics. Posts are in English and Turkish.
-  <br>
-  <br>
-    I am a Ph.D. in Operations Research (OR) and an Assistant Professor in the Department of Industrial Engineering at Hacettepe University. My research is on multi-objective optimization, vehicle routing and scheduling, and forest firefighting. I also work with industry partners on their optimization and data science problems.
-  <br>
-  <br>
-    I write most of my code in Python and R, and I use the GUROBI solver for mathematical optimization.
-  <br>
-  <br>
-    New to OR? This Forbes article is a good start: <a href="https://www.forbes.com/sites/forbestechcouncil/2021/12/20/operations-research-analyst-the-fastest-growing-job-youve-never-heard-of/amp/" target="_blank">"Operations research analyst: the fastest-growing job you've never heard of."</a>
-  <br>
-  <br>
-    If you have any questions, please feel free to contact me.
-  </p>
-</article>
+<div class="feature__wrapper highlights">
+  <div class="feature__item is-accent">
+    <span class="tag">Award</span>
+    <h3>INFORMS Koopman Prize 2024</h3>
+    <p>For our paper on UAV information collection missions in INFORMS Journal on Computing.</p>
+  </div>
+  <div class="feature__item is-accent">
+    <span class="tag">Project · 2025-2028</span>
+    <h3>TÜBİTAK 3501, PI</h3>
+    <p>Optimization of response and surveillance in forest firefighting using operations research approaches.</p>
+  </div>
+  <div class="feature__item is-primary">
+    <span class="tag">Research group</span>
+    <h3>Dasdemir Research Group</h3>
+    <p>I am accepting MS and PhD students. <a href="/lab/">See the group &rarr;</a></p>
+  </div>
+</div>
+
+<h2 class="section-title">Selected publications <a href="/personal/#journal-publications">All publications &rarr;</a></h2>
+<ul class="pubs">
+  <li><span class="yr">2026</span><div><a class="t" href="https://doi.org/10.1016/j.ejor.2025.09.019" target="_blank" rel="noopener">Scheduling and routing with degradation-triggered job arrivals: An application to forest firefighting with an unmanned aerial vehicle fleet</a><span class="m">Dasdemir, E., Jose, E., Batta, R. · European Journal of Operational Research</span></div></li>
+  <li><span class="yr">2025</span><div><a class="t" href="https://doi.org/10.1016/j.ejor.2024.11.015" target="_blank" rel="noopener">Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm</a><span class="m">Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D. · European Journal of Operational Research</span></div></li>
+  <li><span class="yr">2023</span><div><a class="t" href="https://doi.org/10.1287/ijoc.2022.1245" target="_blank" rel="noopener">Unmanned Aerial Vehicle Information Collection Missions with Uncertain Characteristics</a><span class="m">Moskal, M. D., Dasdemir, E., Batta, R. · INFORMS Journal on Computing</span> <span class="badge">Koopman Prize 2024</span></div></li>
+</ul>
+{% endif %}

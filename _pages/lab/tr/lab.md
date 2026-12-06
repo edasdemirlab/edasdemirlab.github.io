@@ -1,33 +1,42 @@
 ---
-title: "Hacettepe Yöneylem Araştırması ve Analitik Yöntemler Laboratuvarı (HORAL)"
+title: "Daşdemir Araştırma Grubu"
 permalink: /tr/lab/
-layout: single
-author_profile: true
+translation: /lab/
+excerpt: "Gerçek ve önemli problemleri çöz: orman yangınları, insansız hava araçları, fabrikalar. Optimizasyon, kod ve yapay zekâ öğren, çalışmanı yayınla ve dünyada sun."
+header:
+  overlay_image: /assets/images/collab/bip2026_class.jpg
+  overlay_filter: "linear-gradient(90deg, rgba(10,53,64,.92) 0%, rgba(10,53,64,.7) 50%, rgba(10,53,64,.25) 100%)"
+  kicker: "Hacettepe Üniversitesi · Endüstri Mühendisliği Bölümü · Ankara"
+  actions:
+    - label: "Bize katıl"
+      url: /tr/lab/katil/
+      class: btn--light
+    - label: "Araştırmalarımız"
+      url: /tr/lab/arastirma/
 ---
-{% include lab_style.html %}
-<p style="text-align:right"><a href="/lab/">English</a></p>
 
-Belirsizlik altındaki zor kararlar için optimizasyon ve analitik yöntemler geliştiriyoruz: araçlar nereye gitmeli, ne zaman harekete geçilmeli, birden fazla amaç nasıl dengelenmeli. Ana uygulama alanlarımız insansız hava aracı rotalama, orman yangınıyla mücadele ve sanayi problemleri.
+<p class="lead-p">Daşdemir Araştırma Grubu, Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü'nde Dr. Erdi Daşdemir'in ekibidir. Zor kararlar için matematiksel modeller ve algoritmalar geliştiriyoruz, sonra bunları gerçek sahada test ediyoruz.</p>
 
-Bu sayfa, Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü'ndeki HORAL içinde Dr. Erdi Daşdemir'in ekibini tanıtır.
+<p class="group-note">Grubumuz HORAL'ın (Hacettepe Yöneylem Araştırması ve Analitik Yöntemler Laboratuvarı) bir parçasıdır.</p>
 
-{% assign phd = site.data.lab.current | where: "degree", "PhD" | size %}
-{% assign ms = site.data.lab.current | where: "degree", "MS" | size %}
-<div class="lab-numbers">
-  <div><b>{{ phd }}</b>doktora öğrencisi</div>
-  <div><b>{{ ms }}</b>yüksek lisans öğrencisi</div>
-  <div><b>3</b>yüksek lisans mezunu</div>
-  <div><b>1</b>TÜBİTAK 3501 projesi</div>
-</div>
+{% include lab_sections.html section="stats" tr=true %}
 
-<a href="/tr/lab/katil/" class="btn btn--primary btn--large">Bize katıl</a> <a href="/tr/lab/ekip/" class="btn btn--inverse btn--large">Ekibi tanı</a>
+<h2 class="section-title">Neden bize katılmalısın?</h2>
+{% include lab_home.html section="why" tr=true %}
 
-## Araştırma alanları
-<div class="lab-themes">
-  <div class="lab-theme"><b>Çok amaçlı optimizasyon</b><br>Çelişen amaçlar arasında iyi dengeyi bulan kesin yöntemler ve evrimsel algoritmalar.</div>
-  <div class="lab-theme"><b>İHA rotalama ve çizelgeleme</b><br>Risk ve belirsizlik altında insansız hava aracı rota ve görev planlama.</div>
-  <div class="lab-theme"><b>Orman yangınıyla mücadele</b><br>Orman yangınlarında müdahale ve gözetleme planlaması. TÜBİTAK 3501 projesi, 2025-2028.</div>
-  <div class="lab-theme"><b>Sanayi için analitik</b><br>Sanayi ortaklarıyla geliştirilen tahmin ve optimizasyon modelleri.</div>
-</div>
+{% include lab_home.html section="proof" tr=true %}
 
-Yayınlarımız için [yayın listesine](/personal/#journal-publications) bakabilirsiniz.
+<h2 class="section-title" id="arastirma">Araştırma alanları <a href="/tr/lab/arastirma/">Tüm araştırma &rarr;</a></h2>
+<p class="section-sub">Bir alan seç; projeleri, yayınları ve tezleri gör.</p>
+{% include lab_home.html section="areas" tr=true %}
+
+<h2 class="section-title">Ekip <a href="/tr/lab/ekip/">Tüm ekip &rarr;</a></h2>
+{% include lab_sections.html section="team" tr=true %}
+
+<h2 class="section-title">Son etkinlikler <a href="/tr/lab/etkinlikler/">Tüm etkinlikler ve ziyaretler &rarr;</a></h2>
+{% include events_timeline.html limit=4 tr=true %}
+
+<h2 class="section-title">Grupta hayat</h2>
+{% include lab_home.html section="life" tr=true %}
+
+{% include lab_sections.html section="cta" tr=true %}

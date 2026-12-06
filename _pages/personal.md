@@ -1,5 +1,5 @@
 ---
-title: Personal
+title: About me
 permalink: /personal/
 layout: single
 # classes: wide

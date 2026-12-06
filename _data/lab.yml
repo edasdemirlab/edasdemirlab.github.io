@@ -1,53 +1,86 @@
-# Erdi Dasdemir's team in HORAL. Do not add emails or phone numbers.
+# Dasdemir Research Group (Daşdemir Araştırma Grubu), part of HORAL. Do not add emails or phone numbers.
 # photo: put a square image in /assets/images/lab/ and write its path. Empty = initials.
 current:
   - name: "Mustafa Erdem Bakır"
     degree: "PhD"
     start: ""
-    topic: ""
-    topic_tr: ""
+    topic: "Decision support system for UAV scheduling"
+    topic_tr: "İHA çizelgeleme için karar destek sistemi"
+    themes: [uav]
+    abstract: ""
+    abstract_tr: ""
     photo: ""
     link: ""
   - name: "Hüseyin Emre Bacak"
     degree: "MS"
     start: ""
-    topic: ""
-    topic_tr: ""
+    topic: "A multi-objective evolutionary algorithm with an application to bi-objective wildfire suppression"
+    topic_tr: "Çok amaçlı bir evrimsel algoritma ve iki amaçlı orman yangını söndürme uygulaması"
+    themes: [mo, fire]
+    abstract: ""
+    abstract_tr: ""
     photo: ""
     link: ""
   - name: "Ömer Furkan Demirci"
     degree: "MS"
     start: ""
-    topic: ""
-    topic_tr: ""
+    topic: "Reducing the search space in combinatorial optimization problems via machine learning-guided variable fixing and reinforcement learning"
+    topic_tr: "Kombinatoryal optimizasyon problemlerinde makine öğrenmesi destekli değişken sabitleme ve pekiştirmeli öğrenme ile arama uzayının daraltılması"
+    themes: [learn]
+    abstract: ""
+    abstract_tr: ""
     photo: ""
     link: ""
   - name: "Eda Gönen"
     degree: "MS"
     start: ""
-    topic: ""
-    topic_tr: ""
+    topic: "Decision support in film release planning: broadcast timeline placement based on audience measurement forecasting"
+    topic_tr: "Film yayın planlamasında karar desteği: izleyici ölçümü tahminine dayalı yayın zaman çizelgesi yerleşimi"
+    themes: [industry, learn]
+    abstract: ""
+    abstract_tr: ""
     photo: ""
     link: ""
   - name: "Ahmet Taha Karakaya"
     degree: "MS"
     start: ""
-    topic: ""
-    topic_tr: ""
+    topic: "Operations research approaches for the optimization of logistics processes on construction sites"
+    topic_tr: "İnşaat sahalarında lojistik süreçlerin optimizasyonu için yöneylem araştırması yaklaşımları"
+    themes: [industry]
+    abstract: ""
+    abstract_tr: ""
     photo: ""
     link: ""
   - name: "Murat Seçmen"
     degree: "MS"
     start: ""
-    topic: ""
-    topic_tr: ""
+    topic: "Multi-objective in-plant logistics optimization in multi-product manufacturing facilities"
+    topic_tr: "Çok ürünlü üretim tesislerinde çok amaçlı iç lojistik optimizasyonu"
+    themes: [mo, industry]
+    abstract: ""
+    abstract_tr: ""
     photo: ""
     link: ""
   - name: "Mert Yıldız"
     degree: "MS"
     start: ""
-    topic: ""
-    topic_tr: ""
+    topic: "Profit optimization for combined cycle natural gas turbine power plants"
+    topic_tr: "Kombine çevrimli doğalgaz türbinli elektrik santrali için kâr optimizasyonu"
+    themes: [industry]
+    abstract: ""
+    abstract_tr: ""
+    photo: ""
+    link: ""
+  - name: "Yarkın Özkütük"
+    degree: "BSc"
+    role: "TÜBİTAK 3501 scholar"
+    role_tr: "TÜBİTAK 3501 bursiyeri"
+    start: ""
+    topic: "A time-expanded network flow model for fire evacuation routing in large buildings"
+    topic_tr: "Büyük binalarda yangın tahliyesi rotalaması için zaman genişletilmiş ağ akış modeli"
+    themes: [fire]
+    abstract: ""
+    abstract_tr: ""
     photo: ""
     link: ""
 
@@ -58,19 +91,102 @@ alumni:
     year: 2026
     thesis: "Analysis of factors affecting test durations in software testing processes and test duration estimation (co-advised with Prof. Murat Caner Testik)"
     thesis_tr: "Yazılım test süreçlerinde test sürelerini etkileyen faktörlerin analizi ve test süresi tahmini (Prof. Dr. Murat Caner Testik ile ortak danışmanlık)"
+    themes: [industry, learn]
+    abstract: ""
+    abstract_tr: ""
     now: ""
   - name: "Mehmet Demir"
     degree: "MS"
     year: 2025
     thesis: "Demand prediction and resource allocation optimization based on online behavioral data in natural disasters: An application to the 2023 Kahramanmaraş earthquakes"
     thesis_tr: "Doğal afetlerde çevrimiçi davranış verilerine dayalı ihtiyaç tahmini ve kaynak tahsis optimizasyonu: 2023 Kahramanmaraş depremleri uygulaması"
+    themes: [fire, learn]
+    abstract: ""
+    abstract_tr: ""
     now: ""
   - name: "Aycan Pirinç"
     degree: "MS"
     year: 2024
     thesis: "Digital maturity assessment: A multi-criteria model and case application"
     thesis_tr: "Dijital olgunluk değerlendirmesi: Çok kriterli bir model ve örnek uygulama"
+    themes: [mo, industry]
+    abstract: ""
+    abstract_tr: ""
     now: ""
+
+# Co-advised students (Erdi is co-advisor). Same fields as current, plus advisor (main advisor) and status ("ongoing" or a graduation year).
+coadvised:
+  - name: "Burcu Altunoğlu Akınet"
+    degree: "PhD"
+    advisor: "Çağrı Koç"
+    status: "ongoing"
+    role: "PhD candidate at Hacettepe. Research assistant at Turkish Aeronautical Association University. Thesis is part of the TÜBİTAK 3501 project."
+    role_tr: "Hacettepe'de doktora adayı. Türk Hava Kurumu Üniversitesi'nde araştırma görevlisi. Tezi TÜBİTAK 3501 projesinin bir parçası."
+    topic: "Resource allocation optimization for wildfire suppression"
+    topic_tr: "Orman yangını söndürmede kaynak tahsisi optimizasyonu"
+    themes: [fire, mo]
+    abstract: ""
+    abstract_tr: ""
+    photo: ""
+    link: ""
+  - name: "İrem Çatalkaya"
+    degree: "MS"
+    advisor: "Diclehan Tezcaner Öztürk"
+    status: "ongoing"
+    role: "Thesis stage (courses completed)."
+    role_tr: "Tez aşamasında (dersleri tamamlandı)."
+    topic: "Intralogistics optimization in the defense industry"
+    topic_tr: "Savunma sanayinde iç lojistik optimizasyonu"
+    themes: [industry]
+    abstract: ""
+    abstract_tr: ""
+    photo: ""
+    link: ""
+  - name: "Nimet Sevinç"
+    degree: "MS"
+    advisor: "Diclehan Tezcaner Öztürk"
+    status: "ongoing"
+    topic: "Coordinated UAV and truck route planning for post-disaster reconnaissance"
+    topic_tr: "Afet sonrası keşif için koordineli İHA ve kamyon rota planlaması"
+    themes: [uav, fire]
+    abstract: ""
+    abstract_tr: ""
+    photo: ""
+    link: ""
+#  - name: ""
+#    degree: "MS"
+#    advisor: ""
+#    status: "ongoing"
+#    topic: ""
+#    topic_tr: ""
+
+# BSc (senior / graduation) projects supervised. Newest first.
+bsc:
+  - year: 2026
+    students: "Selin Doğan"
+    title: "Online ambulance dispatch with preemption: an event-driven optimization framework. Research course project at Bilkent University, co-supervised with Bahar Y. Kara. Now MSc student at TU Delft."
+    title_tr: "Önceliklendirmeli çevrimiçi ambulans sevki: olay güdümlü bir optimizasyon çerçevesi. Bilkent Üniversitesi'nde araştırma dersi projesi, Bahar Y. Kara ile ortak danışmanlık. Şu an TU Delft'te yüksek lisans öğrencisi."
+    themes: [fire]
+    abstract: ""
+    abstract_tr: ""
+  - year: 2026
+    students: "Mert Ali Yiğit"
+    title: "Maximal covering location for wildfire surveillance: simulation and optimization. Worked 6 months as a TÜBİTAK 3501 scholar. Paper under review (major revision) at International Transactions in Operational Research."
+    title_tr: "Orman yangını gözetlemesi için maksimum kapsama yer seçimi: simülasyon ve optimizasyon. 6 ay TÜBİTAK 3501 bursiyeri olarak çalıştı. Makalesi International Transactions in Operational Research dergisinde değerlendirmede (majör revizyon)."
+    themes: [fire]
+    abstract: ""
+    abstract_tr: ""
+#  - year: 2026
+#    students: "Name Surname, Name Surname"
+#    title: ""
+#    title_tr: ""
+#    partner: ""   # company or partner, optional
+
+# Funded projects of the group (counted on the group home page)
+projects:
+  - name: "Optimization of Response and Surveillance in Forest Firefighting Using Operations Research Approaches"
+    funder: "TÜBİTAK 3501"
+    years: "2025-2028"
 
 # Open thesis topics
 topics: []

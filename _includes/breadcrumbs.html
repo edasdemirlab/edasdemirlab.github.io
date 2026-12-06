@@ -1,3 +1,4 @@
+{% unless page.breadcrumbs == false %}
 {% case site.category_archive.type %}
   {% when "liquid" %}
     {% assign path_type = "#" %}
@@ -46,3 +47,4 @@
     {% endfor %}
   </ol>
 </nav>
+{% endunless %}

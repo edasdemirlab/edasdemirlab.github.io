@@ -140,7 +140,7 @@ coadvised:
     themes: [industry]
     abstract: ""
     abstract_tr: ""
-    photo: ""
+    photo: "/assets/images/lab/catalkaya.jpg"
     link: ""
   - name: "Nimet Sevinç"
     degree: "MS"

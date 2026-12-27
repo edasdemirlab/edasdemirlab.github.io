@@ -121,6 +121,8 @@ papers:
 projects:
   - years: "2026-2029"
     title: "Simulation Meets Optimization: Data-Informed Decision Support in Production and Service Systems"
+    abstract: "A four-year Erasmus+ Blended Intensive Programme run by four universities in four countries. Students from all partners build a production line model in Plant Simulation. Then they use optimization to set buffer capacities and lot sizes, and balance throughput against work-in-process inventory. Each edition has an online phase and one physical week at the host. Hosts: TH Nürnberg 2026, Hacettepe 2027, TU Liberec 2028, SeAMK 2029. Students earn 6 ECTS."
+    abstract_tr: "Dört ülkeden dört üniversitenin yürüttüğü dört yıllık bir Erasmus+ Karma Yoğun Programı. Tüm ortak kurumlardan öğrenciler Plant Simulation ile bir üretim hattı modeli kurar. Sonra optimizasyon ile tampon kapasitelerini ve parti büyüklüklerini belirler, çıktı ile süreç içi stok arasında denge kurar. Her yıl bir çevrim içi dönem ve ev sahibi kurumda bir yüz yüze hafta vardır. Ev sahipleri: TH Nürnberg 2026, Hacettepe 2027, TU Liberec 2028, SeAMK 2029. Öğrenciler 6 AKTS kazanır."
     title_tr: "Simulation Meets Optimization: Üretim ve Hizmet Sistemlerinde Veriye Dayalı Karar Desteği"
     funder: "Erasmus+ BIP"
     role: "Coordinator"

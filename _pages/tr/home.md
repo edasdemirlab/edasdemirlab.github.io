@@ -29,16 +29,6 @@ header:
     - label: "E-posta"
       icon: "fas fa-envelope"
       url: "mailto:edasdemir@hacettepe.edu.tr"
-  stats:
-    - n: 12
-      label: "dergi makalesi"
-      url: /tr/lab/arastirma/#publications
-    - n: 2
-      label: "INFORMS ödülü"
-      url: /tr/lab/etkinlikler/
-    - n: 12
-      label: "ortak şehir"
-      url: /tr/isbirlikleri/
   actions:
     - label: "Ekibe katıl"
       url: /tr/lab/

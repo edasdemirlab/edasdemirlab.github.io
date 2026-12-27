@@ -8,7 +8,7 @@ header:
   overlay_filter: "linear-gradient(90deg, rgba(10,53,64,.92) 0%, rgba(10,53,64,.7) 50%, rgba(10,53,64,.25) 100%)"
   kicker: "Hacettepe University · Department of Industrial Engineering · Ankara"
   actions:
-    - label: "Join us"
+    - label: "Join the team"
       url: /lab/join/
       class: btn--light
     - label: "See our research"
@@ -21,7 +21,7 @@ header:
 
 {% include lab_sections.html section="stats" %}
 
-<h2 class="section-title">Why join us</h2>
+<h2 class="section-title">Why join the team</h2>
 {% include lab_home.html section="why" %}
 
 {% include lab_home.html section="proof" %}

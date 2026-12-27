@@ -8,7 +8,7 @@ header:
   overlay_filter: "linear-gradient(90deg, rgba(10,53,64,.92) 0%, rgba(10,53,64,.7) 50%, rgba(10,53,64,.25) 100%)"
   kicker: "Hacettepe Üniversitesi · Endüstri Mühendisliği Bölümü · Ankara"
   actions:
-    - label: "Bize katıl"
+    - label: "Ekibe katıl"
       url: /tr/lab/katil/
       class: btn--light
     - label: "Araştırmalarımız"
@@ -17,7 +17,7 @@ header:
 
 <p class="lead-p">Daşdemir Araştırma Grubu, Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü'nde Dr. Erdi Daşdemir'in ekibidir. Ağırlıklı olarak çok amaçlı optimizasyon, evrimsel algoritmalar ve rotalama üzerine çalışıyoruz.</p>
 
-<p class="group-note">Grubumuz HORAL'ın (Hacettepe Yöneylem Araştırması ve Analitik Yöntemler Laboratuvarı) bir parçasıdır.</p>
+<p class="group-note">Ekibimiz HORAL'ın (Hacettepe Yöneylem Araştırması ve Analitik Yöntemler Laboratuvarı) bir parçasıdır.</p>
 
 {% include lab_sections.html section="stats" tr=true %}
 

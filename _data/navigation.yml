@@ -37,8 +37,8 @@ main:
         titleTR: "İşbirlikleri"
         url: /collaborations/
         urlTR: /tr/isbirlikleri/
-      - title: "Join us"
-        titleTR: "Bize katıl"
+      - title: "Join the team"
+        titleTR: "Ekibe katıl"
         url: /lab/join/
         urlTR: /tr/lab/katil/
   - title: "Teaching"

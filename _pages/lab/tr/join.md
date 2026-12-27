@@ -1,5 +1,5 @@
 ---
-title: "Bize katıl"
+title: "Ekibe katıl"
 permalink: /tr/lab/katil/
 translation: /lab/join/
 ---
@@ -25,7 +25,7 @@ translation: /lab/join/
 {% endfor %}
 {% endif %}
 
-<h2 class="section-title">Öğrenciler grupta ne yapar?</h2>
+<h2 class="section-title">Öğrenciler ekipte ne yapar?</h2>
 {% include lab_home.html section="path" tr=true %}
 
 <h2 class="section-title">Sık sorulan sorular</h2>

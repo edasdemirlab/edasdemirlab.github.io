@@ -35,7 +35,7 @@
     </div>
     {% endif %}
     {% if site.search == true %}<button class="search__toggle mh__search" type="button"><span class="visually-hidden">{% if is_tr %}Sitede ara{% else %}Search the site{% endif %}</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>{% endif %}
-    <a class="mh__cta" href="{{ join_url | relative_url }}">{% if is_tr %}Gruba katıl{% else %}Join the group{% endif %}</a>
+    <a class="mh__cta" href="{{ join_url | relative_url }}">{% if is_tr %}Ekibe katıl{% else %}Join the team{% endif %}</a>
     <button class="mh__burger" type="button" aria-controls="mh-drawer" aria-expanded="false"><span class="visually-hidden">{% if is_tr %}Menü{% else %}Menu{% endif %}</span><span class="mh__bars" aria-hidden="true"></span></button>
   </div>
   <nav id="site-nav" class="mh__row" aria-label="{% if is_tr %}Ana menü{% else %}Main menu{% endif %}">
@@ -79,7 +79,7 @@
     {% endfor %}
     <div class="mh-drawer__foot">
       {% if page.translation %}<div class="mh__lng mh__lng--light">{% if is_tr %}<a href="{{ page.translation | relative_url }}" lang="en">EN</a><span class="is-current">TR</span>{% else %}<span class="is-current">EN</span><a href="{{ page.translation | relative_url }}" lang="tr">TR</a>{% endif %}</div>{% endif %}
-      <a class="mh__cta" href="{{ join_url | relative_url }}">{% if is_tr %}Gruba katıl{% else %}Join the group{% endif %}</a>
+      <a class="mh__cta" href="{{ join_url | relative_url }}">{% if is_tr %}Ekibe katıl{% else %}Join the team{% endif %}</a>
     </div>
   </div>
 </div>

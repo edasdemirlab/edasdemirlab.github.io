@@ -40,7 +40,7 @@ header:
       label: "ortak şehir"
       url: /tr/isbirlikleri/
   actions:
-    - label: "Araştırma grubuna katıl"
+    - label: "Ekibe katıl"
       url: /tr/lab/
       class: btn--light
     - label: "Yazılarımı oku"
@@ -63,9 +63,9 @@ header:
     <p>Orman yangınlarında müdahale ve gözetlemenin yöneylem araştırması yaklaşımlarıyla optimizasyonu.</p>
   </div>
   <div class="feature__item is-primary">
-    <span class="tag">Araştırma grubu</span>
+    <span class="tag">Araştırma ekibi</span>
     <h3>Daşdemir Araştırma Grubu</h3>
-    <p>Yüksek lisans ve doktora öğrencisi alıyorum. <a href="/tr/lab/">Grubu gör</a></p>
+    <p>Yüksek lisans ve doktora öğrencisi alıyorum. <a href="/tr/lab/">Ekibi gör</a></p>
   </div>
 </div>
 

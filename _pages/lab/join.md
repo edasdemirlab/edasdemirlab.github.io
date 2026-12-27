@@ -1,5 +1,5 @@
 ---
-title: "Join us"
+title: "Join the team"
 permalink: /lab/join/
 translation: /tr/lab/katil/
 ---
@@ -25,7 +25,7 @@ translation: /tr/lab/katil/
 {% endfor %}
 {% endif %}
 
-<h2 class="section-title">What students do in the group</h2>
+<h2 class="section-title">What students do in the team</h2>
 {% include lab_home.html section="path" %}
 
 <h2 class="section-title">Questions from students</h2>

@@ -13,7 +13,7 @@
   {% endfor %}
   </ul>
   {% if e.photos %}<details class="pill pill--photos"><summary><span class="pill__icon">▣</span>Photos <span class="pill__count">{{ e.photos | size }}</span></summary>
-    <div class="talk__photos">{% for ph in e.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{{ ph.alt }}" loading="lazy"></a>{% endfor %}</div>
+    <div class="talk__photos">{% for ph in e.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}"{% if ph.pos %} style="object-position: {{ ph.pos }}"{% endif %} alt="{{ ph.alt }}" loading="lazy"></a>{% endfor %}</div>
   </details>{% endif %}
 </div>
 {% endfor %}

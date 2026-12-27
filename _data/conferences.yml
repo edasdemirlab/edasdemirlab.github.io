@@ -72,6 +72,10 @@
     authors: Dasdemir, E.
     abstract: 'Orman yangınları, ciddi ekolojik, ekonomik ve toplumsal sonuçlar doğuran ve giderek büyüyen küresel bir risk alanıdır. Son yıllarda yaşanan yıkıcı yangın sezonları, yalnızca söndürme odaklı yaklaşımların bu riski yönetmekte yetersiz kaldığını göstermektedir. Bu durum, önleme, hazırlık, müdahale ve iyileştirme süreçlerini birlikte ele alan bütünleşik bir planlama anlayışını gerekli kılmaktadır. Bu bağlamda yöneylem araştırması, sınırlı kaynakların etkili kullanımı, risklerin önceliklendirilmesi ve operasyonel kararların planlanması için güçlü bir karar destek çerçevesi sunmaktadır. Bu katkılar, yangın döngüsünün farklı aşamalarında görülebilir. Yangın öncesinde yanıcı madde yönetimi, kontrollü yakma çizelgelemesi, risk temelli alan önceliklendirmesi ve kaynakların ön konumlandırılması gibi kararlar optimizasyon modelleriyle desteklenmektedir. Müdahale aşamasında ilk sevk, hava aracı ve yer ekibi görevlendirmesi, tahliye rotalama ve İHA destekli izleme gibi zaman kritik kararlar ele alınmaktadır. Yangın sonrasında ise yanmış alanlara acil müdahale, altyapı onarımı ve ekolojik iyileştirme planlaması gibi süreçlere katkı sağlanmaktadır. Bu kapsamda, uygulama alanları iki araştırma çalışmasından örneklerle desteklenmektedir. İlk örnek, risk azaltma ve hazırlık amacıyla yapılan yangın öncesi planlama problemlerine odaklanmaktadır. İkinci örnek ise yangın sırasında sınırlı müdahale kaynaklarının etkin biçimde görevlendirilmesini ele almaktadır.'
   photos:
+  - src: /assets/images/talks/yaem2026_talk.jpg
+    alt: Erdi Dasdemir presenting at YAEM 2026, Istanbul Technical University
+  - src: /assets/images/talks/yaem2026_group.jpg
+    alt: With colleagues at the YAEM 2026 banner, Istanbul Technical University
   - src: /assets/images/talks/yaem2026_itu.jpg
     alt: Erdi Dasdemir at YAEM 2026, Istanbul Technical University
   - src: /assets/images/talks/yaem2026_colleagues.jpg
@@ -88,6 +92,10 @@
   talks:
   - title: 'Aerial Forest Firefighting: Scheduling and Routing Under Fire Spread Conditions'
     authors: Dasdemir, E., Batta, R., Jose, E.
+  photos:
+  - src: /assets/images/talks/yaem2024_group.jpg
+    pos: 82% 50%
+    alt: At YAEM 2024, Karadeniz Technical University, Trabzon
 - name: OR66 Annual Conference of the OR Society
   place: Bangor, UK
   date: 10-12 September 2024

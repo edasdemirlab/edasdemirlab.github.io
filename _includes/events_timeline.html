@@ -27,7 +27,7 @@
     {% endfor %}
     </ul>
     {% if e.photos %}<details class="pill pill--photos"><summary><span class="pill__icon">▣</span>{% if tr %}Fotoğraflar{% else %}Photos{% endif %} <span class="pill__count">{{ e.photos | size }}</span></summary>
-      <div class="talk__photos">{% for ph in e.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{{ ph.alt }}" loading="lazy"></a>{% endfor %}</div>
+      <div class="talk__photos">{% for ph in e.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}"{% if ph.pos %} style="object-position: {{ ph.pos }}"{% endif %} alt="{{ ph.alt }}" loading="lazy"></a>{% endfor %}</div>
     </details>{% endif %}
     {% else %}
     <span class="event__authors">{{ e.talks | size }} {% if tr %}sunum{% else %}talk{% if e.talks.size != 1 %}s{% endif %}{% endif %}</span>
@@ -41,10 +41,10 @@
     {% if v.text %}<p class="tl__text">{% if tr %}{{ v.text_tr | default: v.text }}{% else %}{{ v.text }}{% endif %}</p>{% endif %}
     {% if cb %}{% assign cid = cb.partner | slugify: "latin" %}<a class="tl__more" href="{% if tr %}/tr/isbirlikleri/{% else %}/collaborations/{% endif %}#c-{{ cid }}">{% if tr %}İşbirliği kartı{% else %}Collaboration card{% endif %} &rarr;</a>{% endif %}
     {% if v.photos %}<details class="pill pill--photos"><summary><span class="pill__icon">▣</span>{% if tr %}Fotoğraflar{% else %}Photos{% endif %} <span class="pill__count">{{ v.photos | size }}</span></summary>
-      <div class="talk__photos">{% for ph in v.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{% if tr %}{{ ph.alt_tr | default: ph.alt }}{% else %}{{ ph.alt }}{% endif %}" loading="lazy"></a>{% endfor %}</div>
+      <div class="talk__photos">{% for ph in v.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}"{% if ph.pos %} style="object-position: {{ ph.pos }}"{% endif %} alt="{% if tr %}{{ ph.alt_tr | default: ph.alt }}{% else %}{{ ph.alt }}{% endif %}" loading="lazy"></a>{% endfor %}</div>
     </details>{% endif %}
     {% if v.collab_photos and cb.photos %}<details class="pill pill--photos"><summary><span class="pill__icon">▣</span>{% if tr %}Fotoğraflar{% else %}Photos{% endif %} <span class="pill__count">{{ cb.photos | size }}</span></summary>
-      <div class="talk__photos">{% for ph in cb.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{% if tr %}{{ ph.alt_tr | default: ph.alt }}{% else %}{{ ph.alt }}{% endif %}" loading="lazy"></a>{% endfor %}</div>
+      <div class="talk__photos">{% for ph in cb.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}"{% if ph.pos %} style="object-position: {{ ph.pos }}"{% endif %} alt="{% if tr %}{{ ph.alt_tr | default: ph.alt }}{% else %}{{ ph.alt }}{% endif %}" loading="lazy"></a>{% endfor %}</div>
     </details>{% endif %}
     {% endif %}
   </div>

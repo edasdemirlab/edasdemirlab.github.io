@@ -49,7 +49,7 @@ current:
     themes: [industry]
     abstract: ""
     abstract_tr: ""
-    photo: ""
+    photo: "/assets/images/lab/karakaya.jpg"
     link: ""
   - name: "Murat Seçmen"
     degree: "MS"

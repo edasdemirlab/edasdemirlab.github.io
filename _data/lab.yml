@@ -94,6 +94,7 @@ alumni:
     themes: [industry, learn]
     abstract: ""
     abstract_tr: ""
+    photo: "/assets/images/lab/seymen.jpg"
     now: ""
   - name: "Mehmet Demir"
     degree: "MS"

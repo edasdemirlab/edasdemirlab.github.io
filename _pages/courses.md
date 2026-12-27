@@ -1,13 +1,14 @@
 ---
-title: Courses
+title: "Teaching"
 permalink: /courses/
+translation: /tr/dersler/
 layout: single
-# classes: wide
 author_profile: true
 toc: false
-# toc_label: "Resume|Özgeçmiş"
-# toc_icon: "file-alt"
-# toc_sticky: "false"
 ---
 
-{% include nav_list nav="courses" %}
+## Undergraduate courses
+{% include courses.html level="undergraduate" %}
+
+## Graduate courses
+{% include courses.html level="graduate" %}

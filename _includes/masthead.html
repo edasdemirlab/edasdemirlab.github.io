@@ -38,7 +38,7 @@
     <a class="mh__cta" href="{{ join_url | relative_url }}">{% if is_tr %}Gruba katıl{% else %}Join the group{% endif %}</a>
     <button class="mh__burger" type="button" aria-controls="mh-drawer" aria-expanded="false"><span class="visually-hidden">{% if is_tr %}Menü{% else %}Menu{% endif %}</span><span class="mh__bars" aria-hidden="true"></span></button>
   </div>
-  <nav class="mh__row" aria-label="{% if is_tr %}Ana menü{% else %}Main menu{% endif %}">
+  <nav id="site-nav" class="mh__row" aria-label="{% if is_tr %}Ana menü{% else %}Main menu{% endif %}">
     <ul class="mh__list">
     {% for link in site.data.navigation.main %}
       {% if is_tr %}{% assign t = link.titleTR | default: link.title %}{% assign u = link.urlTR | default: link.url %}{% else %}{% assign t = link.title %}{% assign u = link.url %}{% endif %}

@@ -1995,3 +1995,10 @@ h1.page__title, .page__title { font-weight: 700 !important; }
 
 /* the theme adds a permalink icon to headings with an id; it pushed the "All ..." link to the middle */
 .section-title .header-link { display: none; }
+
+
+/* Course list (Teaching page) */
+.page__content .courses { list-style: none; padding: 0; margin: 0 0 1.5em; font-size: var(--fs-body);
+  li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 0.8em; margin: 0; padding: 0.7em 0; border-bottom: 1px solid #e3eaec; }
+}
+.courses__code { font-weight: 700; color: $primary-color; }

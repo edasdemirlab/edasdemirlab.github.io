@@ -1,0 +1,7 @@
+{% comment %} Course list from _data/courses.yml. Parameters: level (undergraduate, graduate), tr {% endcomment %}
+<ul class="courses">
+{% for c in site.data.courses[include.level] %}
+  {% if include.tr %}{% assign cname = c.name_tr %}{% else %}{% assign cname = c.name %}{% endif %}
+  <li><span class="courses__code">{{ c.code }}</span>{% if c.url %}<a href="{{ c.url | relative_url }}">{{ cname }}</a>{% else %}<span>{{ cname }}</span>{% endif %}</li>
+{% endfor %}
+</ul>

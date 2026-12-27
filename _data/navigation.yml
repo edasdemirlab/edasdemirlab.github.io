@@ -44,17 +44,14 @@ main:
   - title: "Teaching"
     titleTR: "Dersler"
     url: /courses/
+    urlTR: /tr/dersler/
     icon: teach
-    match: ["/courses/", "/emu430"]
+    match: ["/courses/", "/tr/dersler/", "/emu430"]
   - title: "Posts"
     titleTR: "Yazılar"
     url: /date-archive/
     icon: posts
     match: ["/date-archive/", "/categories/", "/tags/", "/20"]
-
-courses:
-  - title: EMU430- Data Analytics
-    url: /emu430-data-analytics/
 
 # breadcrumb labels for page paths (pages that are not posts)
 crumbs:

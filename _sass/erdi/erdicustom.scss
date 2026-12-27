@@ -2063,3 +2063,18 @@ h1.page__title, .page__title { font-weight: 700 !important; }
 
 /* side column: thin scroll bar on low screens */
 .sidebar { scrollbar-width: thin; scrollbar-color: #d5e1e4 transparent; }
+
+/* ---- hero with a photo next to the text (header.side_photo) ----
+   Wide screens: photo fills the right half. Phones: photo on top, text below. */
+.page__hero--overlay.has-side {
+  position: relative;
+  &:before { display: none; }
+  .hero__side { display: block; width: 100%; height: 230px; object-fit: cover; }
+  @media (min-width: 900px) {
+    .hero__side { position: absolute; top: 0; right: 0; width: 48%; height: 100%; }
+    .wrapper { min-height: 420px; display: flex; flex-direction: column; justify-content: center; }
+    .wrapper > * { max-width: 46%; }
+  }
+}
+
+@media (max-width: 599px) { .proof { grid-template-columns: 1fr; } }

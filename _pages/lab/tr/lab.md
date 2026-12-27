@@ -4,8 +4,10 @@ permalink: /tr/lab/
 translation: /lab/
 excerpt: "Orman yangınlarına müdahale, İHA rotalama ve fabrika içi lojistik için optimizasyon modelleri ve algoritmalar geliştiriyoruz."
 header:
-  overlay_image: /assets/images/collab/bip2026_class.jpg
-  overlay_filter: "linear-gradient(90deg, rgba(10,53,64,.92) 0%, rgba(10,53,64,.7) 50%, rgba(10,53,64,.25) 100%)"
+  overlay_color: "#0a3540"
+  side_photo: /assets/images/lab/life/project_fair_2026.jpg
+  side_pos: "50% 35%"
+  side_alt: "Erdi Daşdemir öğrencilerle proje sergisinde, Hacettepe, 2026"
   kicker: "Hacettepe Üniversitesi · Endüstri Mühendisliği Bölümü · Ankara"
   actions:
     - label: "Ekibe katıl"

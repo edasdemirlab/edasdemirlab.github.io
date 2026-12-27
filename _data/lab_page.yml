@@ -41,9 +41,6 @@ proof:
   - big: "Koopman Prize"
     label: "INFORMS Military and Security Society, 2024"
     label_tr: "INFORMS Askeri ve Güvenlik Topluluğu, 2024"
-  - big: "TU Delft"
-    label: "One of our BSc project students is now an MSc student there"
-    label_tr: "Lisans proje öğrencilerimizden biri şimdi orada yüksek lisans yapıyor"
 
 life:
   - src: /assets/images/lab/life/graduation_group.jpg
@@ -58,10 +55,10 @@ life:
     pos: "60% 50%"
     alt: "Mehmet Demir's MS thesis defense, 2025"
     alt_tr: "Mehmet Demir'in yüksek lisans tez savunması, 2025"
-  - src: /assets/images/lab/life/project_fair_2026.jpg
-    pos: "50% 40%"
-    alt: "Student project fair, Hacettepe, 2026"
-    alt_tr: "Öğrenci proje sergisi, Hacettepe, 2026"
+  - src: /assets/images/collab/bip2026_class.jpg
+    pos: "50% 80%"
+    alt: "Erasmus+ BIP week with our partners and students, Nürnberg, 2026"
+    alt_tr: "Ortaklarımız ve öğrencilerle Erasmus+ BIP haftası, Nürnberg, 2026"
   - src: /assets/images/lab/life/bip2026_mip_loop.jpg
     pos: "50% 45%"
     alt: "Teaching at the Erasmus+ BIP week, Nürnberg, 2026"

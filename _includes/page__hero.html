@@ -20,10 +20,11 @@
 
 {% assign image_description = image_description | markdownify | strip_html | strip_newlines | escape_once %}
 
-<div class="page__hero{% if page.header.overlay_color or page.header.overlay_image %}--overlay{% endif %}"
+<div class="page__hero{% if page.header.overlay_color or page.header.overlay_image %}--overlay{% endif %}{% if page.header.side_photo %} has-side{% endif %}"
   style="{% if page.header.overlay_color %}background-color: {{ page.header.overlay_color | default: 'transparent' }};{% endif %} {% if overlay_img_path %}background-image: {% if overlay_filter %}{{ overlay_filter }}, {% endif %}url('{{ overlay_img_path }}');{% endif %}"
 >
   {% if page.header.overlay_color or page.header.overlay_image %}
+    {% if page.header.side_photo %}<img class="hero__side" src="{{ page.header.side_photo | relative_url }}" alt="{{ page.header.side_alt }}" style="object-position: {{ page.header.side_pos | default: '50% 50%' }}">{% endif %}
     <div class="wrapper{% if page.header.photo %} hero--profile{% endif %}">
       {% if page.header.photo %}<img class="hero__photo" src="{{ page.header.photo | relative_url }}" alt="{{ page.title | default: hero_name }}">{% endif %}
       {% if page.header.photo %}<div class="hero__text">{% endif %}

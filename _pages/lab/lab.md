@@ -4,8 +4,10 @@ permalink: /lab/
 translation: /tr/lab/
 excerpt: "We develop optimization models and algorithms for wildfire response, UAV routing and factory logistics."
 header:
-  overlay_image: /assets/images/collab/bip2026_class.jpg
-  overlay_filter: "linear-gradient(90deg, rgba(10,53,64,.92) 0%, rgba(10,53,64,.7) 50%, rgba(10,53,64,.25) 100%)"
+  overlay_color: "#0a3540"
+  side_photo: /assets/images/lab/life/project_fair_2026.jpg
+  side_pos: "50% 35%"
+  side_alt: "Erdi Dasdemir with students at the project fair, Hacettepe, 2026"
   kicker: "Hacettepe University · Department of Industrial Engineering · Ankara"
   actions:
     - label: "Join the team"

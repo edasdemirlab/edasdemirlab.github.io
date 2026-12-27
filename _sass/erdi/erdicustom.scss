@@ -1992,3 +1992,6 @@ h1.page__title, .page__title { font-weight: 700 !important; }
   .theses li.has-ph { grid-template-columns: 3em 44px minmax(0, 1fr); gap: 0.6em; }
   .theses__ph { width: 44px; height: 44px; }
 }
+
+/* the theme adds a permalink icon to headings with an id; it pushed the "All ..." link to the middle */
+.section-title .header-link { display: none; }

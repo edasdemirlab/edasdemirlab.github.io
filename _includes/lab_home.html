@@ -37,7 +37,6 @@
   <a class="area area--{{ t.key }}" href="{% if include.tr %}/tr/lab/arastirma/{% else %}/lab/research/{% endif %}?area={{ t.key }}#rx">
     <b>{% if include.tr %}{{ t.name_tr }}{% else %}{{ t.name }}{% endif %}</b>
     <span>{% if include.tr %}{{ t.text_tr }}{% else %}{{ t.text }}{% endif %}</span>
-    <em>{% if include.tr %}Çalışmaları gör{% else %}See the work{% endif %} &rarr;</em>
   </a>
 {% endfor %}
 </div>

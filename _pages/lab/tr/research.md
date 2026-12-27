@@ -4,7 +4,7 @@ permalink: /tr/lab/arastirma/
 translation: /lab/research/
 excerpt: "Erdi Daşdemir ve Daşdemir Araştırma Grubu'nun tüm projeleri, yayınları ve öğrenci tezleri."
 ---
-<p class="lead-p">Zor kararlar için matematiksel modeller ve algoritmalar geliştiriyor, bunları gerçek problemlerde deniyoruz. Süzmek için bir araştırma alanı seç, sonra projeler, yayınlar ve tezler arasında geçiş yap.</p>
+<p class="lead-p">Projeler, yayınlar ve öğrenci tezleri. Listeyi süzmek için bir araştırma alanı seç.</p>
 
 {% include lab_home.html section="research" tr=true %}
 

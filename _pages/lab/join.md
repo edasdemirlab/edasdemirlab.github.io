@@ -3,14 +3,12 @@ title: "Join us"
 permalink: /lab/join/
 translation: /tr/lab/katil/
 ---
-<p class="lead-p">The Dasdemir Research Group is always happy to meet curious students who like math, coding and real problems.</p>
-
 <div class="notice--primary"><b>I am currently accepting both MS and PhD students.</b></div>
 
 ## Who fits
 - You have a degree in industrial engineering, mathematics, computer science, statistics or a related field.
-- You like modeling real problems and writing code (Python or R).
-- Experience with optimization solvers such as Gurobi is a plus, not a must.
+- You like mathematical modeling and writing code (Python or R).
+- Experience with solvers such as Gurobi helps, but we do not require it.
 
 ## How to apply
 1. **Apply to the program.** MS and PhD admission is through the Graduate School of Science and Engineering (Fen Bilimleri Enstitüsü) of Hacettepe University. Check their calls for dates and requirements.
@@ -27,8 +25,8 @@ translation: /tr/lab/katil/
 {% endfor %}
 {% endif %}
 
-<h2 class="section-title">Your path with us</h2>
+<h2 class="section-title">What students do in the group</h2>
 {% include lab_home.html section="path" %}
 
-<h2 class="section-title">Questions students ask</h2>
+<h2 class="section-title">Questions from students</h2>
 {% include lab_home.html section="faq" %}

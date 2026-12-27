@@ -65,11 +65,11 @@ header:
   <div class="feature__item is-primary">
     <span class="tag">Araştırma grubu</span>
     <h3>Daşdemir Araştırma Grubu</h3>
-    <p>Yüksek lisans ve doktora öğrencisi alıyorum. <a href="/tr/lab/">Grubu gör &rarr;</a></p>
+    <p>Yüksek lisans ve doktora öğrencisi alıyorum. <a href="/tr/lab/">Grubu gör</a></p>
   </div>
 </div>
 
-<h2 class="section-title">Seçilmiş yayınlar <a href="/personal/#journal-publications">Tüm yayınlar &rarr;</a></h2>
+<h2 class="section-title">Seçilmiş yayınlar <a href="/personal/#journal-publications">Tüm yayınlar</a></h2>
 <ul class="pubs">
   <li><span class="yr">2026</span><div><a class="t" href="https://doi.org/10.1016/j.ejor.2025.09.019" target="_blank" rel="noopener">Scheduling and routing with degradation-triggered job arrivals: An application to forest firefighting with an unmanned aerial vehicle fleet</a><span class="m">Dasdemir, E., Jose, E., Batta, R. · European Journal of Operational Research</span></div></li>
   <li><span class="yr">2025</span><div><a class="t" href="https://doi.org/10.1016/j.ejor.2024.11.015" target="_blank" rel="noopener">Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm</a><span class="m">Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D. · European Journal of Operational Research</span></div></li>

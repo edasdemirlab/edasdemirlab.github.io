@@ -5,8 +5,8 @@ themes:
   - key: mo
     name: "Multi-objective optimization"
     name_tr: "Çok amaçlı optimizasyon"
-    text: "Exact methods and evolutionary algorithms that find good trade-offs between conflicting goals."
-    text_tr: "Çelişen amaçlar arasında iyi dengeyi bulan kesin yöntemler ve evrimsel algoritmalar."
+    text: "Exact methods and evolutionary algorithms for problems with conflicting objectives."
+    text_tr: "Çelişen amaçları olan problemler için kesin yöntemler ve evrimsel algoritmalar."
   - key: uav
     name: "UAV routing and scheduling"
     name_tr: "İHA rotalama ve çizelgeleme"
@@ -18,10 +18,10 @@ themes:
     text: "Response, surveillance and evacuation planning for wildfires and other disasters."
     text_tr: "Orman yangınları ve diğer afetlerde müdahale, gözetleme ve tahliye planlaması."
   - key: learn
-    name: "Learning meets optimization"
-    name_tr: "Öğrenme ve optimizasyon"
-    text: "Machine learning that makes optimization faster and smarter."
-    text_tr: "Optimizasyonu daha hızlı ve akıllı yapan makine öğrenmesi."
+    name: "Machine learning for optimization"
+    name_tr: "Optimizasyon için makine öğrenmesi"
+    text: "Machine learning methods that shorten the solution time of optimization models."
+    text_tr: "Optimizasyon modellerinin çözüm süresini kısaltan makine öğrenmesi yöntemleri."
   - key: industry
     name: "Analytics for industry and health"
     name_tr: "Sanayi ve sağlık için analitik"

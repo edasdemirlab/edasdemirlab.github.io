@@ -43,7 +43,7 @@ $lp-wide: 1100px;
 .lp-more { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 16px; }
 
 /* ---------- outline: left column on wide screens, bar with a list on small ones ---------- */
-#main.lp-main, #main.tp { min-width: 0; max-width: none; width: auto; margin: 0; padding: 0; }
+#main.lp-main, #main.tp { animation: none; min-width: 0; max-width: none; width: auto; margin: 0; padding: 0; }
 @media (min-width: $lp-wide) {
   .lp:not(.tp) { display: grid; grid-template-columns: 236px minmax(0, 1fr); }
   .lp-nav { position: sticky; top: 0; height: 100vh; padding: 28px 8px 0 28px; }

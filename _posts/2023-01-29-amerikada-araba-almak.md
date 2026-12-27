@@ -1,4 +1,6 @@
 ---
+hide_from_home: true
+locale: "tr-TR"
 title: "Amerika'da araba almak"
 layout: single
 classes: wide
@@ -26,6 +28,7 @@ tags:
   - Hobi
   - Bilgi
 
+hide_from_home: true
 ---
 
 # Amerika’da araba almak

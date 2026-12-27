@@ -1,23 +1,19 @@
 ---
-title: "Join us"
+title: "Join the team"
 permalink: /lab/join/
-layout: single
-author_profile: true
+description: "How to apply for MS and PhD study with Erdi Dasdemir at Hacettepe University. Funding and open thesis topics."
+translation: /tr/lab/katil/
 ---
-<p style="text-align:right"><a href="/tr/lab/katil/">Türkçe</a> · <a href="/lab/">Lab home</a></p>
-
-We are always happy to meet curious students who like math, coding and real problems.
-
-**I am currently accepting both MS and PhD students.**
+<div class="notice--primary"><b>I am currently accepting both MS and PhD students.</b></div>
 
 ## Who fits
 - You have a degree in industrial engineering, mathematics, computer science, statistics or a related field.
-- You like modeling real problems and writing code (Python or R).
-- Experience with optimization solvers such as Gurobi is a plus, not a must.
+- You like mathematical modeling and writing code (Python or R).
+- Experience with solvers such as Gurobi helps, but we do not require it.
 
 ## How to apply
 1. **Apply to the program.** MS and PhD admission is through the Graduate School of Science and Engineering (Fen Bilimleri Enstitüsü) of Hacettepe University. Check their calls for dates and requirements.
-2. **Write to me.** Send an email to edasdemir@hacettepe.edu.tr with your CV, transcript and a few lines on which of our [research themes](/lab/) interests you and why.
+2. **Write to me.** Send an email to edasdemir@hacettepe.edu.tr with your CV, transcript and a few lines on which of our [research areas](/lab/research/) interests you and why.
 
 ## Funding
 - TÜBİTAK BİDEB graduate scholarships (2210 for MS, 2211 for PhD). Check TÜBİTAK for current calls.
@@ -29,3 +25,9 @@ We are always happy to meet curious students who like math, coding and real prob
 - **{{ t.title }}** ({{ t.level }}). {{ t.summary }}
 {% endfor %}
 {% endif %}
+
+<h2 class="section-title">What students do in the team</h2>
+{% include lab_home.html section="path" %}
+
+<h2 class="section-title">Questions from students</h2>
+{% include lab_home.html section="faq" %}

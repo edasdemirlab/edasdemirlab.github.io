@@ -5,4 +5,23 @@
 @charset "utf-8";
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+
+/* Brand settings (theme variables use !default, so these win) */
+$primary-color: #0f4c5c;
+$text-color: #22292e;
+$muted-text-color: #5f6b72;
+$border-color: #e1e7ea;
+$link-color: #0f6a80;
+$link-color-hover: #0a3540;
+$link-color-visited: #0f6a80;
+$masthead-link-color: #22292e;
+$masthead-link-color-hover: #0f4c5c;
+$footer-background-color: #0a3540;
+$global-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+$header-font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+$sans-serif: $global-font-family;
+$sans-serif-narrow: $global-font-family;
+$border-radius: 6px;
+$max-width: 1180px;
+
 @import "minimal-mistakes"; // main partials

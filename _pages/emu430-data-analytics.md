@@ -1,6 +1,8 @@
 ---
 title: EMU430- Data Analytics
 permalink: /emu430-data-analytics/
+search: false
+sitemap: false
 layout: single
 classes: wide
 author_profile: false
@@ -21,6 +23,7 @@ gallery:
     alt: "emu430 foto 3"
   - url: /assets/images/emu430photo/sami-talk.png
     image_path:  /assets/images/emu430photo/sami-talk.png
+    alt: "emu430 foto 4"
 ---
 
 

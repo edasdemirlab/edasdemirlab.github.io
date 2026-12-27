@@ -1,4 +1,5 @@
 ---
+translation: /egitimler/KACD-giris-rehberi/
 title: "Massive Open Online Course (MOOC): An Introductory Guide"
 layout: single
 classes: wide

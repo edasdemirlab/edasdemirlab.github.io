@@ -1,26 +1,32 @@
 ---
-title: "Team"
+title: "People"
 permalink: /lab/team/
-layout: single
-author_profile: true
+description: "Current students, graduates and co-advised students of Erdi Dasdemir at Hacettepe University."
+translation: /tr/lab/ekip/
 ---
-{% include lab_style.html %}
-<p style="text-align:right"><a href="/tr/lab/ekip/">Türkçe</a> · <a href="/lab/">Lab home</a></p>
 
 ## Principal investigator
-**Dr. Erdi Dasdemir**, Assistant Professor of Industrial Engineering. [More about me](/personal/).
+<div class="pi-row">
+  <img src="/assets/images/erdifoto/ed-vesika3.jpg" alt="Erdi Dasdemir">
+  <p><b>Dr. Erdi Dasdemir</b>, Assistant Professor of Industrial Engineering, Hacettepe University. <a href="/personal/">More about me</a>.</p>
+</div>
 
 ## Current students
-<div class="lab-grid">
-{% for p in site.data.lab.current %}{% include lab_card.html p=p %}{% endfor %}
-</div>
+{% include lab_sections.html section="team" students_only=true %}
 
 {% if site.data.lab.alumni.size > 0 %}
 ## Alumni
-| Year | Name | Degree | Thesis | Now |
-|---|---|---|---|---|
-{% for a in site.data.lab.alumni %}| {{ a.year }} | {{ a.name }} | {{ a.degree }} | {{ a.thesis }} | {{ a.now }} |
-{% endfor %}
+{% include lab_sections.html section="theses" %}
 {% endif %}
 
-Want to join? See [Join us](/lab/join/).
+{% if site.data.lab.coadvised.size > 0 %}
+## Co-advised students
+{% include lab_sections.html section="coadvised" %}
+{% endif %}
+
+{% if site.data.lab.bsc.size > 0 %}
+## BSc projects
+{% include lab_sections.html section="bsc" %}
+{% endif %}
+
+{% include lab_sections.html section="cta" %}

@@ -1,0 +1,3 @@
+{% comment %} Abstract button for an entry x (abstract / abstract_tr). Hidden when empty. {% endcomment %}
+{% if include.tr %}{% assign ab = include.x.abstract_tr | default: include.x.abstract %}{% else %}{% assign ab = include.x.abstract %}{% endif %}
+{% if ab and ab != "" %}<details class="rx__abs"><summary>{% if include.tr %}Özet{% else %}Abstract{% endif %}</summary><p>{{ ab }}</p></details>{% endif %}

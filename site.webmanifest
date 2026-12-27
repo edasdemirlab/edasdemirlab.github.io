@@ -1,6 +1,6 @@
 {
-    "name": "EDanalytics",
-    "short_name": "EDanalytics",
+    "name": "Erdi Daşdemir",
+    "short_name": "ED",
     "icons": [
         {
             "src": "/android-chrome-192x192.png",
@@ -13,6 +13,6 @@
             "type": "image/png"
         }
     ],
-    "theme_color": "#ffffff",
+    "theme_color": "#0f4c5c",
     "background_color": "#ffffff"
 }

@@ -1,0 +1,169 @@
+# All research of Erdi Dasdemir and the group, shown on /lab/ (research explorer).
+# themes: mo (multi-objective), uav (UAV routing), fire (wildfire), learn (learning + optimization), industry (industry and health analytics)
+# abstract / abstract_tr: optional, shown under an "Abstract" button.
+themes:
+  - key: mo
+    name: "Multi-objective optimization"
+    name_tr: "Çok amaçlı optimizasyon"
+    text: "Exact methods and evolutionary algorithms for problems with conflicting objectives."
+    text_tr: "Çelişen amaçları olan problemler için kesin yöntemler ve evrimsel algoritmalar."
+  - key: uav
+    name: "UAV routing and scheduling"
+    name_tr: "İHA rotalama ve çizelgeleme"
+    text: "Route and mission planning for unmanned aerial vehicles under risk and uncertainty."
+    text_tr: "Risk ve belirsizlik altında insansız hava aracı rota ve görev planlama."
+  - key: fire
+    name: "Forest firefighting and disasters"
+    name_tr: "Orman yangını ve afetler"
+    text: "Response, surveillance and evacuation planning for wildfires and other disasters."
+    text_tr: "Orman yangınları ve diğer afetlerde müdahale, gözetleme ve tahliye planlaması."
+  - key: learn
+    name: "Machine learning for optimization"
+    name_tr: "Optimizasyon için makine öğrenmesi"
+    text: "Machine learning methods that shorten the solution time of optimization models."
+    text_tr: "Optimizasyon modellerinin çözüm süresini kısaltan makine öğrenmesi yöntemleri."
+  - key: industry
+    name: "Analytics for industry and health"
+    name_tr: "Sanayi ve sağlık için analitik"
+    text: "Prediction and optimization models built with industry and hospital partners."
+    text_tr: "Sanayi ve hastane ortaklarıyla geliştirilen tahmin ve optimizasyon modelleri."
+
+papers:
+  - year: 2026
+    title: "Scheduling and routing with degradation-triggered job arrivals: An application to forest firefighting with an unmanned aerial vehicle fleet"
+    authors: "Dasdemir, E., Jose, E., Batta, R."
+    venue: "European Journal of Operational Research"
+    link: "https://doi.org/10.1016/j.ejor.2025.09.019"
+    abstract: "We define an intertwined scheduling and routing problem where new jobs appear due to the degradation of the existing jobs. Specifically, once a job arrives at a potential job location, a time window begins during which the demand of the job can be fulfilled. The demand degrades within the time window, and once it surpasses a particular threshold, it triggers the arrival of new jobs. Each job location inherently possesses an initial default reward, and the presence of an unprocessed job at a location gradually reduces this default value. The overall objective is to maximize the total remaining reward. The underlying motivation of this problem aligns with the proverb “a stitch in time saves nine,” and the problem itself carries practical implications. We focus on the problem in the context of aerial forest firefighting. Each ignited area has a designated action window; delaying intervention causes the fire to grow, diminishing the area’s value and causing it to spread to adjacent areas. We develop a mixed-integer programming model that maximizes value retention in wildfire-threatened regions, and a hybrid model based on dynamic constraint generation to enhance the scalability of the model. We evaluate the performance and practicality of our models through computational experiments and a case study. Additionally, we ensure the study’s reproducibility and encourage further research by providing open access to the codebase of our model."
+    themes: [fire, uav]
+  - year: 2025
+    title: "UAV Mission Planning: Routing and Target Neutralization in Hostile Environments"
+    authors: "Atalay, M., Dasdemir, E., Testik, M. C."
+    venue: "Military Operations Research"
+    link: "https://www.jstor.org/stable/27425423"
+    abstract: "We study the mission planning problem of an unmanned aerial vehicle (UAV) operating in a hostile environment. The mission aims to neutralize the targets, which requires decisions for selecting targets, determining the target visitation sequence, loading payloads, allocating payloads to the selected targets, and specifying delivery locations and distances for payload-target engagements. Each target holds importance for the mission, and the objective is to maximize the overall utility collected from the entire terrain by neutralizing targets under capacity, time, and safety restrictions. We first develop approaches to represent the movements of the UAV and payload delivery in continuous space. Our model allows the UAV to approach targets from one of the multiple waypoints and release payloads from a continuum of options within the distance between the approached waypoint and the target location. We then develop a mathematical optimization model, which is linearized into a mixed-integer programming model, enabling us to derive optimal decisions for the routing and allocation requirements of the problem. We perform a comprehensive computational study to assess the impact of problem parameters and to identify model limitations. The results highlight the impacts of constraints, the ability of the model to handle varying levels of complexity, and applicability of the model to real-world scenarios."
+    themes: [uav]
+  - year: 2025
+    title: "Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm"
+    authors: "Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D."
+    venue: "European Journal of Operational Research"
+    link: "https://doi.org/10.1016/j.ejor.2024.11.015"
+    abstract: "Unmanned Aerial Vehicles (UAVs) are widely used for military and civilian purposes. Effective route planning is an important component of their successful missions. In this study, we address the route planning problem of a UAV tasked with collecting information from various target locations in a protected terrain. We consider multiple targets, three objectives, and time-dependent information availability. Modeling the movement of UAVs in a continuous terrain in the presence of multiple objectives is complex. Conflicting objectives typically lead to a continuum of efficient trajectory options between two targets. We formulate the routing problem as a mixed-integer programming (MIP) model that captures the movement in the continuous terrain. We demonstrate the superiority of the continuous terrain formulation over the simplified discretized terrain formulation. We also develop an approximation algorithm that reduces the computational requirements of the MIP model substantially while ensuring a desired level of precision."
+    themes: [mo, uav]
+    award: "INFORMS MCDM Junior Researcher Best Paper Award 2026"
+    award_tr: "2026 INFORMS MCDM Genç Araştırmacı En İyi Makale Ödülü"
+  - year: 2024
+    title: "Mathematical Optimization in Innovation Productivity: A Framework and A Case Study on UAV Border Patrolling in Türkiye"
+    authors: "Dasdemir, E."
+    venue: "Verimlilik Dergisi (Journal of Productivity)"
+    link: "https://doi.org/10.51551/verimlilik.1322882"
+    abstract: "Purpose: In this paper, the potential of mathematical optimization (MO) in enhancing innovation productivity is explored. Innovation is a process that converts new ideas and methods into products and services, MO can contribute to innovation management by improving productivity across all stages, from pre-innovation to post-innovation. This paper establishes a connection between MO and innovation productivity while demonstrating an application for a post-innovation phase problem of unmanned aerial vehicles (UAVs). Methodology: A framework for incorporating MO into the design problems of innovation processes is developed. Additionally, a MO model is developed for a case study concerning UAV border patrolling in Türkiye. Findings: Computational experiments demonstrate MO's effectiveness in optimizing UAV routes and strategies, enhancing operational efficiency, and innovation productivity. Optimal recommendations and trade-offs among different mission considerations are obtained in 18 minutes on average (with a median of 5 seconds) over 210 runs. Originality: A link is established between MO and innovation productivity. An operations research problem is introduced for UAV operations in border patrolling in Türkiye. The codebase and data are openly provided for readers to apply the model in their research."
+    themes: [uav]
+  - year: 2023
+    title: "Bi-objective parameter setting problem of a genetic algorithm: an empirical study on traveling salesperson problem"
+    authors: "Akduran, Y., Dasdemir, E., Testik, M. C."
+    venue: "Applied Intelligence"
+    link: "https://doi.org/10.1007/s10489-023-04972-z"
+    abstract: "Genetic Algorithm (GA) is a widely used metaheuristic for addressing challenging optimization problems. Selecting suitable settings for GA parameters can lead to a considerable improvement in its performance, but this is often difficult due to the larger number of alternatives available and variable performance depending on the problem solved. Furthermore, consideration of multiple performance criteria in parameter selection adds an additional layer of complexity. Therefore, practitioners often rely on their previous experiences or perform trial-and-error experiments when determining suitable parameter settings. In this study, we define the problem of finding suitable settings for GAs as a bi-objective optimization problem with an aim to find efficient settings that will maximize the approximation quality and minimize the run time of the GA. We conduct an empirical study on a GA that solves Traveling Salesperson Problem (TSP). Two evolutionary algorithms are utilized in a nested manner to address the bi-objective parameter setting problem: a GA to solve the TSP instances and a multi-objective evolutionary algorithm to find the bi-objective efficient settings of the GA. We find efficient settings for each instance through an empirical study with 31 TSP instances and identify settings that perform well regardless of the instance solved. The results provide valuable insights into the behavior of efficient settings, demonstrating that some operators and parameters are robust to changes in problem size, while others require adjustment."
+    themes: [mo, learn]
+  - year: 2023
+    title: "Unmanned Aerial Vehicle Information Collection Missions with Uncertain Characteristics"
+    authors: "Moskal, M. D., Dasdemir, E., Batta, R."
+    venue: "INFORMS Journal on Computing"
+    link: "https://doi.org/10.1287/ijoc.2022.1245"
+    abstract: "We study the unmanned aerial vehicle (UAV) route planning problem for information collection missions performed in terrains with stochastic attributes. Uncertainty is associated with the availability of information, the effectiveness of the search and collection sensors the UAV carries, and the flight time required to travel between target regions in the mission terrain. Additionally, uncertainties in flight duration vary the detection threat exposed in missions performed in nonfriendly terrains. We develop a mixed integer programming model to maximize the expected information collection while limiting the risks of not completing the mission on time and of being detected and restricting the variance imposed on flight duration. The model allows multiple path alternatives between target pairs and revisits to the same target regions. Computational experiments are performed on randomly generated instances to investigate the impact of problem parameters and mission restrictions. We also develop a case study with a military and a civilian application, each of which with different specifications. In addition, we validate that the actual performance of the optimal solution of the model is close to the result reported by the solver via a simulation study. We conclude that the developed model is robust and can be used for practical-sized missions, and the failure rate of its optimal routes in actual missions is negligibly small."
+    themes: [uav]
+    award: "INFORMS Koopman Prize 2024"
+    award_tr: "2024 INFORMS Koopman Ödülü"
+  - year: 2022
+    title: "UAV Routing for Reconnaissance Mission: A Multi-Objective Orienteering Problem with Time-Dependent Prizes and Multiple Connections"
+    authors: "Dasdemir, E., Batta, R., Koksalan, M., Tezcaner Ozturk, D."
+    venue: "Computers & Operations Research"
+    link: "https://doi.org/10.1016/j.cor.2022.105882"
+    abstract: "We address the route planning problem of an unmanned air vehicle (UAV) tasked with collecting information from a radar-monitored environment for a reconnaissance mission. The UAV takes off from a home base, visits a set of targets, and finishes its movement at a final base. Collectable information at a target depends on the time the target is visited by the UAV. There are multiple trajectory alternatives between the target pairs with different travel time and threat attributes. A route plan involves the selection of the targets to visit, the order of visit to the targets, and the trajectories to follow between the targets. Multiple routing objectives, information collection, mission duration and mission safety, are considered to present the trade-offs among the objectives to the route planner. The problem is classified as a multi-objective orienteering problem with time-dependent prizes and multiple connection options. A mixed integer programming model that can be used for small-sized problems is formulated. Larger problems are addressed with a hybrid algorithm involving heuristics and exact approaches. A case study based on a terrain in the State of Colorado is presented. Finally, some practical issues for the UAV route planning problem is discussed."
+    themes: [mo, uav]
+  - year: 2022
+    title: "A multi-objective open vehicle routing problem with overbooking: Exact and heuristic solution approaches for an employee transportation problem"
+    authors: "Dasdemir, E., Testik, M. C., Tezcaner Ozturk, D., Tuncer Sakar, C., Guleryuz, G., Testik, O. M."
+    venue: "OMEGA - The International Journal of Management Science"
+    link: "https://doi.org/10.1016/j.omega.2021.102587"
+    abstract: "We address a bus routing problem, where individuals need to be gathered from spatially distributed pickup points and transported to a workplace. The problem is modeled as an open vehicle routing problem. Overbooking is allowed because the total seat capacity of the buses is limited. The problem is treated as a multi-objective optimization problem, where the total distance traveled by the buses and the total number of straphangers in the buses are minimized. We develop a mixed integer programming (MIP) model and employ the ε-constraint method to generate the Pareto-optimal frontier. Due to the high computational requirements of the exact model, two heuristic approaches are developed: a heuristic algorithm that is based on a cluster-first and route-second algorithm and a multi-objective evolutionary algorithm. We also develop another MIP model that provides an alternative bound to evaluate the quality of the heuristics’ solutions. Experiments on a small and a moderate-sized problem show that the heuristics are fast and approximate the optimal solutions well. The heuristic approaches are then used to solve the actual problem having 103 pickup points, 50 buses and 1986 individuals. A set of approximate solutions whose total transportation distances are at most 14% worse than the best lower bounds are obtained."
+    themes: [mo, industry]
+  - year: 2020
+    title: "A Flexible Reference Point-Based Multi-objective Evolutionary Algorithm: An Application to the UAV Route Planning Problem"
+    authors: "Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D."
+    venue: "Computers & Operations Research"
+    link: "https://doi.org/10.1016/j.cor.2019.104811"
+    abstract: "We study the multi-objective route planning problem of an unmanned air vehicle (UAV) moving in a continuous terrain. In this problem, the UAV starts from a base, visits all targets and returns to the base in a continuous terrain that is monitored by radars. We consider two objectives: minimizing total distance and minimizing radar detection threat. This problem has infinitely many Pareto-optimal points and generating all those points is not possible. We develop a general preference-based multi-objective evolutionary algorithm to converge to preferred solutions. Preferences of a decision maker (DM) are elicited through reference point(s) and the algorithm converges to regions of the Pareto-optimal frontier close to the reference points. The algorithm allows the DM to change his/her reference point(s) whenever he/she so wishes. We devise mechanisms to prevent the algorithm from producing dominated points at the final population. We also develop mechanisms specific to the UAV route planning problem and test the algorithm on several UAV routing problems as well as other well-known problem instances. We demonstrate that our algorithm converges to preferred regions on the Pareto-optimal frontier and adapts to changes in the reference points quickly."
+    themes: [mo, uav]
+  - year: 2019
+    title: "Next Generation Supply Chain and Stock Control with Internet of Things and RFID"
+    authors: "Dasdemir, S., Dasdemir, E."
+    venue: "Vergi Raporu"
+    abstract: "Developments in the internet and other supporting technologies reshape our daily lives and business world. The Internet of objects aims to create a communication network where objects have their own unique identity. Objects can exchange information between them or people as autonomous, work in harmony. RFID is a defining technology that helps objects to participate in this communication network. Internet of objects and RFID have found a wide range of applications in supply chain and inventory management. The information included in the supply chain can be tracked in real time by the role holders in the chain. Companies that have the up-to-date knowledge of their products and processes can increase their profit margins, gain flexibility against demand changes in the market, and increase the efficiency of their business processes. Internet of objects and RFID provide ease of management for companies, as well as ease of control for supervisory agencies. Stocks can be continuously controlled, monitored remotely, transparency can be ensured between controlled and supervisory parties, fraud and irregularities can be reduced. Thus, a cost-effective and more efficient audit, with fewer errors can be performed."
+    abstract_tr: "İnternet ve diğer destekleyici teknolojilerdeki gelişmeler günlük yaşantımızı ve iş dünyasını yeniden şekillendirmektedir. Nesnelerin İnterneti (Nİ), nesnelerin kendilerine özgü birer kimliğe sahip olduğu bir iletişim ağı yaratmayı amaçlar. Nesneler, aralarında veya insanlarla otonom olarak bilgi alış verişinde bulunabilir, uyum içinde çalışabilir. RFID, nesnelerin bu iletişim ağına katılmasına yardım eden bir tanımlama teknolojisidir. Nİ ve RFID, tedarik zinciri ve stok yönetiminde kendinde geniş bir uygulama alanı bulmuştur. Tedarik zincirine dâhil olan bilgiler, zincirdeki rol sahipleri tarafından gerçek zamanlı olarak takip edilebilir. Ürün ve süreçlerine ait güncel bilgilere hâkim olan şirketler kar oranlarını yükseltebilir, pazardaki talep değişikliklerine karşı esneklik kazanabilir, işletme süreçlerinin verimliliğini artırabilir. Nİ ve RFİD, şirketlere yönetim kolaylığı sağladığı gibi denetleyici kurumlara da denetim kolaylığı sağlar. Stoklar devamlı surette kontrol altına alınabilir, uzaktan takip edilebilir, denetlenen ve denetleyici taraflar arasında şeffaflık sağlanabilir, hile ve usulsüzlükler azaltılabilir. Böylelikle daha az maliyetli, daha az hatanın olduğu, daha verimli bir denetim gerçekleştirilebilir."
+    themes: [industry]
+  - year: 2017
+    title: "Selecting Health Care Improvement Projects: A Methodology Integrating Cause-and-Effect Diagram and Analytical Hierarchy Process"
+    authors: "Aydın, O., Shaygan, A., Dasdemir, E., Soydan, G."
+    venue: "Quality Management in Health Care"
+    link: "https://doi.org/10.1097/QMH.0000000000000119"
+    abstract: "Objectives: It is often vital to identify, prioritize, and select quality improvement projects in a hospital. Yet, a methodology, which utilizes experts' opinions with different points of view, is needed for better decision making. Methods: The proposed methodology utilizes the cause-and-effect diagram to identify improvement projects and construct a project hierarchy for a problem. The right improvement projects are then prioritized and selected using a weighting scheme of analytical hierarchy process by aggregating experts' opinions. An approach for collecting data from experts and a graphical display for summarizing the obtained information are also provided. Results: The methodology is implemented for improving a hospital appointment system. The top-ranked 2 major project categories for improvements were identified to be system- and accessibility-related causes (45%) and capacity-related causes (28%), respectively. For each of the major project category, subprojects were then ranked for selecting the improvement needs. Conclusion: The methodology is useful in cases where an aggregate decision based on experts' opinions is expected. Some suggestions for practical implementations are provided."
+    themes: [industry]
+  - year: 2016
+    title: "Evaluation of Phase I Analysis Scenarios on Phase II Performance of Control Charts for Autocorrelated Observations"
+    authors: "Dasdemir, E., Weiss, C., Testik, M., Knoth, S."
+    venue: "Quality Engineering"
+    link: "https://doi.org/10.1080/08982112.2015.1104540"
+    abstract: "Phase I analysis of a control chart implementation comprises parameter estimation, chart design, and outlier filtering, which are performed iteratively until reliable control limits are obtained. These control limits are then used in Phase II for online monitoring and prospective analyses of the process to detect out-of-control states. Although a Phase I study is required only when the true values of the parameters of a process are unknown, this is the case in many practical applications. In the literature, research on the effects of parameter estimation (a component of Phase I analysis) on the control chart performance has gained importance recently. However, these studies consider availability of complete and clean data sets, without outliers and missing observations, for estimation. In this article, we consider AutoRegressive models of order 1 and study the effects of two extreme cases for Phase I analysis; the case where all outliers are filtered from the data set (parameter estimation from incomplete but clean data) and the case where all outliers remain in the data set during estimation. Performance of the maximum likelihood and conditional sum of squares estimators are evaluated and effects on the Phase II use are investigated. Results indicate that the effect of not detecting outliers in Phase I can be severe on the Phase II application of a control chart. A real-world example is provided to illustrate the importance of an appropriate Phase I analysis."
+    themes: [industry]
+
+projects:
+  - years: "2026-2029"
+    title: "Simulation Meets Optimization: Data-Informed Decision Support in Production and Service Systems"
+    abstract: "A four-year Erasmus+ Blended Intensive Programme run by four universities in four countries. Students from all partners build a production line model in Plant Simulation. Then they use optimization to set buffer capacities and lot sizes, and balance throughput against work-in-process inventory. Each edition has an online phase and one physical week at the host. Hosts: TH Nürnberg 2026, Hacettepe 2027, TU Liberec 2028, SeAMK 2029. Students earn 6 ECTS."
+    abstract_tr: "Dört ülkeden dört üniversitenin yürüttüğü dört yıllık bir Erasmus+ Karma Yoğun Programı. Tüm ortak kurumlardan öğrenciler Plant Simulation ile bir üretim hattı modeli kurar. Sonra optimizasyon ile tampon kapasitelerini ve parti büyüklüklerini belirler, çıktı ile süreç içi stok arasında denge kurar. Her yıl bir çevrim içi dönem ve ev sahibi kurumda bir yüz yüze hafta vardır. Ev sahipleri: TH Nürnberg 2026, Hacettepe 2027, TU Liberec 2028, SeAMK 2029. Öğrenciler 6 AKTS kazanır."
+    title_tr: "Simulation Meets Optimization: Üretim ve Hizmet Sistemlerinde Veriye Dayalı Karar Desteği"
+    funder: "Erasmus+ BIP"
+    role: "Coordinator"
+    role_tr: "Koordinatör"
+    themes: [industry]
+  - years: "2025-2028"
+    title: "Optimization of Response and Surveillance in Forest Firefighting Using Operations Research Approaches"
+    abstract: "Wildfires are disasters with serious effects on ecosystems, the economy and society. Climate, temperature and drought make them more frequent and more severe. This project aims to optimize response and surveillance plans in forest firefighting. It focuses on two main problems: (P1) optimizing response decisions, which cover the choice of response type (suppression, backfire, fireline construction) and the related resource allocation and routing, and (P2) optimizing the location and assignment of surveillance units (watchtowers and UAVs) for early detection. Studies in the literature are generally limited to fixed parameters and discrete time periods, and they represent fire spread with static assumptions. The mathematical models in this project will treat fire spread, fire control and resource movements in continuous time. Unlike the coverage models in the literature, the surveillance models will account for fire spread, meteorological factors and differences in regional value. The project combines mixed-integer programming models, heuristic algorithms, simulation and computational experiments. The models will be coded in Python and Gurobi and evaluated by computation time, optimality gap and value protected. All work will be shared so that others can reproduce and extend it."
+    abstract_tr: "Orman yangınları, iklim, sıcaklık ve kuraklık gibi etkenlerle sıklığı ve şiddeti giderek artan, ekosistem, ekonomi ve toplum üzerinde ciddi etkiler yaratan afetlerdir. Bu proje, orman yangınlarıyla mücadelede yangına müdahale ve yangın gözetleme planlarını optimize etmeyi amaçlamaktadır. Proje iki temel probleme odaklanmaktadır: (P1) müdahale kararlarının (söndürme, karşı ateş, yangın hattı açma gibi müdahale türü seçimleri ile bu faaliyetlere ilişkin kaynak tahsisi ve rotalama) optimizasyonu ve (P2) erken tespit için gözetleme birimlerinin (gözlem kulesi ve İHA) konumlandırılması ve görevlendirilmesinin optimizasyonu. Literatürdeki çalışmalar genellikle sabit parametreler ve kesikli zaman dilimleriyle sınırlı olup, yangın yayılımını statik varsayımlarla temsil etmektedir. Bu projede geliştirilecek matematiksel modeller, yangının yayılımını, kontrolünü ve kaynak hareketlerini sürekli zamanda ele alacaktır. Gözetleme modelleri ise literatürdeki kapsama modellerinden farklı olarak yangın yayılımını, meteorolojik faktörleri ve bölgesel değer farklılıklarını dikkate alacaktır. Yöntem olarak karma tam sayılı programlama temelli optimizasyon modelleri, sezgisel algoritmalar, simülasyon ve hesaplamalı deneyler birlikte kullanılacaktır. Modeller Python ve Gurobi'de kodlanacak; hesaplama süresi, optimalden sapma ve korunan değer ölçütleriyle değerlendirilecektir. Tüm çalışmalar yeniden üretilebilirlik ve geliştirilebilirlik ilkeleriyle paylaşılacaktır."
+    title_tr: "Yöneylem Araştırması Yaklaşımları ile Orman Yangınlarıyla Mücadelede Müdahale ve Gözetlemenin Optimizasyonu"
+    funder: "TÜBİTAK 3501"
+    role: "PI"
+    themes: [fire, uav]
+  - years: "2022-2023"
+    title: "Postdoctoral research at University at Buffalo (SUNY)"
+    abstract: "In this postdoctoral project we worked on wildfire suppression with Rajan Batta and Esther Jose at the University at Buffalo. We studied how to schedule and route a fleet of unmanned aerial vehicles when a fire that is not reached in time grows and spreads to nearby areas. We developed a mixed-integer programming model and a hybrid model that scales to larger problems, and tested them in a case study based on California wildfires. The work was published in the European Journal of Operational Research."
+    abstract_tr: "Bu doktora sonrası projede Buffalo Üniversitesi'nden Rajan Batta ve Esther Jose ile orman yangınlarını söndürme üzerine çalıştık. Zamanında müdahale edilmeyen bir yangının büyüyüp yakın alanlara yayıldığı durumda, bir insansız hava aracı filosunun nasıl çizelgeleneceğini ve rotalanacağını inceledik. Karma tam sayılı bir programlama modeli ve daha büyük problemlere ölçeklenen melez bir model geliştirdik. Modelleri Kaliforniya yangınlarına dayanan bir vaka çalışmasında denedik. Çalışma European Journal of Operational Research dergisinde yayımlandı."
+    title_tr: "Buffalo Üniversitesi'nde (SUNY) doktora sonrası araştırma"
+    funder: "TÜBİTAK 2219"
+    role: "PI"
+    themes: [fire, uav]
+  - years: "2019"
+    title: "Doctoral research visit at University at Buffalo (SUNY)"
+    abstract: "During this doctoral visit I worked with Rajan Batta at the University at Buffalo on route planning for an unmanned aerial vehicle in a reconnaissance mission. The vehicle collects information from targets in an area watched by radar, and the value of the information depends on the visit time. We modeled the problem with three objectives: information collected, mission duration and mission safety. We developed a mixed-integer programming model for small problems and a hybrid algorithm for larger ones, and tested them in a case study on a terrain in Colorado. The work was published in Computers & Operations Research."
+    abstract_tr: "Bu doktora ziyaretinde Buffalo Üniversitesi'nden Rajan Batta ile keşif görevindeki bir insansız hava aracının rota planlaması üzerine çalıştım. Araç, radarla izlenen bir bölgedeki hedeflerden bilgi toplar ve bilginin değeri ziyaret zamanına bağlıdır. Problemi üç amaçla modelledik: toplanan bilgi, görev süresi ve görev güvenliği. Küçük problemler için karma tam sayılı bir programlama modeli, büyük problemler için melez bir algoritma geliştirdik. Yöntemleri Colorado'daki bir arazi üzerinde vaka çalışmasıyla denedik. Çalışma Computers & Operations Research dergisinde yayımlandı."
+    title_tr: "Buffalo Üniversitesi'nde (SUNY) doktora araştırma ziyareti"
+    funder: "YÖK YUDAB"
+    role: "PI"
+    themes: [uav]
+  - years: "2015-2017"
+    title: "Bi-Objective UAV Route Planning in Continuous Space"
+    abstract: "This project studied route planning for an unmanned aerial vehicle that moves freely in continuous space. The vehicle leaves its base, visits all targets and returns, while radars watch the area. We looked for routes that balance two goals: a short distance and a low radar detection threat. We developed an evolutionary algorithm that takes the decision maker's preferences as reference points and searches for good routes near them. The decision maker can change these points at any time. The work was published in Computers & Operations Research. The project was led by Murat Köksalan."
+    abstract_tr: "Bu projede sürekli uzayda serbestçe hareket eden bir insansız hava aracının rota planlaması incelendi. Araç üssünden kalkar, tüm hedefleri ziyaret eder ve geri döner. Bölge radarlarla izlenir. İki amacı dengeleyen rotalar aradık: kısa mesafe ve düşük radar tespit riski. Karar vericinin tercihlerini referans noktaları olarak alan ve bu noktalara yakın iyi rotaları arayan bir evrimsel algoritma geliştirdik. Karar verici bu noktaları istediği zaman değiştirebilir. Çalışma Computers & Operations Research dergisinde yayımlandı. Projenin yürütücüsü Murat Köksalan'dı."
+    title_tr: "Sürekli Uzayda İki Amaçlı İHA Rota Planlama"
+    funder: "US Air Force Office of Scientific Research"
+    role: "Researcher"
+    role_tr: "Araştırmacı"
+    themes: [mo, uav]
+  - years: "2013"
+    title: "Minimizing the Financial Losses of Hacettepe University Hospitals: Improving Hospital Billing Process and Reducing Billing Errors"
+    title_tr: "Hacettepe Üniversitesi Hastanelerinin Finansal Kayıplarının Azaltılması: Faturalama Sürecinin İyileştirilmesi"
+    funder: "TÜBİTAK 2209-A"
+    role: "PI"
+    themes: [industry]

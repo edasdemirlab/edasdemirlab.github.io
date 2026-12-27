@@ -1,23 +1,19 @@
 ---
-title: "Bize katıl"
+title: "Ekibe katıl"
 permalink: /tr/lab/katil/
-layout: single
-author_profile: true
+description: "Hacettepe Üniversitesi'nde Erdi Daşdemir ile yüksek lisans ve doktora için başvuru, burslar ve açık tez konuları."
+translation: /lab/join/
 ---
-<p style="text-align:right"><a href="/lab/join/">English</a> · <a href="/tr/lab/">Laboratuvar</a></p>
-
-Matematiği, kod yazmayı ve gerçek problemleri seven meraklı öğrencilerle tanışmaktan her zaman mutluluk duyarız.
-
-**Şu anda hem yüksek lisans hem doktora öğrencisi kabul ediyorum.**
+<div class="notice--primary"><b>Şu anda hem yüksek lisans hem doktora öğrencisi kabul ediyorum.</b></div>
 
 ## Kimler için uygun
 - Endüstri mühendisliği, matematik, bilgisayar mühendisliği, istatistik veya yakın bir alanda lisans derecen var.
-- Gerçek problemleri modellemeyi ve kod yazmayı (Python veya R) seviyorsun.
-- Gurobi gibi optimizasyon çözücüleri deneyimi artıdır, şart değildir.
+- Matematiksel modellemeyi ve kod yazmayı (Python veya R) seviyorsun.
+- Gurobi gibi çözücülerde deneyim işine yarar ama şart değil.
 
 ## Nasıl başvurulur
 1. **Programa başvur.** Yüksek lisans ve doktora kabulü Hacettepe Üniversitesi Fen Bilimleri Enstitüsü üzerinden yapılır. Tarih ve koşullar için enstitü ilanlarını takip et.
-2. **Bana yaz.** edasdemir@hacettepe.edu.tr adresine özgeçmişini, transkriptini ve hangi [araştırma alanımızla](/tr/lab/) neden ilgilendiğini anlatan birkaç satırı gönder.
+2. **Bana yaz.** edasdemir@hacettepe.edu.tr adresine özgeçmişini, transkriptini ve hangi [araştırma alanımızla](/tr/lab/arastirma/) neden ilgilendiğini anlatan birkaç satırı gönder.
 
 ## Burs ve destek
 - TÜBİTAK BİDEB lisansüstü bursları (yüksek lisans için 2210, doktora için 2211). Güncel çağrılar için TÜBİTAK'ı takip et.
@@ -26,6 +22,12 @@ Matematiği, kod yazmayı ve gerçek problemleri seven meraklı öğrencilerle t
 {% if site.data.lab.topics.size > 0 %}
 ## Açık tez konuları
 {% for t in site.data.lab.topics %}
-- **{{ t.title_tr }}** ({{ t.level }}). {{ t.summary_tr }}
+- **{{ t.title_tr }}** ({{ t.level_tr | default: t.level }}). {{ t.summary_tr }}
 {% endfor %}
 {% endif %}
+
+<h2 class="section-title">Öğrenciler ekipte ne yapar?</h2>
+{% include lab_home.html section="path" tr=true %}
+
+<h2 class="section-title">Sık sorulan sorular</h2>
+{% include lab_home.html section="faq" tr=true %}

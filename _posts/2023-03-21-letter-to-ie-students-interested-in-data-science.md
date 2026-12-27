@@ -1,4 +1,5 @@
 ---
+translation: /egitimler/veri-bilimine-ilgi-duyan-emulere-mektup/
 title: "A Letter to Industrial Engineering Students Interested in Pursuing a Career in Data Science"
 layout: single
 classes: wide
@@ -116,7 +117,7 @@ Learning a programming language for the first time can seem strange and difficul
 
 ### Which language?
 
-As I mentioned above, I believe this question won't be asked in 10 years' time. With the emergence of current startups such as [Posit](www.posit.co) and advancements in artificial intelligence engines, I believe that data science programming languages will eventually be seen as one language under the same roof.
+As I mentioned above, I believe this question won't be asked in 10 years' time. With the emergence of current startups such as [Posit](https://www.posit.co) and advancements in artificial intelligence engines, I believe that data science programming languages will eventually be seen as one language under the same roof.
 
 Still, if you have a structure that cannot accept anything other than a definitive answer, my answer would be this: you can learn Python first and then R. Not because Python is better than R. In fact, even though I have been forced to work more in Python lately, I always miss R. The reason for this ranking is because the best programming course (at least the best one I know of) that offers access to its entire content for free is Dr. Chuck's [Python for Everybody](https://www.py4e.com/) course.
 

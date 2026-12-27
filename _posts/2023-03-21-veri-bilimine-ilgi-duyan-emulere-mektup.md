@@ -1,4 +1,6 @@
 ---
+translation: /tutorials/letter-to-ie-students-interested-in-data-science/
+locale: "tr-TR"
 title: "Veri Bilimi Alanında Kariyer Yapmak İsteyen Endüstri Mühendisliği Öğrencilerine Bir Mektup"
 layout: single
 classes: wide
@@ -107,7 +109,7 @@ Bu konudaki ilk iyi haber programlama bilgisini dışardan edinmenin günümüzd
 
 İkinci iyi haber Python, R ve Julia programlama dilleri kullanıcı dostu ve öğrenmesi kolay diller olmaları. Ben bu üçlüye süper PRJ üçlüsü diyorum. Veri Bilimci olarak bu dilleri veri toplamak, veriyi tanımak, görselleştirmek ve makine öğrenimi ve matematiksel optimizasyon gibi analitik yöntemleri uygulamak için kullanacağız. Şanslıyız ki bu üç dil bize ihtiyacımız olandan fazlasını sunuyor. Üstelik tamamen ücretsizler ve büyük destek toplulukları var. Herhangi bir sorununuza cevap bulamama şansınız yok. Disklerle kod yazan büyüklerimize saygısızlık etmemek için geçmişten çok abartarak bahsetmek istemiyorum ama biz lisans döneminde programlama öğrenirken tıkandığımızda tek yaptığımız programın kendi yardımına gidip bir ipucu yakalamaya çalışmaktı. Bu yaptığımız da spesifik problemlerde çok yetersiz kalırdı. Günümüzde çok spesifik bir sorununuz bile olsa, doğru anahtar kelimelerle yapacağınız bir Google aramasında cevabınızı bulacağınıza eminim.
 
-Üçüncü iyi haber Python, R ve Julia üçlüsünün bir tanesinde kod yazabilir seviyeye geldiğinizde, diğerlerine geçiş yapmanızın da kolay olmasıdır. Ben programlamaya R ile başladım ve ilk günden beri R hayranıyım. Ne zaman elime bir iş gelse istemsizce ilk R açarım. Yaklaşık üç yıl önce iş dünyasında danışmanlık yapmaya başlamamla birlikte müşterilerin talepleri nedeniyle Python'da kod yazmaya başladım. Açıkçası iki dil arasında geçiş yapmam çok kolay oldu. Eminim sizin için de aynısı olacak. Zaten [Posit](www.posit.co) gibi girişimler yakın bir gelecekte bu dillerin "bir" olacağını gösteriyor. Yapay zeka motorlarındaki çılgınlığı da gördüğümüzde muhtemelen yakın bir gelecekte örneğin R'da yazacağınız bir kodun Python versiyonunu yapay zekaya yazdırabileceğimizi zannediyorum.
+Üçüncü iyi haber Python, R ve Julia üçlüsünün bir tanesinde kod yazabilir seviyeye geldiğinizde, diğerlerine geçiş yapmanızın da kolay olmasıdır. Ben programlamaya R ile başladım ve ilk günden beri R hayranıyım. Ne zaman elime bir iş gelse istemsizce ilk R açarım. Yaklaşık üç yıl önce iş dünyasında danışmanlık yapmaya başlamamla birlikte müşterilerin talepleri nedeniyle Python'da kod yazmaya başladım. Açıkçası iki dil arasında geçiş yapmam çok kolay oldu. Eminim sizin için de aynısı olacak. Zaten [Posit](https://www.posit.co) gibi girişimler yakın bir gelecekte bu dillerin "bir" olacağını gösteriyor. Yapay zeka motorlarındaki çılgınlığı da gördüğümüzde muhtemelen yakın bir gelecekte örneğin R'da yazacağınız bir kodun Python versiyonunu yapay zekaya yazdırabileceğimizi zannediyorum.
 
 ### Programlamaya başlamak
 
@@ -115,7 +117,7 @@ Bu konudaki ilk iyi haber programlama bilgisini dışardan edinmenin günümüzd
 
 ### Hangi programlama dili?
 
-Yukarıda da bahsettim. Bu sorunun 10 sene sonra asla sorulmayacağına inanıyorum. [Posit](www.posit.co) gibi güncel girişimler ve yapay zekada motorlarındaki gelişimeler ile veri bilimi programlama dillerini bir süre sonra aynı çatı altında tek dil olarak göreceğimize inanıyorum.
+Yukarıda da bahsettim. Bu sorunun 10 sene sonra asla sorulmayacağına inanıyorum. [Posit](https://www.posit.co) gibi güncel girişimler ve yapay zekada motorlarındaki gelişimeler ile veri bilimi programlama dillerini bir süre sonra aynı çatı altında tek dil olarak göreceğimize inanıyorum.
 
 Yine de net bir cevap dışında bir şey kabul edemeyen bir yapınız varsa size cevabım şöyle olur: Önce Python sonra R öğrenebilirsiniz. Bu Python, R'dan daha iyi olduğu için değil. Hatta ben son zamanlarda daha çok Python'da çalışmak zorunda kalsam da R'ı her zaman özlüyorum. Bu sıralamanın nedeni ücretsiz olarak içeriğinin tamamına erişilebilen en iyi programlama dersinin (en azından benim bildiğim en iyisi) University of Michigan'dan Dr. Chuck hocamızın [Python for Everybody](https://www.py4e.com/) dersi olması.
 

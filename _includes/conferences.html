@@ -8,11 +8,11 @@
   {% for t in e.talks %}
     <li><span class="event__title">{{ t.title }}</span>
       <span class="event__authors">{{ t.authors }}{% if t.note %} · {{ t.note }}{% endif %}</span>
-      {% if t.abstract %}<details class="pill"><summary><span class="pill__icon">¶</span>Abstract</summary><p class="pill__body">{{ t.abstract }}</p></details>{% endif %}
+      {% if t.abstract %}<details class="pill"><summary>Abstract</summary><p class="pill__body">{{ t.abstract }}</p></details>{% endif %}
     </li>
   {% endfor %}
   </ul>
-  {% if e.photos %}<details class="pill pill--photos"><summary><span class="pill__icon">▣</span>Photos <span class="pill__count">{{ e.photos | size }}</span></summary>
+  {% if e.photos %}<details class="pill pill--photos"><summary>Photos <span class="pill__count">{{ e.photos | size }}</span></summary>
     <div class="talk__photos">{% for ph in e.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}"{% if ph.pos %} style="object-position: {{ ph.pos }}"{% endif %} alt="{{ ph.alt }}" loading="lazy"></a>{% endfor %}</div>
   </details>{% endif %}
 </div>

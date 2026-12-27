@@ -53,7 +53,7 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 3.	TÜBİTAK 2219, International Postdoctoral Research Fellowship Program (October 2022 - October 2023), Award No: 1059B192201022, Principal Investigator: Erdi Dasdemir.
 4.	YÖK YUDAB, International Ph.D. Research Fellowship Program for Those Pursuing Doctoral Studies in Priority Areas (February 2019 - December 2019), Principal Investigator: Erdi Dasdemir.
 5.	Bi-Objective UAV Route Planning in Continuous Space (October 2015 - March 2017), Air Force Office of Scientific Research, Air Force Material Command, USAF, Award No: FA9550-16-1-0005, Principal Investigator: Prof. Dr. Murat Köksalan, Researchers: Erdi Dasdemir, Dr. Diclehan Tezcaner Öztürk, Hannan Tureci.
-6.	Minimizing the Financial Losses of Hacettepe University Hospitals: Improving Hospital Billing Process and Reducing Billing Errors, TÜBİTAK 2209-A Industry Integrated Project Support Program, Award No: 1919B011202200, Principal Investigator: Erdi Daşdemir, Researchers: Murat Atalay, Volkan Bilgin, Macit Mete Oğuz.
+6.	Minimizing the Financial Losses of Hacettepe University Hospitals: Improving Hospital Billing Process and Reducing Billing Errors, TÜBİTAK 2209-A Industry Integrated Project Support Program, Award No: 1919B011202200, Principal Investigator: Erdi Dasdemir, Researchers: Murat Atalay, Volkan Bilgin, Macit Mete Oğuz.
 
 ## Journal Publications
 1.	Dasdemir, E., Jose, E., Batta, R. (2026) "Scheduling and routing with degradation-triggered job arrivals: An application to forest firefighting with an unmanned aerial vehicle fleet", European Journal of Operational Research, 330(3): 715-732. [doi:10.1016/j.ejor.2025.09.019](https://doi.org/10.1016/j.ejor.2025.09.019)

@@ -4,7 +4,6 @@ undergraduate:
   - code: EMU430
     name: "Data Analytics"
     name_tr: "Veri Analitiği"
-    url: /emu430-data-analytics/
   - code: EMU415
     name: "Database Management Systems"
     name_tr: "Veri Tabanı Yönetim Sistemleri"

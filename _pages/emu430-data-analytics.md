@@ -1,6 +1,8 @@
 ---
 title: EMU430- Data Analytics
 permalink: /emu430-data-analytics/
+search: false
+sitemap: false
 layout: single
 classes: wide
 author_profile: false

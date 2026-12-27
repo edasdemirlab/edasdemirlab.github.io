@@ -103,8 +103,9 @@ alumni:
     themes: [fire, learn]
     abstract: ""
     abstract_tr: ""
+    photo: "/assets/images/lab/demir.jpg"
     now: ""
-  - name: "Aycan Pirinç"
+  - name: "Aycan Aytekin Pirinç"
     degree: "MS"
     year: 2024
     thesis: "Digital maturity assessment: A multi-criteria model and case application"
@@ -112,6 +113,7 @@ alumni:
     themes: [mo, industry]
     abstract: ""
     abstract_tr: ""
+    photo: "/assets/images/lab/pirinc.jpg"
     now: ""
 
 # Co-advised students (Erdi is co-advisor). Same fields as current, plus advisor (main advisor) and status ("ongoing" or a graduation year).

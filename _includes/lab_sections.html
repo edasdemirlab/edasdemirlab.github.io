@@ -66,7 +66,7 @@
 {% when "theses" %}
 <ul class="theses">
   {% for a in lab.alumni %}
-  <li><span class="yr">{{ a.year }}</span><div><b>{{ a.name }}</b> <span class="deg">{% if include.tr %}{% if a.degree == "PhD" %}Doktora{% else %}Yüksek lisans{% endif %}{% else %}{{ a.degree }}{% endif %}</span><span class="theses__title">{% if include.tr %}{{ a.thesis_tr }}{% else %}{{ a.thesis }}{% endif %}</span></div></li>
+  {% assign ap = a.name | split: " " %}<li class="has-ph"><span class="yr">{{ a.year }}</span>{% if a.photo and a.photo != "" %}<img class="theses__ph" src="{{ a.photo | relative_url }}" alt="{{ a.name }}" loading="lazy">{% else %}<span class="theses__ph theses__ini" aria-hidden="true">{{ ap.first | slice: 0 }}{{ ap.last | slice: 0 }}</span>{% endif %}<div><b>{{ a.name }}</b> <span class="deg">{% if include.tr %}{% if a.degree == "PhD" %}Doktora{% else %}Yüksek lisans{% endif %}{% else %}{{ a.degree }}{% endif %}</span><span class="theses__title">{% if include.tr %}{{ a.thesis_tr }}{% else %}{{ a.thesis }}{% endif %}</span></div></li>
   {% endfor %}
 </ul>
 

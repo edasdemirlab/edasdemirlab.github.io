@@ -6,8 +6,8 @@ translation: /tr/lab/ekip/
 
 ## Principal investigator
 <div class="pi-row">
-  <img src="/assets/images/erdifoto/ed-vesika3.jpg" alt="Erdi Daşdemir">
-  <p><b>Dr. Erdi Daşdemir</b>, Assistant Professor of Industrial Engineering, Hacettepe University. <a href="/personal/">More about me</a>.</p>
+  <img src="/assets/images/erdifoto/ed-vesika3.jpg" alt="Erdi Dasdemir">
+  <p><b>Dr. Erdi Dasdemir</b>, Assistant Professor of Industrial Engineering, Hacettepe University. <a href="/personal/">More about me</a>.</p>
 </div>
 
 ## Current students

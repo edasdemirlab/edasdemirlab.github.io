@@ -2,7 +2,7 @@
 title: "Research"
 permalink: /lab/research/
 translation: /tr/lab/arastirma/
-excerpt: "All projects, publications and student theses of Erdi Daşdemir and the research team."
+excerpt: "All projects, publications and student theses of Erdi Dasdemir and the research team."
 ---
 <p class="lead-p">Projects, publications and student theses. Pick a research area to filter the list.</p>
 

@@ -26,7 +26,7 @@
 
 <header class="masthead mh" id="site-header">
   <div class="mh__top">
-    <a class="mh__logo" href="{% if is_tr %}{{ '/tr/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}"><span class="mh__mark" aria-hidden="true">ED</span><span class="mh__name">{{ site.masthead_title | default: site.title }}</span></a>
+    <a class="mh__logo" href="{% if is_tr %}{{ '/tr/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}"><span class="mh__mark" aria-hidden="true">ED</span><span class="mh__name">{% if is_tr %}Erdi Daşdemir{% else %}{{ site.masthead_title | default: site.title }}{% endif %}</span></a>
     <span class="mh__sp"></span>
     {% if page.translation %}
     <div class="mh__lng" aria-label="Language">
@@ -69,7 +69,7 @@
 
 <div class="mh-drawer" id="mh-drawer" hidden>
   <div class="mh-drawer__p" role="dialog" aria-modal="true" aria-label="{% if is_tr %}Menü{% else %}Menu{% endif %}">
-    <div class="mh-drawer__top"><b>{{ site.masthead_title | default: site.title }}</b><button type="button" class="mh-drawer__x"><span class="visually-hidden">{% if is_tr %}Kapat{% else %}Close{% endif %}</span><span aria-hidden="true">×</span></button></div>
+    <div class="mh-drawer__top"><b>{% if is_tr %}Erdi Daşdemir{% else %}{{ site.masthead_title | default: site.title }}{% endif %}</b><button type="button" class="mh-drawer__x"><span class="visually-hidden">{% if is_tr %}Kapat{% else %}Close{% endif %}</span><span aria-hidden="true">×</span></button></div>
     {% for link in site.data.navigation.main %}
       {% if is_tr %}{% assign t = link.titleTR | default: link.title %}{% assign u = link.urlTR | default: link.url %}{% else %}{% assign t = link.title %}{% assign u = link.url %}{% endif %}
       <a class="mh-drawer__a{% if active_main == link.title %} is-on{% endif %}" href="{{ u | relative_url }}">{% include nav_icon.html name=link.icon size=22 %}{{ t }}</a>

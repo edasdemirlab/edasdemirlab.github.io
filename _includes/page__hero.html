@@ -1,3 +1,5 @@
+{% comment %} English pages: Erdi Dasdemir. Turkish pages: Erdi Daşdemir. {% endcomment %}
+{% assign hero_name = site.title %}{% if page.locale contains "tr" %}{% assign hero_name = "Erdi Daşdemir" %}{% endif %}
 {% capture overlay_img_path %}{{ page.header.overlay_image | relative_url }}{% endcapture %}
 
 {% if page.header.overlay_filter contains "gradient" %}
@@ -23,14 +25,14 @@
 >
   {% if page.header.overlay_color or page.header.overlay_image %}
     <div class="wrapper{% if page.header.photo %} hero--profile{% endif %}">
-      {% if page.header.photo %}<img class="hero__photo" src="{{ page.header.photo | relative_url }}" alt="{{ page.title | default: site.title }}">{% endif %}
+      {% if page.header.photo %}<img class="hero__photo" src="{{ page.header.photo | relative_url }}" alt="{{ page.title | default: hero_name }}">{% endif %}
       {% if page.header.photo %}<div class="hero__text">{% endif %}
       {% if page.header.kicker %}<p class="hero__kicker">{{ page.header.kicker }}</p>{% endif %}
       <h1 id="page-title" class="page__title" itemprop="headline">
         {% if paginator and site.paginate_show_page_num %}
-          {{ site.title }}{% unless paginator.page == 1 %} {{ site.data.ui-text[site.locale].page | default: "Page" }} {{ paginator.page }}{% endunless %}
+          {{ hero_name }}{% unless paginator.page == 1 %} {{ site.data.ui-text[site.locale].page | default: "Page" }} {{ paginator.page }}{% endunless %}
         {% else %}
-          {{ page.title | default: site.title | markdownify | remove: "<p>" | remove: "</p>" }}
+          {{ page.title | default: hero_name | markdownify | remove: "<p>" | remove: "</p>" }}
         {% endif %}
       </h1>
       {% if page.tagline %}

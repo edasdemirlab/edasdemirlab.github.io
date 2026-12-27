@@ -2060,3 +2060,6 @@ h1.page__title, .page__title { font-weight: 700 !important; }
   .cmap__stage { touch-action: pan-y; }
   .cmap__zoom { right: auto; left: 10px; bottom: 8px; flex-direction: row; button + button { border-top: 0; border-left: 1px solid $ed-soft2; } }
 }
+
+/* side column: thin scroll bar on low screens */
+.sidebar { scrollbar-width: thin; scrollbar-color: #d5e1e4 transparent; }

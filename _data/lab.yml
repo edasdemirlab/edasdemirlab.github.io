@@ -19,7 +19,7 @@ current:
     themes: [mo, fire]
     abstract: ""
     abstract_tr: ""
-    photo: ""
+    photo: "/assets/images/lab/bacak.jpg"
     link: ""
   - name: "Ömer Furkan Demirci"
     degree: "MS"
@@ -29,7 +29,7 @@ current:
     themes: [learn]
     abstract: ""
     abstract_tr: ""
-    photo: ""
+    photo: "/assets/images/lab/demirci.jpg"
     link: ""
   - name: "Eda Gönen"
     degree: "MS"

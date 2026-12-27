@@ -1982,3 +1982,4 @@ h1.page__title, .page__title { font-weight: 700 !important; }
 .mh__sec-label { color: $ed-accent; }
 .mh__sec a { color: #3b4d52; &:hover { background: #e7eef0; color: $primary-color; } &.is-on { background: $primary-color; color: #fff; } }
 @media (max-width: 1200px) { .mh__item > a { padding: 9px 6px; } }
+@media (max-width: 600px) { .life__item figcaption { font-size: var(--fs-3) !important; line-height: 1.3; padding: 18px 8px 6px !important; } }

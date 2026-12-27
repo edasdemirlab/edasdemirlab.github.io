@@ -46,28 +46,42 @@ proof:
     label_tr: "Lisans proje öğrencimizin yüksek lisans için gittiği yer"
 
 life:
-  - src: /assets/images/collab/bip2026_class.jpg
-    alt: "Erasmus+ BIP week, TH Nürnberg, 2026"
-    alt_tr: "Erasmus+ BIP haftası, TH Nürnberg, 2026"
-  - src: /assets/images/collab/bip2026_hacettepe_team.jpg
-    alt: "Hacettepe students at TH Nürnberg, 2026"
-    alt_tr: "Hacettepe öğrencileri TH Nürnberg'de, 2026"
-  - src: /assets/images/collab/bip2026_teaching.jpg
-    pos: "50% 65%"
-    alt: "Teaching optimization at TH Nürnberg, 2026"
-    alt_tr: "TH Nürnberg'de optimizasyon dersi, 2026"
-  - src: /assets/images/talks/informs2026_award.jpg
-    pos: "30% 85%"
-    alt: "INFORMS MCDM award, San Francisco, 2026"
-    alt_tr: "INFORMS MCDM ödülü, San Francisco, 2026"
-  - src: /assets/images/talks/ifors2026_talk.jpg
+  - src: /assets/images/lab/life/graduation_group.jpg
+    pos: "50% 60%"
+    alt: "Graduation day, Hacettepe Industrial Engineering"
+    alt_tr: "Mezuniyet günü, Hacettepe Endüstri Mühendisliği"
+  - src: /assets/images/lab/life/class_wave.jpg
+    pos: "50% 60%"
+    alt: "In class at Hacettepe"
+    alt_tr: "Hacettepe'de derste"
+  - src: /assets/images/lab/life/ms_defense_mehmet_demir.jpg
+    pos: "60% 50%"
+    alt: "Mehmet Demir's MS thesis defense, 2025"
+    alt_tr: "Mehmet Demir'in yüksek lisans tez savunması, 2025"
+  - src: /assets/images/lab/life/project_fair_2026.jpg
+    pos: "50% 40%"
+    alt: "Student project fair, Hacettepe, 2026"
+    alt_tr: "Öğrenci proje sergisi, Hacettepe, 2026"
+  - src: /assets/images/lab/life/bip2026_mip_loop.jpg
+    pos: "50% 45%"
+    alt: "Teaching at the Erasmus+ BIP week, Nürnberg, 2026"
+    alt_tr: "Erasmus+ BIP haftasında ders, Nürnberg, 2026"
+  - src: /assets/images/lab/life/class_selfie.jpg
+    pos: "50% 45%"
+    alt: "With students after class, Hacettepe"
+    alt_tr: "Ders sonrası öğrencilerle, Hacettepe"
+  - src: /assets/images/lab/life/graduation_student.jpg
     pos: "50% 80%"
-    alt: "Wildfire talk at IFORS, Vienna, 2026"
-    alt_tr: "IFORS'ta orman yangını sunumu, Viyana, 2026"
-  - src: /assets/images/talks/informs2026_talk.jpg
-    pos: "50% 85%"
-    alt: "Invited session talk at INFORMS, San Francisco, 2026"
-    alt_tr: "INFORMS davetli oturum sunumu, San Francisco, 2026"
+    alt: "Graduation day with a student"
+    alt_tr: "Bir öğrencimle mezuniyet günü"
+  - src: /assets/images/lab/life/emu430_datacamp_prize.jpg
+    pos: "50% 42%"
+    alt: "EMU430 prize for the top DataCamp learner, 2024"
+    alt_tr: "EMÜ430 DataCamp birincisine ödül, 2024"
+  - src: /assets/images/lab/life/yaem2026_itu.jpg
+    pos: "50% 78%"
+    alt: "At YAEM 2026, İTÜ, İstanbul"
+    alt_tr: "YAEM 2026'da, İTÜ, İstanbul"
 
 path:
   - step: "BSc"

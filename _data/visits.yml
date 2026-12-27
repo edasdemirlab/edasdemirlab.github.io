@@ -41,6 +41,15 @@
   place_tr: "TH Nürnberg Georg Simon Ohm, Nürnberg, Almanya"
   date: "November 2025, 1 week"
   date_tr: "Kasım 2025, 1 hafta"
+  text: "Guest lecture at the 2025 International Week: \"Applied Operations Research for Better Decision Making: Two Real-World Problems\". I also presented Hacettepe Industrial Engineering to students."
+  text_tr: "2025 Uluslararası Hafta'da misafir ders: \"Applied Operations Research for Better Decision Making: Two Real-World Problems\". Öğrencilere Hacettepe Endüstri Mühendisliği'ni de tanıttım."
+  photos:
+    - src: /assets/images/lab/life/nurnberg2025_talk.jpg
+      alt: "Guest lecture at TH Nürnberg International Week, 2025"
+      alt_tr: "TH Nürnberg Uluslararası Hafta'da misafir ders, 2025"
+    - src: /assets/images/lab/life/nurnberg2025_hacettepe_stand.jpg
+      alt: "Hacettepe Industrial Engineering stand at TH Nürnberg, 2025"
+      alt_tr: "TH Nürnberg'de Hacettepe Endüstri Mühendisliği standı, 2025"
 - key: "2024-06"
   kind: research
   name: "Visiting faculty"

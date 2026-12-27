@@ -169,10 +169,11 @@ Dergi yayınlarının tam listesi ve DOI bağlantıları yukarıdaki [Journal Pu
 
 ## Konferans Yayınları ve Sunumları
 Konferans listesinin tamamı yukarıdaki [Conferences](#conferences) bölümündedir. Türkçe başlıklı bildiriler:
-1.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Sürekli Arazide Hareket Modellemesi ile İnsansız Hava Araçları için Çok Amaçlı Rotalama", YAEM 2021, Çevrim içi, 04-07 Temmuz 2021.
-2.	Dasdemir, E., Batta, R., Tezcaner Öztürk, D., Koksalan, M. "İnsansız Hava Araçları için Çok Amaçlı Rotalama", YAEM 2019, Ankara, Türkiye, 12-14 Haziran 2019.
-3.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Esnek Zaman Aralıklı Çok Kriterli İnsansız Hava Aracı Rota Planlama Problemi", YAEM 2018, Eskişehir, Türkiye, 26-29 Haziran 2018.
-4.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Çok Kriterli İnsansız Hava Aracı Rota Planlama Problemi için bir Evrimsel Algoritma", YAEM 2017, İstanbul, Türkiye, 5-7 Temmuz 2017.
+1.	Dasdemir, E. "Orman Yangınları Yönetiminde Yöneylem Araştırması Uygulamaları", YAEM 2026, İTÜ, İstanbul, Türkiye, 29 Haziran - 1 Temmuz 2026. "Orman Yangınlarıyla Mücadele için Yöneylem Araştırması Uygulamaları" özel oturumunun düzenleyicisi ve başkanı.
+2.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Sürekli Arazide Hareket Modellemesi ile İnsansız Hava Araçları için Çok Amaçlı Rotalama", YAEM 2021, Çevrim içi, 04-07 Temmuz 2021.
+3.	Dasdemir, E., Batta, R., Tezcaner Öztürk, D., Koksalan, M. "İnsansız Hava Araçları için Çok Amaçlı Rotalama", YAEM 2019, Ankara, Türkiye, 12-14 Haziran 2019.
+4.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Esnek Zaman Aralıklı Çok Kriterli İnsansız Hava Aracı Rota Planlama Problemi", YAEM 2018, Eskişehir, Türkiye, 26-29 Haziran 2018.
+5.	Dasdemir, E., Tezcaner Öztürk, D., Koksalan, M. "Çok Kriterli İnsansız Hava Aracı Rota Planlama Problemi için bir Evrimsel Algoritma", YAEM 2017, İstanbul, Türkiye, 5-7 Temmuz 2017.
 
 ## Verdiği Dersler
 - Lisans: EMU430 Veri Analitiği, EMU415 Veri Tabanı Yönetim Sistemleri, EMU405-406 Sistem Analizi ve Tasarımı I-II.

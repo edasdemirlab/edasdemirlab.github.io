@@ -1,6 +1,7 @@
 ---
 title: "İşbirlikleri"
 permalink: /tr/isbirlikleri/
+description: "Erdi Daşdemir'in birlikte çalıştığı üniversiteler ve araştırmacılar. Harita, ortak makaleler, projeler ve ziyaretler."
 translation: /collaborations/
 layout: single
 author_profile: false

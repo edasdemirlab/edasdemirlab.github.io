@@ -55,11 +55,11 @@
 
 {% when "team" %}
 <div class="people">
-  <div class="person person--pi">
+  {% unless include.students_only %}<div class="person person--pi">
     <img class="person__photo" src="{{ site.author.avatar | relative_url }}" alt="{% if include.tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}">
     <b><a href="{{ '/personal/' | relative_url }}">{% if include.tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}</a></b>
     <span class="deg deg--phd">{% if include.tr %}Yürütücü{% else %}PI{% endif %}</span>
-  </div>
+  </div>{% endunless %}
   {% for p in lab.current %}{% include lab_card.html p=p tr=include.tr %}{% endfor %}
 </div>
 

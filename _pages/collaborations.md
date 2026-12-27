@@ -1,6 +1,7 @@
 ---
 title: "Collaborations"
 permalink: /collaborations/
+description: "Universities and researchers that Erdi Dasdemir works with, with a map, joint papers, projects and visits."
 translation: /tr/isbirlikleri/
 layout: single
 author_profile: false

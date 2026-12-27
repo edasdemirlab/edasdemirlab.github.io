@@ -13,6 +13,7 @@
 <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#0f4c5c">
 <meta name="msapplication-TileColor" content="#ffffff">
 <meta name="theme-color" content="#0f4c5c">
-{% if page.translation %}<link rel="alternate" hreflang="{% if page.locale contains 'tr' %}en{% else %}tr{% endif %}" href="{{ page.translation | absolute_url }}">{% endif %}
+{% if page.translation %}<link rel="alternate" hreflang="{% if page.locale contains 'tr' %}tr{% else %}en{% endif %}" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+<link rel="alternate" hreflang="{% if page.locale contains 'tr' %}en{% else %}tr{% endif %}" href="{{ page.translation | absolute_url }}">{% endif %}
 
 <!-- end custom head snippets -->

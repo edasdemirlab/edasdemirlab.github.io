@@ -1,6 +1,7 @@
 ---
 title: "People"
 permalink: /lab/team/
+description: "Current students, graduates and co-advised students of Erdi Dasdemir at Hacettepe University."
 translation: /tr/lab/ekip/
 ---
 
@@ -11,7 +12,7 @@ translation: /tr/lab/ekip/
 </div>
 
 ## Current students
-{% include lab_sections.html section="team" %}
+{% include lab_sections.html section="team" students_only=true %}
 
 {% if site.data.lab.alumni.size > 0 %}
 ## Alumni

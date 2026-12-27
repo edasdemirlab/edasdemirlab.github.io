@@ -133,10 +133,11 @@ function run(){var shown=0;cards.forEach(function(c){c.classList.toggle('is-on',
 panels.forEach(function(p){var n=0;p.querySelectorAll('.rx__item').forEach(function(it){var on=f==='all'||(' '+it.dataset.themes+' ').indexOf(' '+f+' ')>=0;it.hidden=!on;if(on)n++});
 var t=r.querySelector('.rx__tab[data-tab="'+p.dataset.tab+'"]');t.querySelector('.rx__n').textContent=n;p.hidden=p.dataset.tab!==tab;if(p.dataset.tab===tab)shown=n;});
 tabs.forEach(function(t){var on=t.dataset.tab===tab;t.classList.toggle('is-on',on);t.setAttribute('aria-selected',on)});r.querySelector('.rx__empty').hidden=shown>0;}
-cards.forEach(function(c){c.addEventListener('click',function(){f=c.dataset.f;run()})});
+function pick(){run();if(r.querySelector('.rx__empty').hidden)return;for(var i=0;i<tabs.length;i++)if(+tabs[i].querySelector('.rx__n').textContent){tab=tabs[i].dataset.tab;run();return}}
+cards.forEach(function(c){c.addEventListener('click',function(){f=c.dataset.f;pick()})});
 tabs.forEach(function(t){t.addEventListener('click',function(){tab=t.dataset.tab;run()})});
 var q=(location.search.match(/[?&]area=([a-z]+)/)||[])[1];if(q&&r.querySelector('.rx__card[data-f="'+q+'"]'))f=q;
-var h=location.hash.replace('#','');if(h==='publications')tab='papers';if(h==='theses')tab='theses';run();})();
+var h=location.hash.replace('#','');if(h==='publications')tab='papers';if(h==='theses')tab='theses';pick();})();
 </script>
 
 {% when "life" %}

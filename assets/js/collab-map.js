@@ -24,7 +24,14 @@
     fig.style.setProperty('--s', sc);
     svg.querySelectorAll('.cmap__label').forEach(function (t) {
       var x = +t.dataset.x, y = +t.dataset.y;
-      t.setAttribute('x', x + (+t.dataset.dx) * sc / k);
+      // small screens: keep the labels near the left and right edge inside the map
+      if (!t.dataset.anchor) t.dataset.anchor = t.getAttribute('text-anchor') || 'middle';
+      var dx = +t.dataset.dx, anchor = t.dataset.anchor, small = sc > 1.8 && k < 1.3;
+      if (small && x < 120) { anchor = 'start'; dx = -8; }
+      if (small && x > 880) { anchor = 'end'; dx = 10; }
+      t.setAttribute('text-anchor', anchor);
+      if (t.textContent.trim() === 'Ames') t.style.display = small ? 'none' : ''; // too close to Portland on phones
+      t.setAttribute('x', x + dx * sc / k);
       t.setAttribute('y', y + (+t.dataset.dy) * sc / k);
     });
     fig.classList.toggle('is-zoomed', k > 2.2);
@@ -73,6 +80,7 @@
     view = clamp({ x: drag.v.x - dx / r.width * drag.v.w, y: drag.v.y - dy / r.height * drag.v.w * H / W, w: drag.v.w }); apply();
   });
   window.addEventListener('pointerup', function () { drag = null; fig.classList.remove('is-dragging'); });
+  window.addEventListener('pointercancel', function () { drag = null; fig.classList.remove('is-dragging'); });
   svg.addEventListener('wheel', function (e) {
     if (!e.ctrlKey && !fig.classList.contains('is-active')) return; // do not hijack page scroll until user engages
     e.preventDefault(); var p = toSvg(e); zoomAt(p.x, p.y, e.deltaY < 0 ? 1.25 : 0.8, 0);

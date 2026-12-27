@@ -1,10 +1,11 @@
 ---
 title: About me
 permalink: /personal/
+description: "CV of Erdi Dasdemir: education, work experience, projects, publications, conferences, teaching and awards."
 layout: single
 # classes: wide
 toc: true
-toc_label: "Resume|Özgeçmiş"
+toc_label: "Resume | Özgeçmiş"
 toc_icon: "file-alt"
 toc_sticky: "false"
 ---
@@ -57,7 +58,7 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 
 ## Journal Publications
 1.	Dasdemir, E., Jose, E., Batta, R. (2026) "Scheduling and routing with degradation-triggered job arrivals: An application to forest firefighting with an unmanned aerial vehicle fleet", European Journal of Operational Research, 330(3): 715-732. [doi:10.1016/j.ejor.2025.09.019](https://doi.org/10.1016/j.ejor.2025.09.019)
-2.	Atalay, M., Dasdemir, E., Testik, M. C. (2025) "UAV Mission Planning: Routing and Target Neutralization in Hostile Environments", Military Operations Research, 30(3): 5-24. [doi:10.5711/1082598330305](https://doi.org/10.5711/1082598330305)
+2.	Atalay, M., Dasdemir, E., Testik, M. C. (2025) "UAV Mission Planning: Routing and Target Neutralization in Hostile Environments", Military Operations Research, 30(3): 5-24. [jstor.org/stable/27425423](https://www.jstor.org/stable/27425423)
 3.	Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D. (2025) "Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm", European Journal of Operational Research, 322(3): 960-977. [doi:10.1016/j.ejor.2024.11.015](https://doi.org/10.1016/j.ejor.2024.11.015) **(INFORMS MCDM Junior Researcher Best Paper Award 2026)**
 4.	Dasdemir, E. (2024) "Mathematical Optimization in Innovation Productivity: A Framework and A Case Study on UAV Border Patrolling in Türkiye", Verimlilik Dergisi (Journal of Productivity), 58(2): 283-304. [doi:10.51551/verimlilik.1322882](https://doi.org/10.51551/verimlilik.1322882)
 5.	Akduran, Y., Dasdemir, E., Testik, M. C. (2023) "Bi-objective parameter setting problem of a genetic algorithm: an empirical study on traveling salesperson problem", Applied Intelligence, 53(22): 27148-27162. [doi:10.1007/s10489-023-04972-z](https://doi.org/10.1007/s10489-023-04972-z)

@@ -1,6 +1,7 @@
 ---
 title: "Ekip"
 permalink: /tr/lab/ekip/
+description: "Erdi Daşdemir'in Hacettepe Üniversitesi'ndeki öğrencileri, mezunları ve ortak danışmanlık yaptığı öğrenciler."
 translation: /lab/team/
 ---
 
@@ -11,7 +12,7 @@ translation: /lab/team/
 </div>
 
 ## Öğrenciler
-{% include lab_sections.html section="team" tr=true %}
+{% include lab_sections.html section="team" students_only=true tr=true %}
 
 {% if site.data.lab.alumni.size > 0 %}
 ## Mezunlar

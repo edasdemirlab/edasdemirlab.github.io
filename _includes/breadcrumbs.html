@@ -13,7 +13,7 @@
   {% assign crumb_path = site.category_archive.path %}
 {% endif %}
 
-<nav class="breadcrumbs">
+<nav class="breadcrumbs" aria-label="{% if page.locale contains "tr" %}Sayfa yolu{% else %}Breadcrumb{% endif %}">
   <ol itemscope itemtype="https://schema.org/BreadcrumbList">
     {% assign crumbs = page.url | split: '/' %}
     {% assign i = 1 %}
@@ -26,9 +26,15 @@
           <a href="{{ '/' | relative_url }}" itemprop="item"><span itemprop="name">{% if page.locale contains "tr" %}Ana Sayfa{% else %}{{ site.data.ui-text[site.locale].breadcrumb_home_label | default: "Home" }}{% endif %}</span></a>
 
           <meta itemprop="position" content="{{ i }}" />
-        </li>
-        <span class="sep">{{ site.data.ui-text[site.locale].breadcrumb_separator | default: "/" }}</span>
+        
+        <span class="sep" aria-hidden="true">{{ site.data.ui-text[site.locale].breadcrumb_separator | default: "/" }}</span></li>
       {% endif %}
+      {% comment %} Collaborations belongs to the lab menu but its address is not under /lab/. {% endcomment %}
+      {% if page.permalink == "/collaborations/" or page.permalink == "/tr/isbirlikleri/" %}{% if forloop.last %}
+        {% if page.locale contains "tr" %}{% assign lab_url = "/tr/lab/" %}{% else %}{% assign lab_url = "/lab/" %}{% endif %}
+        {% assign i = i | plus: 1 %}
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a href="{{ lab_url | relative_url }}" itemprop="item"><span itemprop="name">{{ site.data.navigation.crumbs[lab_url] }}</span></a><meta itemprop="position" content="{{ i }}" /> <span class="sep" aria-hidden="true">/</span></li>
+      {% endif %}{% endif %}
       {% if path_type == nil and crumb == "tr" and forloop.last == false %}{% continue %}{% endif %}
       {% if forloop.last %}
         <li class="current">{{ page.title }}</li>
@@ -41,8 +47,8 @@
           <a href="{{ crumb | downcase | replace: '%20', '-' | prepend: path_type | prepend: crumb_path | relative_url }}" itemprop="item"><span itemprop="name">{{ crumb | replace: '-', ' ' | replace: '%20', ' ' | capitalize }}</span></a>
           {% endif %}
           <meta itemprop="position" content="{{ i }}" />
-        </li>
-        <span class="sep">{{ site.data.ui-text[site.locale].breadcrumb_separator | default: "/" }}</span>
+        
+        <span class="sep" aria-hidden="true">{{ site.data.ui-text[site.locale].breadcrumb_separator | default: "/" }}</span></li>
       {% endif %}
     {% endfor %}
   </ol>

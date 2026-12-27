@@ -23,6 +23,7 @@ gallery:
     alt: "emu430 foto 3"
   - url: /assets/images/emu430photo/sami-talk.png
     image_path:  /assets/images/emu430photo/sami-talk.png
+    alt: "emu430 foto 4"
 ---
 
 

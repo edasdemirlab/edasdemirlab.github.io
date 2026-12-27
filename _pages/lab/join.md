@@ -1,6 +1,7 @@
 ---
 title: "Join the team"
 permalink: /lab/join/
+description: "How to apply for MS and PhD study with Erdi Dasdemir at Hacettepe University. Funding and open thesis topics."
 translation: /tr/lab/katil/
 ---
 <div class="notice--primary"><b>I am currently accepting both MS and PhD students.</b></div>

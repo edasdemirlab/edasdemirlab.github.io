@@ -5,7 +5,7 @@
    ========================================================================== */
 
 $ed-primary-dark: #0a3540;
-$ed-accent: #c8553d;
+$ed-accent: #b3452f;
 $ed-accent-soft: #fbece8;
 $ed-soft: #f3f6f7;
 $ed-soft2: #e7eef0;
@@ -558,7 +558,11 @@ $ed-gold: #e9b949;
   border-bottom: 0;
 
   @include breakpoint($medium) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include breakpoint($large) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   &:after {
@@ -575,8 +579,10 @@ $ed-gold: #e9b949;
     border: 1px solid $border-color;
     border-radius: 10px;
 
-    h3 {
+    h2 {
       margin: 0 0 0.3em;
+      padding: 0;
+      border: 0;
       font-size: 1.08rem;
     }
 
@@ -1359,7 +1365,7 @@ $ed-gold: #e9b949;
 
   li {
     display: grid;
-    grid-template-columns: 4.6em minmax(0, 1fr);
+    grid-template-columns: 5.6em minmax(0, 1fr);
     gap: 0.7em;
     margin: 0;
     padding: 0.45em 0;
@@ -1589,12 +1595,13 @@ a.bip__partner {
 .cmap__ppeople { color: #2c4b52; }
 .cmap__pchips .collab__type { margin-right: 4px; }
 .cmap__more { font-weight: 600; font-size: 0.92em; text-decoration: none; }
-@keyframes cmap-draw { to { stroke-dashoffset: 0; } }
+/* the dash pattern is dropped at the end, else the lines break when the map is zoomed */
+@keyframes cmap-draw { 99% { stroke-dashoffset: 0; stroke-dasharray: 100; } 100% { stroke-dashoffset: 0; stroke-dasharray: none; } }
 @keyframes cmap-flow { 0% { opacity: 0.9; stroke-dashoffset: 0; } 100% { opacity: 0.9; stroke-dashoffset: -72; } }
 @keyframes cmap-pulse { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(3); opacity: 0; } }
 @keyframes cmap-in { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
-  .cmap__arc { animation: none; stroke-dashoffset: 0; }
+  .cmap__arc { animation: none; stroke-dashoffset: 0; stroke-dasharray: none; }
   .cmap__flow, .cmap__pulse { animation: none; opacity: 0; }
   .cmap__node { animation: none; opacity: 1; }
 }
@@ -1735,7 +1742,7 @@ details.talk {
 }
 .event__badge {
   display: inline-block;
-  background: #b7791f;
+  background: #955f10;
   color: #fff;
   font-weight: 700;
   font-size: 0.75em;
@@ -2010,3 +2017,46 @@ h1.page__title, .page__title { font-weight: 700 !important; }
 @media (min-width: 901px) and (max-width: 1000px) { .mh__item > a { font-size: 16.5px; } }
 /* on phones the long lab name would hide the page tabs */
 @media (max-width: 600px) { .mh__sec-label { display: none; } }
+
+.collab__type { white-space: nowrap; }
+.page__footer-copyright a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* page contents list: closed on phones and tablets, opened by a tap */
+.toc details > summary { list-style: none; cursor: pointer; }
+.toc details > summary::-webkit-details-marker { display: none; }
+.toc summary .nav__title { display: flex; justify-content: space-between; }
+.toc summary .nav__title:after { content: "+"; font-size: 1.2em; line-height: 1; }
+.toc details[open] > summary .nav__title:after { content: "\2212"; }
+
+/* page not found */
+.nf { display: flex; flex-wrap: wrap; gap: 10px; margin: 1.5em 0 3em; }
+
+/* tap areas on phones and tablets */
+@media (max-width: 900px) {
+  .page__content details.pill > summary, .rx__abs > summary, .page__content .event details > summary { display: inline-flex; align-items: center; min-height: 34px; box-sizing: border-box; }
+  .faq__item > summary { min-height: 40px; display: flex; align-items: center; justify-content: space-between; }
+}
+.page__share .btn, .page__share__up .btn { display: inline-flex; align-items: center; min-height: 36px; box-sizing: border-box; }
+.page__share__up h4, .page__share-title { margin-bottom: 0.4em; }
+.btn--twitter, .btn--twitter:hover { background: #14171a; color: #fff; }
+
+/* readable links in colored boxes of posts */
+.notice--success a, .notice--info a, .notice--danger a, .notice--warning a, .notice a { color: $ed-primary-dark; }
+
+.results__found { color: #56696e; }
+#results .archive__item-teaser { max-width: 220px; }
+.toc summary .nav__title { justify-content: flex-start; gap: 6px; }
+.toc summary .nav__title:after { margin-left: auto; }
+.search-content .search-input { border: 1px solid #c9d8db; border-radius: 12px; padding: 12px 16px; font-size: 1.3rem; background: #fff; margin-bottom: 0.8em; }
+.search-content .search-input:focus { outline: 3px solid rgba(15, 76, 92, 0.25); border-color: $primary-color; }
+.search-content .results__found, .search-content .list__item { padding-left: 0; }
+.page__share .btn span, .page__share__up .btn span { display: inline !important; position: static !important; width: auto !important; height: auto !important; margin: 0 !important; clip: auto !important; overflow: visible !important; }
+.page__share .btn, .page__share__up .btn { vertical-align: top; }
+/* logo pictures are shown whole, not cropped */
+.archive__item-teaser img[src*="ub-teaser"] { object-fit: contain; padding: 12px; box-sizing: border-box; }
+
+/* map on phones: a vertical swipe scrolls the page, zoom buttons do not cover Ankara */
+@media (max-width: 700px) {
+  .cmap__stage { touch-action: pan-y; }
+  .cmap__zoom { right: auto; left: 10px; bottom: 8px; flex-direction: row; button + button { border-top: 0; border-left: 1px solid $ed-soft2; } }
+}

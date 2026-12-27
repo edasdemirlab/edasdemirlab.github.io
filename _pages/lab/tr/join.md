@@ -1,6 +1,7 @@
 ---
 title: "Ekibe katıl"
 permalink: /tr/lab/katil/
+description: "Hacettepe Üniversitesi'nde Erdi Daşdemir ile yüksek lisans ve doktora için başvuru, burslar ve açık tez konuları."
 translation: /lab/join/
 ---
 <div class="notice--primary"><b>Şu anda hem yüksek lisans hem doktora öğrencisi kabul ediyorum.</b></div>

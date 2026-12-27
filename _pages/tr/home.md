@@ -9,6 +9,7 @@ breadcrumbs: false
 entries_layout: grid
 excerpt: "Yöneylem araştırması alanında çalışan bir öğretim üyesi: çok amaçlı optimizasyon, evrimsel algoritmalar, İHA rotalama ve orman yangınlarıyla mücadele."
 header:
+  og_image: /assets/images/share-card.jpg
   overlay_image: /assets/images/hero-routes.svg
   overlay_filter: "linear-gradient(90deg, rgba(10,53,64,.95) 0%, rgba(10,53,64,.75) 55%, rgba(10,53,64,.35) 100%)"
   kicker: "Endüstri Mühendisliği · Hacettepe Üniversitesi"
@@ -44,17 +45,22 @@ header:
 <div class="feature__wrapper highlights">
   <div class="feature__item is-accent">
     <span class="tag">Ödül</span>
-    <h3>INFORMS Koopman Ödülü 2024</h3>
+    <h2>INFORMS MCDM En İyi Makale Ödülü 2026</h2>
+    <p>Çok amaçlı İHA rotalama üzerine EJOR makalemiz için Genç Araştırmacı ödülü.</p>
+  </div>
+  <div class="feature__item is-accent">
+    <span class="tag">Ödül</span>
+    <h2>INFORMS Koopman Ödülü 2024</h2>
     <p>INFORMS Journal on Computing'de yayımlanan, İHA ile bilgi toplama görevleri üzerine makalemiz için.</p>
   </div>
   <div class="feature__item is-accent">
     <span class="tag">Proje · 2025-2028</span>
-    <h3>TÜBİTAK 3501, Yürütücü</h3>
+    <h2>TÜBİTAK 3501, Yürütücü</h2>
     <p>Orman yangınlarında müdahale ve gözetlemenin yöneylem araştırması yaklaşımlarıyla optimizasyonu.</p>
   </div>
   <div class="feature__item is-primary">
     <span class="tag">Öğrenciler</span>
-    <h3>Araştırma Ekibi</h3>
+    <h2>Araştırma Ekibi</h2>
     <p>Yüksek lisans ve doktora öğrencisi alıyorum. <a href="/tr/lab/">Ekibi gör</a></p>
   </div>
 </div>
@@ -62,6 +68,6 @@ header:
 <h2 class="section-title">Seçilmiş yayınlar <a href="/personal/#journal-publications">Tüm yayınlar</a></h2>
 <ul class="pubs">
   <li><span class="yr">2026</span><div><a class="t" href="https://doi.org/10.1016/j.ejor.2025.09.019" target="_blank" rel="noopener">Scheduling and routing with degradation-triggered job arrivals: An application to forest firefighting with an unmanned aerial vehicle fleet</a><span class="m">Dasdemir, E., Jose, E., Batta, R. · European Journal of Operational Research</span></div></li>
-  <li><span class="yr">2025</span><div><a class="t" href="https://doi.org/10.1016/j.ejor.2024.11.015" target="_blank" rel="noopener">Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm</a><span class="m">Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D. · European Journal of Operational Research</span></div></li>
+  <li><span class="yr">2025</span><div><a class="t" href="https://doi.org/10.1016/j.ejor.2024.11.015" target="_blank" rel="noopener">Multi-objective route planning of an unmanned air vehicle in continuous terrain: An exact and an approximation algorithm</a><span class="m">Dasdemir, E., Koksalan, M., Tezcaner Ozturk, D. · European Journal of Operational Research</span> <span class="badge">MCDM Ödülü 2026</span></div></li>
   <li><span class="yr">2023</span><div><a class="t" href="https://doi.org/10.1287/ijoc.2022.1245" target="_blank" rel="noopener">Unmanned Aerial Vehicle Information Collection Missions with Uncertain Characteristics</a><span class="m">Moskal, M. D., Dasdemir, E., Batta, R. · INFORMS Journal on Computing</span> <span class="badge">Koopman Ödülü 2024</span></div></li>
 </ul>

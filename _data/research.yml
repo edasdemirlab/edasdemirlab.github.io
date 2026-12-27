@@ -154,6 +154,8 @@ projects:
     themes: [uav]
   - years: "2015-2017"
     title: "Bi-Objective UAV Route Planning in Continuous Space"
+    abstract: "This project studied route planning for an unmanned aerial vehicle that moves freely in continuous space. The vehicle leaves its base, visits all targets and returns, while radars watch the area. We looked for routes that balance two goals: a short distance and a low radar detection threat. We developed an evolutionary algorithm that takes the decision maker's preferences as reference points and searches for good routes near them. The decision maker can change these points at any time. The work was published in Computers & Operations Research. The project was led by Murat Köksalan."
+    abstract_tr: "Bu projede sürekli uzayda serbestçe hareket eden bir insansız hava aracının rota planlaması incelendi. Araç üssünden kalkar, tüm hedefleri ziyaret eder ve geri döner. Bölge radarlarla izlenir. İki amacı dengeleyen rotalar aradık: kısa mesafe ve düşük radar tespit riski. Karar vericinin tercihlerini referans noktaları olarak alan ve bu noktalara yakın iyi rotaları arayan bir evrimsel algoritma geliştirdik. Karar verici bu noktaları istediği zaman değiştirebilir. Çalışma Computers & Operations Research dergisinde yayımlandı. Projenin yürütücüsü Murat Köksalan'dı."
     title_tr: "Sürekli Uzayda İki Amaçlı İHA Rota Planlama"
     funder: "US Air Force Office of Scientific Research"
     role: "Researcher"

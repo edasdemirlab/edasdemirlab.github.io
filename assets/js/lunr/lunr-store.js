@@ -55,13 +55,13 @@ var store = [
   ,{"title": {{ p.title | jsonify }}, "excerpt": {{ ptext | markdownify | strip_html | strip_newlines | jsonify }}, "categories": [], "tags": [], "url": {{ p.url | replace: "index.html", "" | relative_url | jsonify }}, "teaser": null}
 {%- endfor -%}
 {%- for p in site.data.research.papers -%}
-  ,{"title": {{ p.title | jsonify }}, "excerpt": {{ p.authors | append: " (" | append: p.year | append: ") " | append: p.venue | append: ". " | append: p.abstract | strip_newlines | jsonify }}, "categories": ["publication"], "tags": [], "url": {{ "/lab/research/#publications" | relative_url | jsonify }}, "teaser": null}
+  ,{"title": {{ p.title | jsonify }}, "excerpt": {{ p.authors | append: " (" | append: p.year | append: ") " | append: p.venue | append: ". " | append: p.abstract | strip_newlines | jsonify }}, "categories": ["publication"], "tags": [], "url": {{ "/lab/#publications" | relative_url | jsonify }}, "teaser": null}
 {%- endfor -%}
 {%- for p in site.data.research.projects -%}
-  ,{"title": {{ p.title | jsonify }}, "excerpt": {{ p.years | append: ". " | append: p.abstract | strip_newlines | jsonify }}, "categories": ["project"], "tags": [], "url": {{ "/lab/research/#projects" | relative_url | jsonify }}, "teaser": null}
+  ,{"title": {{ p.title | jsonify }}, "excerpt": {{ p.years | append: ". " | append: p.abstract | strip_newlines | jsonify }}, "categories": ["project"], "tags": [], "url": {{ "/lab/#projects" | relative_url | jsonify }}, "teaser": null}
 {%- endfor -%}
 {%- for a in site.data.lab.alumni -%}
-  ,{"title": {{ a.thesis | jsonify }}, "excerpt": {{ a.name | append: ", " | append: a.degree | append: " thesis, " | append: a.year | append: ". " | append: a.abstract | strip_newlines | jsonify }}, "categories": ["thesis"], "tags": [], "url": {{ "/lab/research/#theses" | relative_url | jsonify }}, "teaser": null}
+  ,{"title": {{ a.thesis | jsonify }}, "excerpt": {{ a.name | append: ", " | append: a.degree | append: " thesis, " | append: a.year | append: ". " | append: a.abstract | strip_newlines | jsonify }}, "categories": ["thesis"], "tags": [], "url": {{ "/lab/#theses" | relative_url | jsonify }}, "teaser": null}
 {%- endfor -%}
 {%- for l in site.data.courses -%}{%- for c in l[1] -%}
   ,{"title": {{ c.code | append: " " | append: c.name | jsonify }}, "excerpt": {{ c.name_tr | jsonify }}, "categories": ["course"], "tags": [], "url": {{ c.url | default: "/courses/" | relative_url | jsonify }}, "teaser": null}

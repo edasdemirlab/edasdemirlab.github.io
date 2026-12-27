@@ -1,11 +1,8 @@
 ---
-title: "Araştırma"
+# Old address. The content is now on the single lab page.
+layout: redirect
 permalink: /tr/lab/arastirma/
-translation: /lab/research/
-excerpt: "Erdi Daşdemir ve araştırma ekibinin tüm projeleri, yayınları ve öğrenci tezleri."
+redirect_to: /tr/lab/#work
+sitemap: false
+search: false
 ---
-<p class="lead-p">Projeler, yayınlar ve öğrenci tezleri. Listeyi süzmek için bir araştırma alanı seç.</p>
-
-{% include lab_home.html section="research" tr=true %}
-
-<p class="section-sub">Yayınların resmi listesi <a href="/personal/#journal-publications">özgeçmişimde</a>. Sunumlar ve ziyaretler <a href="/tr/lab/etkinlikler/">Etkinlikler ve ziyaretler</a> sayfasında.</p>

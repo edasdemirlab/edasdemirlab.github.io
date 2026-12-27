@@ -1,15 +1,8 @@
 ---
-title: "Collaborations"
+# Old address. The content is now on the single lab page.
+layout: redirect
 permalink: /collaborations/
-description: "Universities and researchers that Erdi Dasdemir works with, with a map, joint papers, projects and visits."
-translation: /tr/isbirlikleri/
-layout: single
-author_profile: false
-classes: wide
+redirect_to: /lab/#partners
+sitemap: false
+search: false
 ---
-
-I work with researchers in Türkiye and abroad on joint papers, projects and research visits. If you would like to work together, please write to me.
-
-{% include collab_map.html %}
-
-{% include collaborations.html %}

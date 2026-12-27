@@ -16,31 +16,6 @@ main:
     urlTR: /tr/lab/
     icon: group
     match: ["/lab/", "/tr/lab/", "/collaborations/", "/tr/isbirlikleri/"]
-    children:
-      - title: "Overview"
-        titleTR: "Genel bakış"
-        url: /lab/
-        urlTR: /tr/lab/
-      - title: "Research"
-        titleTR: "Araştırma"
-        url: /lab/research/
-        urlTR: /tr/lab/arastirma/
-      - title: "People"
-        titleTR: "Ekip"
-        url: /lab/team/
-        urlTR: /tr/lab/ekip/
-      - title: "Events and visits"
-        titleTR: "Etkinlikler ve ziyaretler"
-        url: /lab/events/
-        urlTR: /tr/lab/etkinlikler/
-      - title: "Collaborations"
-        titleTR: "İşbirlikleri"
-        url: /collaborations/
-        urlTR: /tr/isbirlikleri/
-      - title: "Join the team"
-        titleTR: "Ekibe katıl"
-        url: /lab/join/
-        urlTR: /tr/lab/katil/
   - title: "Teaching"
     titleTR: "Dersler"
     url: /courses/

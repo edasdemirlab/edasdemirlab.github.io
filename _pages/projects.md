@@ -1,6 +1,6 @@
 ---
 permalink: /projects/
 layout: redirect
-redirect_to: /lab/research/#projects
+redirect_to: /lab/#projects
 sitemap: false
 ---

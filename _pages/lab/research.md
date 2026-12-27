@@ -1,11 +1,8 @@
 ---
-title: "Research"
+# Old address. The content is now on the single lab page.
+layout: redirect
 permalink: /lab/research/
-translation: /tr/lab/arastirma/
-excerpt: "All projects, publications and student theses of Erdi Dasdemir and the research team."
+redirect_to: /lab/#work
+sitemap: false
+search: false
 ---
-<p class="lead-p">Projects, publications and student theses. Pick a research area to filter the list.</p>
-
-{% include lab_home.html section="research" %}
-
-<p class="section-sub">The formal list of publications is on my <a href="/personal/#journal-publications">CV</a>. Talks and visits are on <a href="/lab/events/">Events and visits</a>.</p>

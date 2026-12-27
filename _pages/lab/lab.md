@@ -1,5 +1,5 @@
 ---
-title: "Dasdemir Research Group"
+title: "Research Team"
 permalink: /lab/
 translation: /tr/lab/
 excerpt: "We develop optimization models and algorithms for wildfire response, UAV routing and factory logistics."
@@ -15,7 +15,7 @@ header:
       url: /lab/research/
 ---
 
-<p class="lead-p">The Dasdemir Research Group is the team of Dr. Erdi Daşdemir at the Department of Industrial Engineering, Hacettepe University, Ankara. Most of our work is on multi-objective optimization, evolutionary algorithms and routing.</p>
+<p class="lead-p">This is the research team of Dr. Erdi Daşdemir at the Department of Industrial Engineering, Hacettepe University, Ankara. Most of our work is on multi-objective optimization, evolutionary algorithms and routing.</p>
 
 <p class="group-note">We are part of HORAL, the Hacettepe Operations Research and Analytics Lab.</p>
 

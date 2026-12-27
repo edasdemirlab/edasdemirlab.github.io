@@ -2,7 +2,7 @@
 title: "Araştırma"
 permalink: /tr/lab/arastirma/
 translation: /lab/research/
-excerpt: "Erdi Daşdemir ve Daşdemir Araştırma Grubu'nun tüm projeleri, yayınları ve öğrenci tezleri."
+excerpt: "Erdi Daşdemir ve araştırma ekibinin tüm projeleri, yayınları ve öğrenci tezleri."
 ---
 <p class="lead-p">Projeler, yayınlar ve öğrenci tezleri. Listeyi süzmek için bir araştırma alanı seç.</p>
 

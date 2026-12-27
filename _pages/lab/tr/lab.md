@@ -1,5 +1,5 @@
 ---
-title: "Daşdemir Araştırma Grubu"
+title: "Araştırma Ekibi"
 permalink: /tr/lab/
 translation: /lab/
 excerpt: "Orman yangınlarına müdahale, İHA rotalama ve fabrika içi lojistik için optimizasyon modelleri ve algoritmalar geliştiriyoruz."
@@ -15,7 +15,7 @@ header:
       url: /tr/lab/arastirma/
 ---
 
-<p class="lead-p">Daşdemir Araştırma Grubu, Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü'nde Dr. Erdi Daşdemir'in ekibidir. Ağırlıklı olarak çok amaçlı optimizasyon, evrimsel algoritmalar ve rotalama üzerine çalışıyoruz.</p>
+<p class="lead-p">Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü'nde Dr. Erdi Daşdemir'in araştırma ekibiyiz. Ağırlıklı olarak çok amaçlı optimizasyon, evrimsel algoritmalar ve rotalama üzerine çalışıyoruz.</p>
 
 <p class="group-note">Ekibimiz HORAL'ın (Hacettepe Yöneylem Araştırması ve Analitik Yöntemler Laboratuvarı) bir parçasıdır.</p>
 

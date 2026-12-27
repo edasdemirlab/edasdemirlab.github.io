@@ -48,7 +48,7 @@ header:
 ---
 
 <div class="home-intro">
-  <p class="lead-p">İnsanların zor kararlar vermesine yardım eden matematiksel modeller ve algoritmalar geliştiriyorum: yangın ekipleri nereye gönderilmeli, insansız hava araçları hangi rotada uçmalı, bir fabrika daha az israfla nasıl çalışır. Bunu <a href="/tr/lab/">Daşdemir Araştırma Grubu</a>'ndaki öğrencilerimle, sanayideki ve yurt dışındaki üniversitelerdeki ortaklarımla birlikte yapıyorum. Benimle çalışmak ya da birlikte bir proje yapmak istersen <a href="mailto:edasdemir@hacettepe.edu.tr">bana yaz</a>.</p>
+  <p class="lead-p">İnsanların zor kararlar vermesine yardım eden matematiksel modeller ve algoritmalar geliştiriyorum: yangın ekipleri nereye gönderilmeli, insansız hava araçları hangi rotada uçmalı, bir fabrika daha az israfla nasıl çalışır. Bunu <a href="/tr/lab/">araştırma ekibimdeki</a> öğrencilerle, sanayideki ve yurt dışındaki üniversitelerdeki ortaklarımla birlikte yapıyorum. Benimle çalışmak ya da birlikte bir proje yapmak istersen <a href="mailto:edasdemir@hacettepe.edu.tr">bana yaz</a>.</p>
 </div>
 
 <div class="feature__wrapper highlights">
@@ -63,8 +63,8 @@ header:
     <p>Orman yangınlarında müdahale ve gözetlemenin yöneylem araştırması yaklaşımlarıyla optimizasyonu.</p>
   </div>
   <div class="feature__item is-primary">
-    <span class="tag">Araştırma ekibi</span>
-    <h3>Daşdemir Araştırma Grubu</h3>
+    <span class="tag">Öğrenciler</span>
+    <h3>Araştırma Ekibi</h3>
     <p>Yüksek lisans ve doktora öğrencisi alıyorum. <a href="/tr/lab/">Ekibi gör</a></p>
   </div>
 </div>

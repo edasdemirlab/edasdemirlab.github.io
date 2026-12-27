@@ -93,9 +93,13 @@
   - title: 'Aerial Forest Firefighting: Scheduling and Routing Under Fire Spread Conditions'
     authors: Dasdemir, E., Batta, R., Jose, E.
   photos:
+  - src: /assets/images/talks/yaem2024_banner.jpg
+    alt: Erdi Dasdemir at the YAEM 2024 banner, Trabzon
   - src: /assets/images/talks/yaem2024_group.jpg
     pos: 82% 50%
     alt: At YAEM 2024, Karadeniz Technical University, Trabzon
+  - src: /assets/images/talks/yaem2024_selfie.jpg
+    alt: Group selfie at YAEM 2024, Trabzon
 - name: OR66 Annual Conference of the OR Society
   place: Bangor, UK
   date: 10-12 September 2024

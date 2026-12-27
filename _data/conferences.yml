@@ -64,6 +64,19 @@
     alt: IFORS 2026 banner, 12-17 July 2026, Vienna
   - src: /assets/images/talks/ifors2026_vienna.jpg
     alt: Schönbrunn Palace, Vienna, during IFORS 2026
+- name: YAEM 2026, 45th Operations Research and Industrial Engineering National Congress
+  place: Istanbul Technical University, Istanbul, Türkiye
+  date: 29 June - 1 July 2026
+  talks:
+  - title: Operations Research Applications in Wildfire Management
+    authors: Dasdemir, E.
+    note: Organizer and chair of the special session "Operations Research for Wildfire Fighting"
+    abstract: Wildfires are a growing global risk with serious ecological, economic and social effects. Recent destructive fire seasons show that a focus on suppression alone is not enough to manage this risk. Prevention, preparedness, response and recovery need to be planned together. Operations research offers a strong decision support framework for using limited resources well, ranking risks and planning operational decisions. Before a fire, optimization models support fuel management, prescribed burn scheduling, risk-based area prioritization and pre-positioning of resources. During a fire, they support time-critical decisions such as initial dispatch, aircraft and ground crew assignment, evacuation routing and UAV-assisted monitoring. After a fire, they support emergency response in burned areas, infrastructure repair and ecological restoration planning. The talk illustrates these uses with two research studies. The first focuses on pre-fire planning for risk reduction and preparedness. The second addresses the effective assignment of limited response resources during a fire.
+  photos:
+  - src: /assets/images/talks/yaem2026_itu.jpg
+    alt: Erdi Dasdemir at YAEM 2026, Istanbul Technical University
+  - src: /assets/images/talks/yaem2026_colleagues.jpg
+    alt: With colleagues at YAEM 2026, Istanbul Technical University
 - name: YAEM 2025, Operations Research and Industrial Engineering Congress
   place: Ankara, Türkiye
   date: 25-27 June 2025

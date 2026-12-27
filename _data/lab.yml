@@ -59,7 +59,7 @@ current:
     themes: [mo, industry]
     abstract: ""
     abstract_tr: ""
-    photo: ""
+    photo: "/assets/images/lab/secmen.jpg"
     link: ""
   - name: "Mert Yıldız"
     degree: "MS"

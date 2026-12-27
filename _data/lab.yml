@@ -81,7 +81,7 @@ current:
     themes: [fire]
     abstract: ""
     abstract_tr: ""
-    photo: ""
+    photo: "/assets/images/lab/ozkutuk.jpg"
     link: ""
 
 # Alumni: name, degree, year, thesis title, now (where they work), optional link

@@ -80,7 +80,7 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 **Teaching abroad**
 - Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg/Germany, Erasmus+ BIP "Simulation Meets Optimization", physical week, 30 November - 4 December 2026.
 - Technical University of Liberec, Liberec/Czechia, Guest Lecturer, 1 week, May 2026.
-- Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg/Germany, Guest Lecturer, 1 week, November 2025.
+- Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg/Germany, Guest Lecturer, 1 week, December 2025.
 
 ## Referee - Peer Review
  - 4 OMEGA
@@ -182,7 +182,7 @@ Konferans listesinin tamamı yukarıdaki [Conferences](#conferences) bölümünd
 **Yurt dışında verilen dersler**
 - Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Almanya, Erasmus+ BIP "Simulation Meets Optimization", yüz yüze hafta, 30 Kasım - 4 Aralık 2026.
 - Liberec Teknik Üniversitesi, Liberec, Çekya, Misafir Öğretim Üyesi, 1 hafta, Mayıs 2026.
-- Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Almanya, Misafir Öğretim Üyesi, 1 hafta, Kasım 2025.
+- Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Almanya, Misafir Öğretim Üyesi, 1 hafta, Aralık 2025.
 
 ## Dergi Hakemlikleri
  - 4 OMEGA

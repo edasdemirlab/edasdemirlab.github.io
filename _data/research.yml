@@ -138,6 +138,8 @@ projects:
     themes: [fire, uav]
   - years: "2022-2023"
     title: "Postdoctoral research at University at Buffalo (SUNY)"
+    abstract: "In this postdoctoral project we worked on wildfire suppression with Rajan Batta and Esther Jose at the University at Buffalo. We studied how to schedule and route a fleet of unmanned aerial vehicles when a fire that is not reached in time grows and spreads to nearby areas. We developed a mixed-integer programming model and a hybrid model that scales to larger problems, and tested them in a case study based on California wildfires. The work was published in the European Journal of Operational Research."
+    abstract_tr: "Bu doktora sonrası projede Buffalo Üniversitesi'nden Rajan Batta ve Esther Jose ile orman yangınlarını söndürme üzerine çalıştık. Zamanında müdahale edilmeyen bir yangının büyüyüp yakın alanlara yayıldığı durumda, bir insansız hava aracı filosunun nasıl çizelgeleneceğini ve rotalanacağını inceledik. Karma tam sayılı bir programlama modeli ve daha büyük problemlere ölçeklenen melez bir model geliştirdik. Modelleri Kaliforniya yangınlarına dayanan bir vaka çalışmasında denedik. Çalışma European Journal of Operational Research dergisinde yayımlandı."
     title_tr: "Buffalo Üniversitesi'nde (SUNY) doktora sonrası araştırma"
     funder: "TÜBİTAK 2219"
     role: "PI"

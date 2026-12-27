@@ -114,11 +114,6 @@ $ed-gold: #e9b949;
 .mh__top { display: flex; align-items: center; gap: 16px; padding-top: 14px; padding-bottom: 14px; }
 .mh__logo { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; white-space: nowrap; min-width: 0; }
 .mh__logo:hover { color: #fff; }
-.mh__mark {
-  display: inline-flex; align-items: center; justify-content: center; flex: none;
-  width: 40px; height: 40px; border-radius: 9px; background: #fff; color: $ed-primary-dark;
-  font-size: 15px; font-weight: 700; letter-spacing: .02em;
-}
 .mh__name { font-family: $header-font-family; font-size: 25px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; }
 .mh__sp { flex: 1; }
 .mh__lng {
@@ -185,7 +180,6 @@ $ed-gold: #e9b949;
   .mh__top { padding: 10px 16px; gap: 10px; }
   .mh__top .mh__cta, .mh__top .mh__lng { display: none; }
   .mh__name { font-size: 20px; }
-  .mh__mark { width: 34px; height: 34px; font-size: 13px; }
   .mh__sec-in { padding-left: 16px; padding-right: 16px; }
   .mh__sec a { font-size: 14px; padding: 6px 11px; }
 }
@@ -1966,7 +1960,6 @@ h1.page__title, .page__title { font-weight: 700 !important; }
 .masthead.mh:before { content: ""; display: block; height: 4px; background: linear-gradient(90deg, $primary-color, #1a6b7e 60%, #e9b949); }
 .mh__top { padding-top: 10px; padding-bottom: 10px; }
 .mh__logo, .mh__logo:hover { color: $ed-primary-dark; }
-.mh__mark { background: $primary-color; color: #fff; }
 .mh__lng { border-color: #d5e1e4; a { color: #56696e; &:hover { color: $primary-color; background: $ed-soft; } } .is-current { background: $primary-color; color: #fff; } }
 .mh__cta { background: $ed-accent; color: #fff !important; &:hover { background: darken($ed-accent, 6%); } }
 .mh__burger, .mh__search { border-color: #d5e1e4; color: $primary-color; }
@@ -2002,3 +1995,18 @@ h1.page__title, .page__title { font-weight: 700 !important; }
   li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 0.8em; margin: 0; padding: 0.7em 0; border-bottom: 1px solid #e3eaec; }
 }
 .courses__code { font-weight: 700; color: $primary-color; }
+
+/* Header: menu and buttons in one row on computers. The name shows only on phones, next to the menu button. */
+@media (min-width: 901px) {
+  .mh__logo, .mh__sp { display: none; }
+  .mh__top .mh__row { flex: 1 1 auto; max-width: none; margin: 0; padding: 0; }
+  .mh__item { flex: 1 1 auto; }
+}
+@media (min-width: 901px) and (max-width: 1120px) {
+  .mh__top { gap: 10px; }
+  .mh__item .nav-ic { display: none; }
+}
+@media (min-width: 901px) and (max-width: 1279px) { .mh__item > a { font-size: 18px; padding: 9px 6px; } .mh__item .nav-ic { width: 22px; height: 22px; } }
+@media (min-width: 901px) and (max-width: 1000px) { .mh__item > a { font-size: 16.5px; } }
+/* on phones the long lab name would hide the page tabs */
+@media (max-width: 600px) { .mh__sec-label { display: none; } }

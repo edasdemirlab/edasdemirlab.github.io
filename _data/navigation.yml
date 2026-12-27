@@ -10,8 +10,8 @@ main:
     description: "CV and more about me"
     url: /personal/
     icon: person
-  - title: "Dasdemir Lab"
-    titleTR: "Daşdemir Lab"
+  - title: "Dasdemir Research Lab"
+    titleTR: "Daşdemir Araştırma Lab"
     url: /lab/
     urlTR: /tr/lab/
     icon: group
@@ -55,5 +55,5 @@ main:
 
 # breadcrumb labels for page paths (pages that are not posts)
 crumbs:
-  "/lab/": "Dasdemir Lab"
-  "/tr/lab/": "Daşdemir Lab"
+  "/lab/": "Dasdemir Research Lab"
+  "/tr/lab/": "Daşdemir Araştırma Lab"

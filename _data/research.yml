@@ -146,6 +146,8 @@ projects:
     themes: [fire, uav]
   - years: "2019"
     title: "Doctoral research visit at University at Buffalo (SUNY)"
+    abstract: "During this doctoral visit I worked with Rajan Batta at the University at Buffalo on route planning for an unmanned aerial vehicle in a reconnaissance mission. The vehicle collects information from targets in an area watched by radar, and the value of the information depends on the visit time. We modeled the problem with three objectives: information collected, mission duration and mission safety. We developed a mixed-integer programming model for small problems and a hybrid algorithm for larger ones, and tested them in a case study on a terrain in Colorado. The work was published in Computers & Operations Research."
+    abstract_tr: "Bu doktora ziyaretinde Buffalo Üniversitesi'nden Rajan Batta ile keşif görevindeki bir insansız hava aracının rota planlaması üzerine çalıştım. Araç, radarla izlenen bir bölgedeki hedeflerden bilgi toplar ve bilginin değeri ziyaret zamanına bağlıdır. Problemi üç amaçla modelledik: toplanan bilgi, görev süresi ve görev güvenliği. Küçük problemler için karma tam sayılı bir programlama modeli, büyük problemler için melez bir algoritma geliştirdik. Yöntemleri Colorado'daki bir arazi üzerinde vaka çalışmasıyla denedik. Çalışma Computers & Operations Research dergisinde yayımlandı."
     title_tr: "Buffalo Üniversitesi'nde (SUNY) doktora araştırma ziyareti"
     funder: "YÖK YUDAB"
     role: "PI"

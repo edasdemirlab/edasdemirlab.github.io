@@ -192,4 +192,16 @@ projects:
     years: "2025-2028"
 
 # Open thesis topics
-topics: []
+topics:
+  - title: "Optimizing wildfire response"
+    title_tr: "Orman yangınlarına müdahalenin optimizasyonu"
+    level: "MS or PhD"
+    level_tr: "Yüksek lisans veya doktora"
+    summary: "Choose between suppression, backfire and fireline construction, and allocate and route the teams while the fire spreads."
+    summary_tr: "Yangın yayılırken söndürme, karşı ateş ve yangın hattı açma arasında seçim yapmak, ekipleri görevlendirmek ve rotalamak."
+  - title: "Early wildfire detection with watchtowers and UAVs"
+    title_tr: "Gözlem kuleleri ve İHA'lar ile yangınların erken tespiti"
+    level: "MS or PhD"
+    level_tr: "Yüksek lisans veya doktora"
+    summary: "Decide where to place watchtowers and how to use UAVs, with simulation and optimization models that consider fire spread and weather."
+    summary_tr: "Yangın yayılımını ve hava koşullarını dikkate alan simülasyon ve optimizasyon modelleriyle gözlem kulelerinin yerini ve İHA'ların kullanımını belirlemek."

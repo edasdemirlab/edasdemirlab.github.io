@@ -23,7 +23,7 @@ translation: /lab/join/
 {% if site.data.lab.topics.size > 0 %}
 ## Açık tez konuları
 {% for t in site.data.lab.topics %}
-- **{{ t.title_tr }}** ({{ t.level }}). {{ t.summary_tr }}
+- **{{ t.title_tr }}** ({{ t.level_tr | default: t.level }}). {{ t.summary_tr }}
 {% endfor %}
 {% endif %}
 

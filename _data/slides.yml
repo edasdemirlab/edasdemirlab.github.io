@@ -1,0 +1,25 @@
+# Photo sliders at the top of the lab page and the teaching page.
+# file: name in assets/images/lab/slides/ (file.jpg is 2.75:1, file_m.jpg is the 3:2 version for phones).
+lab:
+  - file: teaching
+    text: "Teaching at the Erasmus+ BIP week, Nürnberg, 2026"
+    text_tr: "Erasmus+ BIP haftasında ders, Nürnberg, 2026"
+  - file: project_fair
+    text: "With students at the project fair, Hacettepe, 2026"
+    text_tr: "Öğrencilerle proje sergisinde, Hacettepe, 2026"
+  - file: hacettepe_team
+    text: "With Hacettepe students at the Erasmus+ BIP week, Nürnberg, 2026"
+    text_tr: "Erasmus+ BIP haftasında Hacettepe öğrencileriyle, Nürnberg, 2026"
+  - file: graduation
+    text: "Graduation day, Hacettepe Industrial Engineering"
+    text_tr: "Mezuniyet günü, Hacettepe Endüstri Mühendisliği"
+teaching:
+  - file: class
+    text: "In class at Hacettepe"
+    text_tr: "Hacettepe'de derste"
+  - file: guest_lecture
+    text: "Guest lecture at TH Nürnberg, 2025"
+    text_tr: "TH Nürnberg'de misafir ders, 2025"
+  - file: after_class
+    text: "With students after class, Hacettepe"
+    text_tr: "Ders sonrası öğrencilerle, Hacettepe"

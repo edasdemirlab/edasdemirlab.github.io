@@ -1,16 +1,11 @@
 <section class="lp-sec lp-people" id="people" data-sec>
   <h2>{% if tr %}Ekip{% else %}People{% endif %}</h2>
-  <div class="lp-people__g">
-    <figure class="lp-pi"><img src="{{ '/assets/images/erdifoto/ED-vesika4.jpg' | relative_url }}" width="1600" height="1501" alt="{% if tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}" loading="lazy">
-      <figcaption><b>{% if tr %}Dr. Erdi Daşdemir{% else %}Dr. Erdi Dasdemir{% endif %}</b>{% if tr %}Ekip yürütücüsü, endüstri mühendisliği öğretim üyesi{% else %}Team lead, Assistant Professor of Industrial Engineering{% endif %}<a href="/personal/">{% if tr %}Özgeçmişim{% else %}About me{% endif %}</a></figcaption></figure>
-    <div>
-      <h3 class="visually-hidden">{% if tr %}Öğrenciler{% else %}Students{% endif %}</h3>
-      <ul class="lp-dir">{% for p in site.data.lab.current %}{% include lab/person.html p=p tr=tr %}{% endfor %}</ul>
-      <h3 class="lp-h">{% if tr %}Ortak danışmanlık{% else %}Co-advised students{% endif %}</h3>
-      <ul class="lp-dir">{% for p in site.data.lab.coadvised %}{% include lab/person.html p=p tr=tr %}{% endfor %}</ul>
-      <h3 class="lp-h">{% if tr %}Mezunlar{% else %}Graduates{% endif %}</h3>
-      <ul class="lp-grads">{% for a in site.data.lab.alumni %}<li>{% if a.photo and a.photo != "" %}<img src="{{ a.photo | relative_url }}" width="112" height="112" alt="" loading="lazy">{% endif %}<div><b>{{ a.name }}</b><span>{% if tr %}Yüksek lisans{% else %}MS{% endif %}, {{ a.year }}</span></div></li>{% endfor %}
+  <ul class="lp-dir">
+    <li class="lp-person"><img src="{{ '/assets/images/lab/page/erdi.jpg' | relative_url }}" width="144" height="144" alt="" loading="lazy"><div><b><a href="/personal/">{% if tr %}Dr. Erdi Daşdemir{% else %}Dr. Erdi Dasdemir{% endif %}</a></b><span class="lp-deg">{% if tr %}Ekip yürütücüsü, öğretim üyesi{% else %}Team lead, Assistant Professor{% endif %}</span></div></li>
+    {% for p in site.data.lab.current %}{% include lab/person.html p=p tr=tr %}{% endfor %}</ul>
+  <h3 class="lp-h3">{% if tr %}Ortak danışmanlık{% else %}Co-advised students{% endif %}</h3>
+  <ul class="lp-dir">{% for p in site.data.lab.coadvised %}{% include lab/person.html p=p tr=tr %}{% endfor %}</ul>
+  <h3 class="lp-h3">{% if tr %}Mezunlar{% else %}Graduates{% endif %}</h3>
+  <ul class="lp-grads">{% for a in site.data.lab.alumni %}<li>{% if a.photo and a.photo != "" %}<img src="{{ a.photo | relative_url }}" width="112" height="112" alt="" loading="lazy">{% endif %}<div><b>{{ a.name }}</b><span>{% if tr %}Yüksek lisans{% else %}MS{% endif %}, {{ a.year }}</span></div></li>{% endfor %}
       {% for b in site.data.lab.bsc %}<li><span class="lp-ini" aria-hidden="true">{% assign bp = b.students | split: " " %}{{ bp.first | slice: 0 }}{{ bp.last | slice: 0 }}</span><div><b>{{ b.students }}</b><span>{% if tr %}Lisans{% else %}BSc{% endif %}, {{ b.year }}</span></div></li>{% endfor %}</ul>
-    </div>
-  </div>
 </section>

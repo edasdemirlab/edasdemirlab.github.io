@@ -1,0 +1,16 @@
+{% comment %} Photo slider. Params: slides (list in slides.yml), tr. Works by swiping without the script. {% endcomment %}
+{% assign tr = include.tr %}
+<div class="sld" role="group" aria-roledescription="{% if tr %}slayt gösterisi{% else %}carousel{% endif %}" aria-label="{% if tr %}Fotoğraflar{% else %}Photos{% endif %}">
+  <div class="sld__track" tabindex="0" role="group" aria-label="{% if tr %}Fotoğraflar, kaydırılabilir{% else %}Photos, scrollable{% endif %}">
+    {% for s in include.slides %}{% if tr %}{% assign cap = s.text_tr %}{% else %}{% assign cap = s.text %}{% endif %}<figure class="sld__s">
+      <picture><source media="(max-width: 700px)" srcset="{{ '/assets/images/lab/slides/' | append: s.file | append: '_m.jpg' | relative_url }}" width="900" height="600"><img src="{{ '/assets/images/lab/slides/' | append: s.file | append: '.jpg' | relative_url }}" width="1600" height="582" alt=""{% unless forloop.first %} loading="lazy"{% endunless %}></picture>
+      <figcaption>{{ cap }}</figcaption>
+    </figure>{% endfor %}
+  </div>
+  <div class="sld__bar" hidden>
+    <button type="button" class="sld__b" data-go="-1" aria-label="{% if tr %}Önceki fotoğraf{% else %}Previous photo{% endif %}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="sld__b sld__play" data-play="{% if tr %}Oynat{% else %}Play{% endif %}" data-pause="{% if tr %}Durdur{% else %}Pause{% endif %}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="is-pause" d="M9 6v12M15 6v12"/><path class="is-play" d="M9 6l9 6-9 6z"/></svg></button>
+    <button type="button" class="sld__b" data-go="1" aria-label="{% if tr %}Sonraki fotoğraf{% else %}Next photo{% endif %}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</div>
+<script src="{{ '/assets/js/slider.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

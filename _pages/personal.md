@@ -76,7 +76,11 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 ## Teaching
 - Undergraduate: EMU430 Data Analytics, EMU415 Database Management Systems, EMU405-406 System Analysis and Design I-II.
 - Graduate: EMU679 Advanced Mathematical Modeling in Operations Research, EMU660 Decision Making with Analytics, MUY665 Business Analytics, MUY659 Production and Service Information Systems, MUY698 Term Project.
-- Supervision of graduate students: M.S. 3 completed and 8 ongoing. Ph.D. 1 ongoing.
+- Supervision of graduate students:
+  - Completed, advised: M.S. 2
+  - Completed, co-advised: M.S. 2, Ph.D. 1
+  - Ongoing, advised: M.S. 6, Ph.D. 1
+  - Ongoing, co-advised: M.S. 2, Ph.D. 1
 
 **Teaching abroad**
 - Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg/Germany, Erasmus+ BIP "Simulation Meets Optimization", physical week, 30 November - 4 December 2026.
@@ -179,7 +183,11 @@ Konferans listesinin tamamı yukarıdaki [Conferences](#conferences) bölümünd
 ## Verdiği Dersler
 - Lisans: EMU430 Veri Analitiği, EMU415 Veri Tabanı Yönetim Sistemleri, EMU405-406 Sistem Analizi ve Tasarımı I-II.
 - Lisansüstü: EMU679 Yöneylem Araştırmasında İleri Matematiksel Modelleme, EMU660 Analitik ile Karar Verme, MUY665 İş Analitiği, MUY659 Üretim ve Hizmet Bilgi Sistemleri, MUY698 Dönem Projesi.
-- Lisansüstü tez danışmanlığı: Yüksek lisans 3 tamamlanan, 8 devam eden. Doktora 1 devam eden.
+- Lisansüstü tez danışmanlığı:
+  - Tamamlanan, danışman: Yüksek lisans 2
+  - Tamamlanan, eş danışman: Yüksek lisans 2, Doktora 1
+  - Devam eden, danışman: Yüksek lisans 6, Doktora 1
+  - Devam eden, eş danışman: Yüksek lisans 2, Doktora 1
 
 **Yurt dışında verilen dersler**
 - Technische Hochschule Nürnberg Georg Simon Ohm, Nürnberg, Almanya, Erasmus+ BIP "Simulation Meets Optimization", yüz yüze hafta, 30 Kasım - 4 Aralık 2026.

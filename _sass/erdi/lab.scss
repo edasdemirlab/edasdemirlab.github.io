@@ -60,6 +60,8 @@ $lp-r: 10px;
   @media (max-width: 760px) { flex-direction: column; align-items: flex-start; } @media (max-width: 600px) { padding: 18px var(--pad) 22px; } }
 
 /* ---------- author panel, same as on the About me page ---------- */
+// the theme makes every .sidebar sticky; with an outline under it the panel must scroll away
+.lp .lp-me:not(:last-child) { position: static !important; max-height: none; overflow: visible; }
 .lp .lp-me { float: none; width: auto; margin: 0; opacity: 1; .h-card { margin: 0; } a { overflow-wrap: normal; } .author__name a, .author__urls a { color: $lp-ink; &:hover { color: $lp-red; } } .author__avatar img { width: 100%; border-radius: 50%; }
   .author__name { font-size: 1.15rem; font-weight: 700; } .author__bio p { font-size: 0.84rem; line-height: 1.45; } .author__urls li { font-size: 1em; }
   @media (min-width: $lp-wide) { padding: 20px 0 14px; border-bottom: 1px solid $lp-line; .author__avatar { display: block; width: 140px; height: auto; } .author__name { margin: 12px 0 2px; } .author__bio p { margin: 0 0 12px; } .author__urls { padding-top: 10px; } }

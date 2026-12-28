@@ -1,0 +1,11 @@
+{% comment %} One person. Params: p (entry of lab.yml), tr {% endcomment %}
+{% assign p = include.p %}{% assign parts = p.name | split: " " %}
+<li class="lp-person">
+  {% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" width="112" height="112" alt="" loading="lazy">{% else %}<span class="lp-ini" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>{% endif %}
+  <div>
+    <b>{% if p.link and p.link != "" %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</b>
+    <span class="lp-deg">{% if tr %}{% case p.degree %}{% when "PhD" %}Doktora{% when "BSc" %}Lisans{% else %}Yüksek lisans{% endcase %}{% else %}{% case p.degree %}{% when "PhD" %}PhD student{% when "BSc" %}BSc student{% else %}MS student{% endcase %}{% endif %}{% if p.advisor %}{% if tr %}, ana danışman {{ p.advisor }}{% else %}, main advisor {{ p.advisor }}{% endif %}{% elsif p.role and p.role != "" %}, {% if tr %}{{ p.role_tr | default: p.role }}{% else %}{{ p.role }}{% endif %}{% endif %}</span>
+    <span class="lp-topic">{% if tr %}{{ p.topic_tr | default: p.topic }}{% else %}{{ p.topic }}{% endif %}</span>
+    {% include lab_abs.html x=p tr=tr %}
+  </div>
+</li>

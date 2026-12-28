@@ -1,9 +1,8 @@
 ---
-title: "Events and visits"
+# Old address. The content is now on the single lab page.
+layout: redirect
 permalink: /lab/events/
-translation: /tr/lab/etkinlikler/
-excerpt: "Conferences, talks, awards, research visits and teaching abroad, newest first."
+redirect_to: /lab/#events
+sitemap: false
+search: false
 ---
-<p class="lead-p">Conference talks, awards, research visits and teaching abroad.</p>
-
-{% include events_timeline.html %}

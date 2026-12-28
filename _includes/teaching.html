@@ -1,0 +1,23 @@
+{% comment %} Teaching page (/courses/ and /tr/dersler/). Courses: _data/courses.yml. Params: tr {% endcomment %}
+{% assign tr = include.tr %}
+<div class="lp tp" id="main" role="main">
+  <section class="tp-hero">
+    <h1>{{ page.title }}</h1>
+    <img src="{{ '/assets/images/lab/page/hero_class.jpg' | relative_url }}" width="1360" height="955" alt="{% if tr %}Erdi Daşdemir, program ortakları ve el sallayan öğrencilerle sınıfta{% else %}Erdi Dasdemir in class with program partners and waving students{% endif %}">
+    <p>{% if tr %}Ortaklarımız ve öğrencilerle Erasmus+ BIP haftası, Nürnberg, 2026{% else %}Erasmus+ BIP week with our partners and students, Nürnberg, 2026{% endif %}</p>
+  </section>
+  <section class="tp-ug">
+    <h2>{% if tr %}Lisans{% else %}Undergraduate{% endif %}</h2>
+    <ul>{% for c in site.data.courses.undergraduate %}<li><span>{{ c.code }}</span>{% if tr %}{% assign n = c.name_tr %}{% else %}{% assign n = c.name %}{% endif %}<b>{% if c.url %}<a href="{{ c.url | relative_url }}">{{ n }}</a>{% else %}{{ n }}{% endif %}</b></li>{% endfor %}</ul>
+    <figure><img src="{{ '/assets/images/lab/life/emu430_datacamp_prize.jpg' | relative_url }}" width="1200" height="1600" alt="" loading="lazy"><figcaption>{% if tr %}EMÜ430 DataCamp birincisine ödül, 2024{% else %}EMU430 prize for the top DataCamp learner, 2024{% endif %}</figcaption></figure>
+  </section>
+  <figure class="lp-wide"><img src="{{ '/assets/images/lab/page/class_wide.jpg' | relative_url }}" width="1600" height="800" alt="" loading="lazy"><figcaption>{% if tr %}Hacettepe'de derste{% else %}In class at Hacettepe{% endif %}</figcaption></figure>
+  <section class="tp-gr">
+    <h2>{% if tr %}Lisansüstü{% else %}Graduate{% endif %}</h2>
+    <ul>{% for c in site.data.courses.graduate %}<li><span>{{ c.code }}</span>{% if tr %}{% assign n = c.name_tr %}{% else %}{% assign n = c.name %}{% endif %}<b>{% if c.url %}<a href="{{ c.url | relative_url }}">{{ n }}</a>{% else %}{{ n }}{% endif %}</b></li>{% endfor %}</ul>
+  </section>
+  <section class="tp-end">
+    <figure><img src="{{ '/assets/images/lab/life/class_selfie.jpg' | relative_url }}" width="1600" height="1200" alt="" loading="lazy"><figcaption>{% if tr %}Ders sonrası öğrencilerle, Hacettepe{% else %}With students after class, Hacettepe{% endif %}</figcaption></figure>
+    <p>{% if tr %}Bitirme projeni veya tezini benimle yapmak istersen <a href="/tr/lab/#join">araştırma ekibinin sayfasına</a> bak.{% else %}If you want to do your graduation project or thesis with me, see <a href="/lab/#join">the research team page</a>.{% endif %}</p>
+  </section>
+</div>

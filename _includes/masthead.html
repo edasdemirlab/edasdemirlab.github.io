@@ -5,7 +5,7 @@
 {% endcomment %}
 {% assign page_lang = page.locale | default: site.locale | slice: 0,2 %}
 {% assign is_tr = false %}{% if page_lang == "tr" %}{% assign is_tr = true %}{% endif %}
-{% capture join_url %}{% if is_tr %}/tr/lab/katil/{% else %}/lab/join/{% endif %}{% endcapture %}
+{% capture join_url %}{% if is_tr %}/tr/lab/#join{% else %}/lab/#join{% endif %}{% endcapture %}
 {% capture home_url %}{% if is_tr %}/tr/lab/{% else %}/{% endif %}{% endcapture %}
 
 {%- comment -%} find the active main item {%- endcomment -%}

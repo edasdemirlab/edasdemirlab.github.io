@@ -1,0 +1,29 @@
+{% comment %}
+  The whole lab page (/lab/ and /tr/lab/). One page with an outline on the left (a bar at the top on phones).
+  Data: lab_stories.yml, research.yml, lab.yml, collaborations.yml, conferences.yml, visits.yml, lab_page.yml.
+  Params: tr (true on the Turkish page).
+{% endcomment %}
+{% assign tr = include.tr %}
+{% if tr %}{% assign outline = "top|Genel bakış,research|Araştırma,people|Ekip,partners|Ortaklar,events|Etkinlikler ve ziyaretler,join|Ekibe katıl" | split: "," %}
+{% else %}{% assign outline = "top|Overview,research|Research,people|People,partners|Partners,events|Events and visits,join|Join the team" | split: "," %}{% endif %}
+<div class="lp">
+  <nav class="lp-nav" aria-label="{% if tr %}Bu sayfada{% else %}On this page{% endif %}">
+    <button type="button" class="lp-nav__btn" aria-expanded="false" aria-controls="lp-list"><span class="lp-nav__now">{% if tr %}Genel bakış{% else %}Overview{% endif %}</span><span class="lp-nav__lab">{% if tr %}Bu sayfada{% else %}On this page{% endif %}</span></button>
+    <div class="lp-nav__in" id="lp-list">
+    <svg class="lp-nav__route" width="44" height="384" viewBox="0 0 44 384" fill="none" aria-hidden="true"><path d="M12 32C12 64 32 64 32 96S10 128 10 160S30 192 30 224S12 256 12 288S28 320 28 352"/><path class="is-done" pathLength="100" d="M12 32C12 64 32 64 32 96S10 128 10 160S30 192 30 224S12 256 12 288S28 320 28 352"/><circle cx="12" cy="32" r="6"/><circle cx="32" cy="96" r="6"/><circle cx="10" cy="160" r="6"/><circle cx="30" cy="224" r="6"/><circle cx="12" cy="288" r="6"/><circle cx="28" cy="352" r="6"/></svg>
+    <ol>
+      {% for o in outline %}{% assign p = o | split: "|" %}<li><a href="#{{ p[0] }}"{% if forloop.first %} aria-current="location"{% endif %}>{{ p[1] }}</a></li>{% endfor %}
+    </ol>
+    </div>
+  </nav>
+  <div class="lp-main" id="main" role="main">
+    {% include lab/hero.html tr=tr %}
+    {% include lab/research.html tr=tr %}
+    {% include lab/people.html tr=tr %}
+    {% include lab/partners.html tr=tr %}
+    {% include lab/events.html tr=tr %}
+    {% include lab/join.html tr=tr %}
+  </div>
+</div>
+<script src="{{ '/assets/js/lab-demos.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{{ '/assets/js/lab-page.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

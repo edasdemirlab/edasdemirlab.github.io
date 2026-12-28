@@ -1,0 +1,22 @@
+<section class="lp-sec lp-partners" id="partners" data-sec>
+  <h2>{% if tr %}Ortaklar{% else %}Partners{% endif %}</h2>
+  <p class="lp-lead">{% if tr %}Ortak makaleler, projeler ve ziyaretler yapıyoruz. Bir şehir seç ve orada kimlerle çalıştığımızı gör.{% else %}We work together on papers, projects and visits. Choose a city to see who we work with there.{% endif %}</p>
+  {% include collab_map.html tr=tr %}
+  <div class="lp-acc">
+  {% assign sts = "active,past" | split: "," %}{% for st in sts %}
+  {% assign grp = site.data.collaborations | where: "status", st | where_exp: "c", "c.show != false" %}
+  {% if st == "past" %}<h3 class="lp-h">{% if tr %}Geçmiş işbirlikleri{% else %}Past partners{% endif %}</h3>{% endif %}
+  {% for c in grp %}
+    <details id="c-{{ c.partner | slugify: 'latin' }}"{% if c.partners %} open{% endif %}>
+      <summary><span>{% if tr %}{{ c.partner_tr | default: c.partner }}{% else %}{{ c.partner }}{% endif %}</span><small>{% if tr %}{{ c.country_tr | default: c.country }}{% else %}{{ c.country }}{% endif %}{% if c.years != "" %}, {% if tr %}{{ c.years | replace: "today", "günümüz" }}{% else %}{{ c.years }}{% endif %}{% endif %}</small></summary>
+      <div class="lp-acc__b">
+        {% if c.people and c.people != "" %}<p>{% if tr %}{{ c.people_tr | default: c.people }}{% else %}{{ c.people }}{% endif %}</p>{% endif %}
+        {% if c.abstract %}<p>{% if tr %}{{ c.abstract_tr | default: c.abstract }}{% else %}{{ c.abstract }}{% endif %} {% if c.more_link %}<a href="{{ c.more_link }}">{% if tr %}Bölüm sayfasında daha fazla bilgi{% else %}More on the department page{% endif %}</a>{% endif %}</p>{% endif %}
+        {% if c.partners %}<ul class="lp-coord">{% for pt in c.partners %}<li>{% if pt.photo %}<img src="{{ pt.photo | relative_url }}" alt="" width="112" height="112" loading="lazy">{% endif %}<div><a href="{{ pt.link }}">{% if tr %}{{ pt.person_tr | default: pt.person }}{% else %}{{ pt.person }}{% endif %}</a><span>{% if tr %}{{ pt.institution_tr | default: pt.institution }}{% else %}{{ pt.institution }}{% endif %}</span><span>{% if tr %}{{ pt.role_tr | default: pt.role }}{% else %}{{ pt.role }}{% endif %}</span></div></li>{% endfor %}</ul>{% endif %}
+        <ul class="lp-items">{% for it in c.items %}<li>{% if tr %}{{ it.text_tr | default: it.text }}{% else %}{{ it.text }}{% endif %}{% if it.link %} <a href="{{ it.link }}">{% if it.link contains "doi.org" %}DOI{% elsif tr %}Bağlantı{% else %}Link{% endif %}</a>{% endif %}</li>{% endfor %}</ul>
+        {% if c.photos %}<div class="lp-strip">{% for ph in c.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{% if tr %}{{ ph.alt_tr | default: ph.alt }}{% else %}{{ ph.alt }}{% endif %}" loading="lazy"></a>{% endfor %}</div>{% endif %}
+      </div>
+    </details>
+  {% endfor %}{% endfor %}
+  </div>
+</section>

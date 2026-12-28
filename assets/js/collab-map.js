@@ -27,7 +27,7 @@
       if (!t.dataset.anchor) t.dataset.anchor = t.getAttribute('text-anchor') || 'middle';
       var dx = +t.dataset.dx, anchor = t.dataset.anchor, small = sc > 1.8 && k < 1.3;
       if (small && x < 120) { anchor = 'start'; dx = -8; }
-      if (small && x > 880) { anchor = 'end'; dx = 10; }
+      if (small && x > 880 && anchor !== 'end') { anchor = 'end'; dx = 10; }
       t.setAttribute('text-anchor', anchor);
       if (t.textContent.trim() === 'Ames') t.style.display = small ? 'none' : ''; // too close to Portland on phones
       t.setAttribute('x', x + dx * sc / k);

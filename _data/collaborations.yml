@@ -235,6 +235,19 @@
       text: "Joint talks at ENBIS-13 (Ankara, 2013) and ENBIS-14 (Linz, 2014)."
       text_tr: "ENBIS-13 (Ankara, 2013) ve ENBIS-14 (Linz, 2014) ortak sunumlar."
 
+- partner: "Dr. Murat Atalay, Roketsan"
+  cities: [riyadh]
+  partner_tr: "Dr. Murat Atalay, Roketsan"
+  country: "Saudi Arabia"
+  country_tr: "Suudi Arabistan"
+  people: '<a href="https://www.linkedin.com/in/muratatalay/">Murat Atalay</a> (PhD, Hacettepe University, 2025), now at Roketsan in Riyadh, Saudi Arabia.'
+  people_tr: "<a href='https://www.linkedin.com/in/muratatalay/'>Murat Atalay</a> (Hacettepe Üniversitesi, doktora, 2025), şu an Roketsan'da, Riyad, Suudi Arabistan."
+  status: "active"
+  items:
+    - type: paper
+      text: "Atalay, Dasdemir, Testik (2025). UAV Mission Planning: Routing and Target Neutralization in Hostile Environments. Military Operations Research."
+      link: "https://www.jstor.org/stable/27425423"
+
 - partner: "Helmut Schmidt University, Hamburg"
   cities: [hamburg]
   partner_tr: "Helmut Schmidt Üniversitesi, Hamburg"

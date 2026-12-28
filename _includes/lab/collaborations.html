@@ -1,0 +1,5 @@
+{% comment %} The map is the only place with collaboration details. Each partner has an address (#c-...) that opens it on the map. {% endcomment %}
+<section class="lp-map" id="collaborations" data-sec>
+  {% for c in site.data.collaborations %}{% if c.show != false %}<span class="lp-map__a" id="c-{{ c.partner | slugify: 'latin' }}" data-city="{{ c.cities[0] }}"></span>{% endif %}{% endfor %}<span class="lp-map__a" id="partners"></span>
+  {% include collab_map.html tr=tr %}
+</section>

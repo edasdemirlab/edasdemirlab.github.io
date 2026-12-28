@@ -7,7 +7,7 @@ author_profile: false
 classes: wide
 breadcrumbs: false
 entries_layout: grid
-excerpt: "Yöneylem araştırması alanında çalışan bir öğretim üyesi: çok amaçlı optimizasyon, evrimsel algoritmalar, İHA rotalama ve orman yangınlarıyla mücadele."
+excerpt: "Matematiksel optimizasyon ve bunun orman yangınlarıyla mücadele, İHA rotalama, lojistik ve çizelgeleme problemlerindeki uygulamaları üzerine çalışıyorum."
 header:
   og_image: /assets/images/share-card.jpg
   overlay_image: /assets/images/hero-routes.svg
@@ -39,7 +39,7 @@ header:
 ---
 
 <div class="home-intro">
-  <p class="lead-p">İnsanların zor kararlar vermesine yardım eden matematiksel modeller ve algoritmalar geliştiriyorum: yangın ekipleri nereye gönderilmeli, insansız hava araçları hangi rotada uçmalı, bir fabrika daha az israfla nasıl çalışır. Bunu <a href="/tr/lab/">araştırma ekibimdeki</a> öğrencilerle, sanayideki ve yurt dışındaki üniversitelerdeki ortaklarımla birlikte yapıyorum. Benimle çalışmak ya da birlikte bir proje yapmak istersen <a href="mailto:edasdemir@hacettepe.edu.tr">bana yaz</a>.</p>
+  <p class="lead-p">Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü'nde öğretim üyesiyim. Alanım yöneylem araştırması, en çok da çok amaçlı optimizasyon çalışıyorum. Araştırmalarımı <a href="/tr/lab/">araştırma ekibimdeki</a> öğrencilerle, diğer üniversitelerden ve sanayiden meslektaşlarımla birlikte yürütüyorum. Benimle tez yazmak veya ortak bir proje yapmak istersen <a href="mailto:edasdemir@hacettepe.edu.tr">bana yaz</a>.</p>
 </div>
 
 <div class="feature__wrapper highlights">

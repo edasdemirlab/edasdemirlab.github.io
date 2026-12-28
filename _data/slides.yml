@@ -1,0 +1,26 @@
+# Photo sliders at the top of the lab page and the teaching page.
+# file: name in assets/images/lab/slides/ (file.jpg is 2.75:1, file_m.jpg is the 3:2 version for phones).
+# text: caption on the photo. alt: use it instead of text when the photo has no caption.
+lab:
+  - file: teaching
+    alt: "Erdi Dasdemir points at code on a screen"
+    alt_tr: "Erdi Daşdemir ekrandaki kodu gösteriyor"
+  - file: project_fair
+    alt: "Erdi Dasdemir with three students in front of a project poster"
+    alt_tr: "Erdi Daşdemir üç öğrenciyle bir proje posterinin önünde"
+  - file: hacettepe_team
+    alt: "Erdi Dasdemir with Hacettepe students in Nürnberg"
+    alt_tr: "Erdi Daşdemir Hacettepe öğrencileriyle Nürnberg'de"
+  - file: graduation
+    alt: "Hacettepe Industrial Engineering students on graduation day"
+    alt_tr: "Hacettepe Endüstri Mühendisliği öğrencileri mezuniyet gününde"
+teaching:
+  - file: class
+    text: "In class at Hacettepe"
+    text_tr: "Hacettepe'de derste"
+  - file: guest_lecture
+    text: "Guest lecture at TH Nürnberg, 2025"
+    text_tr: "TH Nürnberg'de misafir ders, 2025"
+  - file: after_class
+    text: "With students after class, Hacettepe"
+    text_tr: "Ders sonrası öğrencilerle, Hacettepe"

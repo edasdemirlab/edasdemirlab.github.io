@@ -2,23 +2,18 @@
 <section class="lp-sec lp-join" id="join" data-sec>
   <div class="lp-join__top">
     <div><h2>{% if tr %}Ekibe katıl{% else %}Join the team{% endif %}</h2>
-      <p class="lp-lead">{% if tr %}Şu anda hem yüksek lisans hem doktora öğrencisi kabul ediyorum.{% else %}I am currently accepting both MS and PhD students.{% endif %}</p>
-      <a class="lp-btn lp-btn--dark" href="mailto:edasdemir@hacettepe.edu.tr">{% if tr %}Bana e-posta gönder{% else %}Send me an email{% endif %}</a></div>
-    <figure><img src="{{ '/assets/images/lab/page/project_fair.jpg' | relative_url }}" width="1300" height="898" alt="" loading="lazy"><figcaption>{% if tr %}Öğrencilerle proje sergisinde, Hacettepe, 2026{% else %}With students at the project fair, Hacettepe, 2026{% endif %}</figcaption></figure>
+      <p class="lp-lead">{% if tr %}Şu anda hem yüksek lisans hem doktora öğrencisi kabul ediyorum. Lisans öğrencileri bitirme veya araştırma dersi projesini bizimle yapabilir.{% else %}I am currently accepting both MS and PhD students. BSc students can do their graduation or research course project with us.{% endif %}</p>
+    </div>
+    <a class="lp-btn lp-btn--dark" href="mailto:edasdemir@hacettepe.edu.tr">{% if tr %}Bana e-posta gönder{% else %}Send me an email{% endif %}</a>
   </div>
-  <h3 class="lp-h">{% if tr %}Açık tez konuları{% else %}Open thesis topics{% endif %}</h3>
+  <h3 class="lp-h3">{% if tr %}Açık tez konuları{% else %}Open thesis topics{% endif %}</h3>
   <ol class="lp-open">{% for t in lab.topics %}<li><b>{% if tr %}{{ t.title_tr }}{% else %}{{ t.title }}{% endif %}</b><p>{% if tr %}{{ t.summary_tr }}{% else %}{{ t.summary }}{% endif %}</p><span>{% if tr %}{{ t.level_tr | default: t.level }}{% else %}{{ t.level }}{% endif %}</span></li>{% endfor %}</ol>
   <div class="lp-join__c">
-    <div><h3 class="lp-h">{% if tr %}Nasıl başvurulur{% else %}How to apply{% endif %}</h3>
-    {% if tr %}<ol class="lp-steps"><li><b>Programa başvur.</b> Yüksek lisans ve doktora kabulü Hacettepe Üniversitesi Fen Bilimleri Enstitüsü üzerinden yapılır. Tarih ve koşullar için enstitü ilanlarını takip et.</li><li><b>Bana yaz.</b> edasdemir@hacettepe.edu.tr adresine özgeçmişini, transkriptini ve hangi araştırma alanımızla neden ilgilendiğini anlatan birkaç satırı gönder.</li></ol>
-    {% else %}<ol class="lp-steps"><li><b>Apply to the program.</b> MS and PhD admission is through the Graduate School of Science and Engineering (Fen Bilimleri Enstitüsü) of Hacettepe University. Check their calls for dates and requirements.</li><li><b>Write to me.</b> Send your CV, transcript and a few lines on which research area interests you and why to edasdemir@hacettepe.edu.tr.</li></ol>{% endif %}</div>
-    <div><h3 class="lp-h">{% if tr %}Kimler için uygun{% else %}Who fits{% endif %}</h3>
-    {% if tr %}<p>Endüstri mühendisliği, matematik, bilgisayar mühendisliği, istatistik veya yakın bir alandan mezunsun. Matematiksel modellemeyi ve Python veya R ile kod yazmayı seviyorsun. Başlamak için temel düzey yeterli. Gurobi gibi çözücüleri bizimle öğrenirsin.</p>
-    {% else %}<p>You have a degree in industrial engineering, mathematics, computer science, statistics or a related field. You like mathematical modeling and writing code in Python or R. Basic level is enough to start. You will learn solvers such as Gurobi with us.</p>{% endif %}
-    <h3 class="lp-h">{% if tr %}Burslar{% else %}Funding{% endif %}</h3>
-    {% if tr %}<p>TÜBİTAK BİDEB bursları: yüksek lisans için 2210, doktora için 2211. TÜBİTAK 3501 gibi projelerimizde burslu pozisyon açıldığında bu sayfada duyururuz.</p>
-    {% else %}<p>TÜBİTAK BİDEB scholarships: 2210 for MS and 2211 for PhD. When our funded projects, such as TÜBİTAK 3501, have paid positions, we announce them on this page.</p>{% endif %}</div>
+    <div><h3 class="lp-h3">{% if tr %}Nasıl başvurulur{% else %}How to apply{% endif %}</h3>
+    <p>{% if tr %}Yüksek lisans ve doktora başvuruları Hacettepe Üniversitesi Fen Bilimleri Enstitüsü'ne yapılır. Tarihler ve koşullar enstitünün ilanlarında yer alır. Bana da özgeçmişini, transkriptini ve ilgilendiğin konuları anlatan kısa bir not gönder (edasdemir@hacettepe.edu.tr).{% else %}MS and PhD applications are made to the Graduate School of Science and Engineering (Fen Bilimleri Enstitüsü) of Hacettepe University. Dates and requirements are in the calls of the graduate school. Please also send me your CV, your transcript and a short note on the topics you are interested in (edasdemir@hacettepe.edu.tr).{% endif %}</p></div>
+    <div><h3 class="lp-h3">{% if tr %}Aranan özellikler{% else %}Background{% endif %}</h3>
+    <p>{% if tr %}Endüstri mühendisliği, matematik, bilgisayar mühendisliği, istatistik veya yakın bir alandan mezun olman ve matematiksel modelleme ile programlamaya ilgi duyman yeterli. Çoğunlukla Python, R ve Gurobi kullanıyoruz. Başlarken bunları iyi bilmen gerekmiyor.{% else %}A degree in industrial engineering, mathematics, computer science, statistics or a related field, and an interest in mathematical modeling and programming. We mostly use Python, R and Gurobi. You do not need to know them well when you start.{% endif %}</p>
+    </div><div><h3 class="lp-h3">{% if tr %}Burslar{% else %}Funding{% endif %}</h3>
+    <p>{% if tr %}Açık TÜBİTAK bursları ve diğer destek olanakları için bana yaz.{% else %}Contact me about open TÜBİTAK and other funding possibilities.{% endif %}</p></div>
   </div>
-  <h3 class="lp-h">{% if tr %}Öğrenciler ekipte ne yapar?{% else %}What students do{% endif %}</h3>
-  <dl class="lp-path">{% for s in lp.path %}<div><dt>{% if tr %}{{ s.step_tr }}{% else %}{{ s.step }}{% endif %}</dt><dd>{% if tr %}{{ s.text_tr }}{% else %}{{ s.text }}{% endif %}</dd></div>{% endfor %}</dl>
 </section>

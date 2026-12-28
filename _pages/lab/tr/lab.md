@@ -3,7 +3,8 @@ title: "Araştırma Ekibi"
 permalink: /tr/lab/
 translation: /lab/
 layout: default
-excerpt: "Orman yangınlarına müdahale, İHA rotalama ve fabrika içi lojistik için optimizasyon modelleri ve algoritmalar geliştiriyoruz."
-description: "Erdi Daşdemir'in Hacettepe Üniversitesi'ndeki araştırma ekibi: araştırma, öğrenciler, ortaklar, etkinlikler ve ekibe katılma."
+author: tr
+excerpt: "Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü'nde matematiksel optimizasyon ve uygulamaları üzerine çalışan bir araştırma ekibiyiz."
+description: "Erdi Daşdemir'in Hacettepe Üniversitesi'ndeki araştırma ekibi: araştırma, öğrenciler, işbirlikleri, etkinlikler ve ekibe katılma."
 ---
 {% include lab/page.html tr=true %}

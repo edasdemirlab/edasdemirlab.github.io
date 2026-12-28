@@ -11,7 +11,8 @@
   function stage(root, W, H) {
     var cv = root.querySelector('canvas'), g = cv.getContext('2d'), s = { W: W, H: H, g: g, cv: cv, draw: function () {} };
     s.fit = function () {
-      var w = cv.clientWidth, d = Math.min(window.devicePixelRatio || 1, 2);
+      var w = cv.clientWidth; if (!w) return; // closed block
+      var d = Math.min(window.devicePixelRatio || 1, 2);
       cv.width = Math.round(w * d); cv.height = Math.round(w * H / W * d);
       s.k = cv.width / W; s.px = W / w; // s.px: drawing units in one screen pixel
       g.setTransform(s.k, 0, 0, s.k, 0, 0); s.draw();

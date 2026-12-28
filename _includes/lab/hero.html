@@ -1,9 +1,8 @@
-<section class="lp-hero" id="top" data-sec>
-  <h1>{{ page.title }}</h1>
-  <img src="{{ '/assets/images/lab/page/teaching.jpg' | relative_url }}" width="1049" height="770" alt="{% if tr %}Erdi Daşdemir ders anlatırken perdede kod gösteriyor{% else %}Erdi Dasdemir points at code on the screen during a class{% endif %}">
-  <div class="lp-hero__t">
-    <p>{{ page.excerpt }}</p>
+<div class="lp-top" id="top">
+  {% include lab/slider.html slides=site.data.slides.lab tr=tr %}
+  <div class="lp-top__t">
+    <div><h1>{{ page.title }}</h1>
+    <p>{{ page.excerpt }} {% if tr %}Ekibimiz Hacettepe Yöneylem Araştırması ve Analitik Yöntemler Laboratuvarı'nın (HORAL) bir parçası.{% else %}The team is part of the Hacettepe Operations Research and Analytics Lab (HORAL).{% endif %}</p></div>
     <a class="lp-btn" href="#join">{% if tr %}Ekibe katıl{% else %}Join the team{% endif %}</a>
   </div>
-  <p class="lp-hero__cap">{% if tr %}Erasmus+ BIP haftasında ders, Nürnberg, 2026{% else %}Teaching at the Erasmus+ BIP week, Nürnberg, 2026{% endif %}</p>
-</section>
+</div>

@@ -1,36 +1,32 @@
-{% comment %} Conferences (conferences.yml) and visits (visits.yml), newest first. The newest year is shown in full, earlier years open on click. {% endcomment %}
+{% comment %} Conferences (conferences.yml) and visits (visits.yml), newest first. One row per event, details open on click. Events before the newest year are in one closed block. {% endcomment %}
 {% assign months = "January,February,March,April,May,June,July,August,September,October,November,December" | split: "," %}
 {% capture keys %}{% for e in site.data.conferences %}{% assign y = e.date | slice: -4, 4 %}{% assign mm = "01" %}{% for m in months %}{% if e.date contains m %}{% assign mm = forloop.index | prepend: "0" | slice: -2, 2 %}{% endif %}{% endfor %}{{ y }}-{{ mm }}-{{ forloop.index | times: -1 | plus: 90 }}|c|{{ forloop.index0 }};{% endfor %}{% for v in site.data.visits %}{{ v.key }}-{{ forloop.index | times: -1 | plus: 90 }}|v|{{ forloop.index0 }};{% endfor %}{% endcapture %}
 {% assign items = keys | split: ";" | sort | reverse %}
-<section class="lp-sec lp-events" id="events" data-sec>
+<section class="lp-sec" id="events" data-sec>
   <h2>{% if tr %}Etkinlikler ve ziyaretler{% else %}Events and visits{% endif %}</h2>
-  {% assign last_year = "" %}{% assign first_year = items[0] | slice: 0, 4 %}
-  {% for it in items %}
+  {% assign first_year = items[0] | slice: 0, 4 %}{% assign last_year = items | last | slice: 0, 4 %}{% assign earlier = false %}
+  {% capture rows %}{% for it in items %}
   {% assign parts = it | split: "|" %}{% assign year = parts[0] | slice: 0, 4 %}{% assign idx = parts[2] | plus: 0 %}
-  {% if year != last_year %}{% if last_year == first_year %}</div>{% elsif last_year != "" %}</div></details>{% endif %}
-    {% if year == first_year %}<div class="lp-diary">{% else %}<details class="lp-year"><summary>{{ year }} <small>{% assign sep = "" %}{% for k in items %}{% assign ky = k | slice: 0, 4 %}{% if ky == year %}{% assign kp = k | split: "|" %}{% assign ki = kp[2] | plus: 0 %}{% if kp[1] == "c" %}{% assign lab_name = site.data.conferences[ki].name | split: "," | first %}{% else %}{% assign vv = site.data.visits[ki] %}{% if tr %}{% assign lab_name = vv.place_tr | default: vv.place | split: "," | first %}{% else %}{% assign lab_name = vv.place | split: "," | first %}{% endif %}{% endif %}{{ sep }}{{ lab_name }}{% assign sep = ", " %}{% endif %}{% endfor %}</small></summary><div>{% endif %}{% assign last_year = year %}{% endif %}
+  {% if year != first_year and earlier == false %}{% assign earlier = true %}</div><details class="lp-earlier"><summary>{% if tr %}Daha önceki etkinlikler, {{ last_year }}-{{ first_year | minus: 1 }}{% else %}Earlier events, {{ last_year }}-{{ first_year | minus: 1 }}{% endif %}</summary><div>{% endif %}
   {% if parts[1] == "c" %}{% assign e = site.data.conferences[idx] %}
-  <article class="lp-ev lp-ev--conf{% if e.photos %} has-ph{% endif %}">
-    {% if e.photos and year == first_year %}{% assign ph = e.photos[0] %}<a class="lp-ev__ph" href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{{ ph.alt }}" loading="lazy"></a>{% endif %}
+  <details class="lp-ev" id="ev-c{{ idx }}"><summary><b>{{ e.name }}</b><small>{{ e.place }}, {{ e.date }}</small></summary>
     <div class="lp-ev__b">
-      <h3>{{ e.name }}</h3><p class="lp-m">{{ e.place }}, {{ e.date }}</p>
       {% if e.award %}<p class="lp-award"><a href="{{ e.award.link }}">{{ e.award.name }}</a></p>{% endif %}
       <ul class="lp-talks">{% for t in e.talks %}<li><b>{{ t.title }}</b><span class="lp-m">{{ t.authors }}{% if t.note %} {{ t.note }}{% endif %}</span>{% if t.abstract %}<details class="rx__abs"><summary>{% if tr %}Özet{% else %}Abstract{% endif %}</summary><p>{{ t.abstract }}</p></details>{% endif %}</li>{% endfor %}</ul>
-      {% if e.photos %}<details class="lp-photos"><summary>{% if tr %}Fotoğraflar{% else %}Photos{% endif %} ({{ e.photos | size }})</summary><div class="lp-strip">{% for ph in e.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{{ ph.alt }}" loading="lazy"></a>{% endfor %}</div></details>{% endif %}
+      {% if e.photos %}<div class="lp-strip">{% for ph in e.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{{ ph.alt }}" loading="lazy"></a>{% endfor %}</div>{% endif %}
     </div>
-  </article>
+  </details>
   {% else %}{% assign v = site.data.visits[idx] %}{% assign cb = nil %}{% if v.collab %}{% assign cb = site.data.collaborations | where: "partner", v.collab | first %}{% endif %}
-  <article class="lp-ev lp-ev--visit">
-    <div class="lp-ev__b">
-      <h3>{% if tr %}{{ v.name_tr | default: v.name }}{% else %}{{ v.name }}{% endif %}</h3>
-      <p class="lp-m">{% if tr %}{{ v.place_tr | default: v.place }}, {{ v.date_tr | default: v.date }}{% else %}{{ v.place }}, {{ v.date }}{% endif %}</p>
+  {% if v.text or cb or v.photos %}{% assign tag = "details" %}{% assign st = "summary" %}{% else %}{% assign tag = "div" %}{% assign st = "div" %}{% endif %}
+  <{{ tag }} class="lp-ev" id="ev-v{{ idx }}"><{{ st }}{% if st == "div" %} class="lp-ev__s"{% endif %}><b>{% if tr %}{{ v.name_tr | default: v.name }}{% else %}{{ v.name }}{% endif %}</b><small>{% if tr %}{{ v.place_tr | default: v.place }}, {{ v.date_tr | default: v.date }}{% else %}{{ v.place }}, {{ v.date }}{% endif %}</small></{{ st }}>
+    {% if tag == "details" %}<div class="lp-ev__b">
       {% if v.text %}<p>{% if tr %}{{ v.text_tr | default: v.text }}{% else %}{{ v.text }}{% endif %}</p>{% endif %}
-      {% if cb %}<a class="lp-more" href="#c-{{ cb.partner | slugify: 'latin' }}">{% if tr %}Bu ortaklık hakkında{% else %}About this partner{% endif %}</a>{% endif %}
-      {% if v.photos %}<details class="lp-photos"><summary>{% if tr %}Fotoğraflar{% else %}Photos{% endif %} ({{ v.photos | size }})</summary><div class="lp-strip">{% for ph in v.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{% if tr %}{{ ph.alt_tr | default: ph.alt }}{% else %}{{ ph.alt }}{% endif %}" loading="lazy"></a>{% endfor %}</div></details>{% endif %}
-    </div>
-  </article>
+      {% if cb %}<a class="lp-more" href="#c-{{ cb.partner | slugify: 'latin' }}">{% if tr %}Bu işbirliği hakkında{% else %}About this collaboration{% endif %}</a>{% endif %}
+      {% if v.photos %}<div class="lp-strip">{% for ph in v.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{% if tr %}{{ ph.alt_tr | default: ph.alt }}{% else %}{{ ph.alt }}{% endif %}" loading="lazy"></a>{% endfor %}</div>{% endif %}
+    </div>{% endif %}
+  </{{ tag }}>
   {% endif %}
-  {% if forloop.last %}{% if year == first_year %}</div>{% else %}</div></details>{% endif %}{% endif %}
-  {% endfor %}
+  {% endfor %}{% endcapture %}
+  <div class="lp-pics">{% for it in items %}{% assign parts = it | split: "|" %}{% assign year = parts[0] | slice: 0, 4 %}{% if year == first_year %}{% assign idx = parts[2] | plus: 0 %}{% assign ph = nil %}{% if parts[1] == "c" %}{% assign ph = site.data.conferences[idx].photos[0] %}{% assign nm = site.data.conferences[idx].name | split: "," | first %}{% else %}{% assign v = site.data.visits[idx] %}{% if v.collab_photos %}{% assign cb = site.data.collaborations | where: "partner", v.collab | first %}{% assign ph = cb.photos | last %}{% assign nm = "Erasmus+ BIP" %}{% endif %}{% endif %}{% if ph %}<a href="#ev-{{ parts[1] }}{{ idx }}"><img src="{{ ph.src | relative_url }}" alt="" loading="lazy"><span>{{ nm }}</span></a>{% endif %}{% endif %}{% endfor %}</div>
+  <div class="lp-evs"><div>{{ rows }}</div>{% if earlier %}</details>{% endif %}</div>
 </section>
-<figure class="lp-wide"><img src="{{ '/assets/images/lab/page/graduation_wide.jpg' | relative_url }}" width="1600" height="690" alt="" loading="lazy"><figcaption>{% if tr %}Mezuniyet günü, Hacettepe Endüstri Mühendisliği{% else %}Graduation day, Hacettepe Industrial Engineering{% endif %}</figcaption></figure>

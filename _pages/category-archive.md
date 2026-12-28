@@ -6,4 +6,4 @@ layout: categories
 author_profile: true
 ---
 
-Stay tuned for more posts.
+

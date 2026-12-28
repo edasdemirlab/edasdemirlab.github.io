@@ -4,17 +4,17 @@
   var tr = document.documentElement.lang === 'tr';
   var nav = root.querySelector('.lp-nav'), btn = nav.querySelector('.lp-nav__btn'), now = nav.querySelector('.lp-nav__now');
   var links = [].slice.call(nav.querySelectorAll('a')), secs = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
-  var done = nav.querySelector('.is-done'), dots = nav.querySelectorAll('circle'), current = -1;
+  var done = nav.querySelector('.is-done'), dots = nav.querySelectorAll('circle'), current = null, title = now.textContent;
 
   function spy() {
-    var y = window.innerHeight * 0.35, k = 0;
+    var y = window.innerHeight * 0.35, k = -1; // -1: above the first section
     secs.forEach(function (s, i) { if (s.getBoundingClientRect().top <= y) k = i; });
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) k = secs.length - 1;
     if (k === current) return; current = k;
     links.forEach(function (a, i) { if (i === k) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
     [].forEach.call(dots, function (d, i) { d.classList.toggle('is-on', i <= k); });
-    done.style.strokeDashoffset = 100 - 100 * k / (secs.length - 1);
-    now.textContent = links[k].textContent;
+    done.style.strokeDashoffset = 100 - 100 * Math.max(0, k) / (secs.length - 1);
+    now.textContent = k < 0 ? title : links[k].textContent;
   }
   window.addEventListener('scroll', spy, { passive: true }); window.addEventListener('resize', spy);
 
@@ -35,7 +35,7 @@
     filter.value = area;
     tabs.forEach(function (t) { t.setAttribute('aria-pressed', String(t.dataset.g === kind)); });
     groups.forEach(function (g) {
-      var n = 0, all = g.classList.contains('is-all');
+      var n = 0, all = g.classList.contains('is-all') || g.id === 'theses'; // the list of theses is short
       [].forEach.call(g.querySelectorAll('li'), function (li) {
         var on = area === 'all' || (' ' + li.dataset.themes + ' ').indexOf(' ' + area + ' ') >= 0; if (on) n++;
         li.hidden = !on || (!all && n > LIMIT);

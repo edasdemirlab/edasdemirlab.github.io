@@ -7,17 +7,17 @@
 {% if tr %}{% assign outline = "collaborations|İşbirlikleri,research|Araştırma,join|Ekibe katıl,people|Ekip,events|Etkinlikler ve ziyaretler" | split: "," %}
 {% else %}{% assign outline = "collaborations|Collaborations,research|Research,join|Join the team,people|Team,events|Events and visits" | split: "," %}{% endif %}
 <div class="lp" id="main" role="main">
-  {% include lab/hero.html tr=tr %}
-  {% include lab/collaborations.html tr=tr %}
   <nav class="lp-nav" aria-label="{% if tr %}Bu sayfada{% else %}On this page{% endif %}">
-    <button type="button" class="lp-nav__btn" aria-expanded="false" aria-controls="lp-list"><span class="lp-nav__now">{% if tr %}İşbirlikleri{% else %}Collaborations{% endif %}</span><span class="lp-nav__lab">{% if tr %}Bu sayfada{% else %}On this page{% endif %}</span></button>
+    <button type="button" class="lp-nav__btn" aria-expanded="false" aria-controls="lp-list"><span class="lp-nav__now">{{ page.title }}</span><span class="lp-nav__lab">{% if tr %}Bu sayfada{% else %}On this page{% endif %}</span></button>
     <div class="lp-nav__in" id="lp-list">
     <svg class="lp-nav__route" width="28" height="216" viewBox="0 0 28 216" fill="none" aria-hidden="true"><path d="M8 20C8 42 20 42 20 64C20 86 8 86 8 108C8 130 20 130 20 152C20 174 8 174 8 196"/><path class="is-done" pathLength="100" d="M8 20C8 42 20 42 20 64C20 86 8 86 8 108C8 130 20 130 20 152C20 174 8 174 8 196"/><circle cx="8" cy="20" r="5"/><circle cx="20" cy="64" r="5"/><circle cx="8" cy="108" r="5"/><circle cx="20" cy="152" r="5"/><circle cx="8" cy="196" r="5"/></svg>
     <ol>
-      {% for o in outline %}{% assign p = o | split: "|" %}<li><a href="#{{ p[0] }}"{% if forloop.first %} aria-current="location"{% endif %}>{{ p[1] }}</a></li>{% endfor %}
+      {% for o in outline %}{% assign p = o | split: "|" %}<li><a href="#{{ p[0] }}">{{ p[1] }}</a></li>{% endfor %}
     </ol>
     </div>
   </nav>
+  {% include lab/hero.html tr=tr %}
+  {% include lab/collaborations.html tr=tr %}
   <div class="lp-main">
     {% include lab/research.html tr=tr %}
     {% include lab/join.html tr=tr %}

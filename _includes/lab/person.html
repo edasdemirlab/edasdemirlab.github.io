@@ -5,5 +5,5 @@
 </div>
   <b>{{ nm }}</b><span>{% if p.year %}{% if p.degree == "PhD" %}{% if tr %}Doktora{% else %}PhD{% endif %}{% elsif p.degree == "MS" %}{% if tr %}Yüksek lisans{% else %}MS{% endif %}{% else %}{% if tr %}Lisans{% else %}BSc{% endif %}{% endif %}, {{ p.year }}{% else %}{% if tr %}{% case p.degree %}{% when "PhD" %}Doktora{% when "BSc" %}Lisans{% else %}Yüksek lisans{% endcase %}{% else %}{% case p.degree %}{% when "PhD" %}PhD student{% when "BSc" %}BSc student{% else %}MS student{% endcase %}{% endif %}{% if p.role and p.role != "" and p.advisor == nil %}, {% if tr %}{{ p.role_tr | default: p.role }}{% else %}{{ p.role }}{% endif %}{% endif %}{% endif %}</span>
   {% if p.topic %}<p>{% if tr %}{{ p.topic_tr | default: p.topic }}{% else %}{{ p.topic }}{% endif %}</p>{% endif %}
-  {% if p.advisor %}<span>{% if tr %}Ana danışman {{ p.advisor }}{% else %}Main advisor {{ p.advisor }}{% endif %}</span>{% endif %}
+  {% if p.advisor %}<span>{% if tr %}Ana danışman: {{ p.advisor }}{% else %}Main advisor: {{ p.advisor }}{% endif %}</span>{% endif %}
 </li>

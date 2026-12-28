@@ -1,6 +1,7 @@
 {% comment %} Teaching page (/courses/ and /tr/dersler/). Courses: _data/courses.yml. Params: tr {% endcomment %}
 {% assign tr = include.tr %}
 <div class="lp tp" id="main" role="main">
+  <div class="lp-side"><aside class="sidebar lp-me" aria-label="{% if tr %}Erdi Daşdemir hakkında{% else %}About Erdi Dasdemir{% endif %}">{% include author-profile.html %}</aside></div>
   <div class="lp-top" id="top">
     {% include lab/slider.html slides=site.data.slides.teaching tr=tr %}
     <div class="lp-top__t"><div><h1>{{ page.title }}</h1>

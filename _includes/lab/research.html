@@ -1,24 +1,30 @@
 {% assign rs = site.data.research %}{% assign lab = site.data.lab %}
 <section class="lp-sec" id="research" data-sec>
-  <h2>{% if tr %}Araştırma{% else %}Research{% endif %}</h2>
-  <p class="lp-lead">{% if tr %}Üzerinde çalıştığımız dört soru. Küçük örnekler tarayıcında çözülür, deneyebilirsin.{% else %}Four questions we work on. The small examples are solved in your browser, so you can try them.{% endif %}</p>
+  {% assign ov = site.data.research_overview %}
+  <h2>{% if tr %}Araştırma alanlarımız{% else %}Research overview{% endif %}</h2>
+  <p class="lp-ov__p">{% if tr %}{{ ov.intro_tr }}{% else %}{{ ov.intro }}{% endif %}</p>
+  <div class="lp-ov">{% for l in ov.lists %}
+    <div><h3 class="lp-h3">{% if tr %}{{ l.title_tr }}{% else %}{{ l.title }}{% endif %}</h3>
+    <ul>{% for x in l.items %}<li><b>{% if tr %}{{ x.name_tr }}{% else %}{{ x.name }}{% endif %}</b><span>{% if tr %}{{ x.text_tr }}{% else %}{{ x.text }}{% endif %}</span></li>{% endfor %}</ul></div>{% endfor %}
+  </div>
+  <h3 class="lp-h3 lp-ex">{% if tr %}Araştırmalarımızdan örnekler{% else %}Examples from our research{% endif %}</h3>
   <div class="lp-qs">
   {% for s in site.data.lab_stories %}<article class="lp-q">
     <div class="lp-demo" data-demo="{{ s.demo }}">
     <canvas width="780" height="520" role="img" aria-label="{% if tr %}{{ s.note_tr }}{% else %}{{ s.note }}{% endif %}"></canvas>
     <div class="lp-demo__bar">
       {% case s.demo %}
-      {% when "fire" %}<button type="button" value="near">{% if tr %}En yakın yangın önce{% else %}Nearest fire first{% endif %}</button><button type="button" value="best">{% if tr %}En iyi plan{% else %}Best plan{% endif %}</button>
+      {% when "fire" %}<button type="button" value="near">{% if tr %}En yakın yangın{% else %}Nearest fire{% endif %}</button><button type="button" value="best">{% if tr %}En iyi plan{% else %}Best plan{% endif %}</button>
       {% when "uav" %}<label>{% if tr %}Risk sınırı{% else %}Risk limit{% endif %}<input type="range" min="0" max="700" step="50" value="250"></label>
-      {% when "front" %}<button type="button" value="0.05,0.75">{% if tr %}Kısa rota iste{% else %}Prefer short{% endif %}</button><button type="button" value="0.8,0.08">{% if tr %}Güvenli rota iste{% else %}Prefer safe{% endif %}</button>
+      {% when "front" %}<button type="button" value="0.05,0.75">{% if tr %}Kısa rota{% else %}Short route{% endif %}</button><button type="button" value="0.8,0.08">{% if tr %}Güvenli rota{% else %}Safe route{% endif %}</button>
       {% when "bus" %}<label>{% if tr %}Daha kısa rota{% else %}Shorter routes{% endif %}<input type="range" min="0" max="1" step="1" value="0"></label>
       {% endcase %}
       <output></output>
     </div>
     </div>
-    <div class="lp-q__t"><h3>{% if tr %}{{ s.title_tr }}{% else %}{{ s.title }}{% endif %}</h3>
+    <div class="lp-q__t"><h4>{% if tr %}{{ s.title_tr }}{% else %}{{ s.title }}{% endif %}</h4>
       <p>{% if tr %}{{ s.text_tr }}{% else %}{{ s.text }}{% endif %}</p>
-      <a class="lp-more" href="#work" data-area="{{ s.key }}">{% if tr %}{{ s.more_tr }}{% else %}{{ s.more }}{% endif %}</a></div>
+      <a class="lp-more" href="#work" data-area="{{ s.key }}">{% if tr %}İlgili yayınlar{% else %}Related papers{% endif %}<span class="visually-hidden">: {% if tr %}{{ s.title_tr }}{% else %}{{ s.title }}{% endif %}</span></a></div>
   </article>{% endfor %}
   </div>
   <div class="lp-work" id="work">
@@ -38,6 +44,6 @@
     <ul>{% for x in lab.alumni %}<li data-themes="{{ x.themes | join: ' ' }}"><div><b class="lp-t">{% if tr %}{{ x.thesis_tr | default: x.thesis }}{% else %}{{ x.thesis }}{% endif %}</b><span class="lp-m">{{ x.name }}, {% if x.degree == "PhD" %}{% if tr %}doktora tezi{% else %}PhD thesis{% endif %}{% else %}{% if tr %}yüksek lisans tezi{% else %}MS thesis{% endif %}{% endif %}, {{ x.year }}{% if x.advisor %}, {% if tr %}ortak danışmanlık, ana danışman {{ x.advisor }}{% else %}co-advised, main advisor {{ x.advisor }}{% endif %}{% endif %}</span>{% include lab_abs.html x=x tr=tr %}</div></li>{% endfor %}
     {% for x in lab.bsc %}<li data-themes="{{ x.themes | join: ' ' }}"><div><b class="lp-t">{% if tr %}{{ x.title_tr | default: x.title }}{% else %}{{ x.title }}{% endif %}</b><span class="lp-m">{{ x.students }}, {% if tr %}lisans projesi{% else %}BSc project{% endif %}, {{ x.year }}</span></div></li>{% endfor %}</ul>
   </div>
-  <p class="lp-none" hidden>{% if tr %}Bu alanda henüz kayıt yok.{% else %}Nothing in this area yet.{% endif %}</p>
+  <p class="lp-none" hidden>{% if tr %}Bu alanda kayıt yok.{% else %}No entries in this area.{% endif %}</p>
   </div>
 </section>

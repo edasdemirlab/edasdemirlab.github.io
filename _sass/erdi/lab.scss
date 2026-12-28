@@ -10,7 +10,7 @@ $lp-red: #b5432c;
 $lp-gold: #e9b949;
 $lp-ink: #17303a;
 $lp-quiet: #4a6169;
-$lp-wide: 1100px;
+$lp-wide: 1024px;
 $lp-r: 10px;
 
 @media (prefers-reduced-motion: no-preference) { html:has(.lp) { scroll-behavior: smooth; } }
@@ -59,12 +59,21 @@ $lp-r: 10px;
 .lp-top__t { display: flex; justify-content: space-between; align-items: center; gap: 20px 48px; padding: 22px 0 24px; p { max-width: 52em; margin-top: 6px; }
   @media (max-width: 760px) { flex-direction: column; align-items: flex-start; } @media (max-width: 600px) { padding: 18px var(--pad) 22px; } }
 
+/* ---------- author panel, same as on the About me page ---------- */
+.lp .lp-me { float: none; width: auto; margin: 0; opacity: 1; .h-card { margin: 0; } a { overflow-wrap: normal; } .author__name a, .author__urls a { color: $lp-ink; &:hover { color: $lp-red; } } .author__avatar img { width: 100%; border-radius: 50%; }
+  .author__name { font-size: 1.15rem; font-weight: 700; } .author__bio p { font-size: 0.84rem; line-height: 1.45; } .author__urls li { font-size: 1em; }
+  @media (min-width: $lp-wide) { padding: 20px 0 14px; border-bottom: 1px solid $lp-line; .author__avatar { display: block; width: 140px; height: auto; } .author__name { margin: 12px 0 2px; } .author__bio p { margin: 0 0 12px; } .author__urls { padding-top: 10px; } }
+  @media (max-width: $lp-wide - 1px) { padding: 14px 0 0; .h-card { padding-bottom: 12px; border: 0; } .author__name { font-size: 1.05rem; } .author__bio p { font-size: 0.8rem; } .author__urls { margin-top: 10px; } } }
+.tp .lp-me { @media (min-width: $lp-wide) { border: 0; } }
+@media (max-width: $lp-wide - 1px) { .lp-side { display: contents; } }
+
 /* ---------- outline: left column on wide screens, bar with a list on small ones ---------- */
 @media (min-width: $lp-wide) {
-  .lp:not(.tp) { display: grid; grid-template-columns: 208px minmax(0, 1fr); gap: 0 44px; border: 0; }
-  .lp:not(.tp) .lp-top, .lp-map, .lp-main { grid-column: 2; min-width: 0; }
+  .lp { display: grid; grid-template-rows: auto auto 1fr; grid-template-columns: 208px minmax(0, 1fr); gap: 0 44px; border: 0; }
+  .lp .lp-top, .lp-map, .lp-main, .tp-g { grid-column: 2; min-width: 0; }
   .lp-main { border-top: 1px solid $lp-line; }
-  .lp-nav { grid-column: 1; grid-row: 1 / span 3; position: sticky; top: 0; align-self: start; padding: 20px 0; }
+  .lp-side { grid-column: 1; grid-row: 1 / span 3; }
+  .lp-nav { position: sticky; top: 0; padding: 12px 0; }
   .lp-nav__btn { display: none; }
   .lp-nav__in { position: relative; }
   .lp-nav__route { position: absolute; left: 0; top: 0;
@@ -92,8 +101,8 @@ $lp-r: 10px;
 /* ---------- four questions, all open ---------- */
 .lp-qs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; margin-top: 18px; @media (max-width: 860px) { grid-template-columns: minmax(0, 1fr); } }
 .lp-q { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; @media (max-width: 420px) { gap: 14px; }
-  h3 { font-size: 18px; margin-bottom: 6px; } p { font-size: 15px; line-height: 1.5; } .lp-more { font-size: 15px; } }
-@media (max-width: 600px) { .lp-q { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 14px; h3 { font-size: 17px; } p { font-size: 14px; } label { width: 100%; } } }
+  h4 { margin: 0 0 6px; font-family: $header-font-family; font-weight: 600; line-height: 1.25; font-size: 18px; } p { font-size: 15px; line-height: 1.5; } .lp-more { font-size: 15px; } }
+@media (max-width: 600px) { .lp-q { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 14px; h4 { font-size: 17px; } p { font-size: 14px; } label { width: 100%; } } }
 .lp-demo {
   canvas { width: 100%; height: auto; aspect-ratio: 3 / 2; background: $lp-deep; border-radius: $lp-r; } }
 .lp-demo[data-demo="front"] canvas { cursor: grab; touch-action: pan-y; }
@@ -102,6 +111,12 @@ $lp-r: 10px;
   label { display: flex; align-items: center; gap: 10px; margin: 0; max-width: 100%; font-size: 14px; font-weight: 600; min-height: 44px; }
   input { flex: 1; min-width: 0; width: 110px; height: 44px; margin: 0; padding: 0; border: 0; background: transparent; box-shadow: none; accent-color: $lp-red; }
   output { width: 100%; min-height: 22px; line-height: 1.4; color: $lp-quiet; } }
+
+/* ---------- research overview: methods and application areas ---------- */
+.lp-ov__p { max-width: 62em; margin-top: 8px !important; }
+.lp-ov { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 44px; margin-top: 14px; @media (max-width: 700px) { grid-template-columns: minmax(0, 1fr); }
+  ul { border-top: 2px solid $lp-teal; } li { padding: 9px 0; border-bottom: 1px solid $lp-line; } b { display: block; font-size: 16px; line-height: 1.4; } span { display: block; font-size: 15px; line-height: 1.45; color: $lp-quiet; } }
+.lp .lp-ex { margin-top: 30px; }
 
 /* ---------- papers, projects, theses ---------- */
 .lp-work { margin-top: 32px; }
@@ -215,7 +230,6 @@ $lp-r: 10px;
   li { border-top: 2px solid $lp-deep; padding-top: 8px !important; } b { font-weight: 600; } p { margin: 2px 0 !important; } span { font-weight: 600; font-size: 15px; } }
 .lp .lp-join + .lp-sec { border-top: 0; }
 .lp-join__c { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr); gap: 0 36px; @media (max-width: 860px) { grid-template-columns: minmax(0, 1fr); } }
-.lp-steps { counter-reset: s; li { counter-increment: s; position: relative; padding: 0 0 8px 24px !important; &:before { content: counter(s) "."; position: absolute; left: 0; top: 0; font-weight: 600; } } }
 
 /* ---------- teaching page ---------- */
 .tp-g { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 56px; padding: 24px 0 12px; border-top: 1px solid $lp-line; @media (max-width: 760px) { grid-template-columns: minmax(0, 1fr); }

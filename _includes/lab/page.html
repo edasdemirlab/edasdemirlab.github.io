@@ -7,6 +7,8 @@
 {% if tr %}{% assign outline = "collaborations|İşbirlikleri,research|Araştırma,join|Ekibe katıl,people|Ekip,events|Etkinlikler ve ziyaretler" | split: "," %}
 {% else %}{% assign outline = "collaborations|Collaborations,research|Research,join|Join the team,people|Team,events|Events and visits" | split: "," %}{% endif %}
 <div class="lp" id="main" role="main">
+  <div class="lp-side">
+  <aside class="sidebar lp-me" aria-label="{% if tr %}Erdi Daşdemir hakkında{% else %}About Erdi Dasdemir{% endif %}">{% include author-profile.html %}</aside>
   <nav class="lp-nav" aria-label="{% if tr %}Bu sayfada{% else %}On this page{% endif %}">
     <button type="button" class="lp-nav__btn" aria-expanded="false" aria-controls="lp-list"><span class="lp-nav__now">{{ page.title }}</span><span class="lp-nav__lab">{% if tr %}Bu sayfada{% else %}On this page{% endif %}</span></button>
     <div class="lp-nav__in" id="lp-list">
@@ -16,6 +18,7 @@
     </ol>
     </div>
   </nav>
+  </div>
   {% include lab/hero.html tr=tr %}
   {% include lab/collaborations.html tr=tr %}
   <div class="lp-main">

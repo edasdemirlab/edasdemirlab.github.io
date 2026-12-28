@@ -184,6 +184,7 @@ coadvised:
 bsc:
   - year: 2026
     students: "Mert Ali Yiğit"
+    photo: "/assets/images/lab/yigit.jpg"
     title: "Maximal covering location for wildfire surveillance: simulation and optimization. Worked 6 months as a TÜBİTAK 3501 scholar. Paper under review (major revision) at International Transactions in Operational Research."
     title_tr: "Orman yangını gözetlemesi için maksimum kapsama yer seçimi: simülasyon ve optimizasyon. 6 ay TÜBİTAK 3501 bursiyeri olarak çalıştı. Makalesi International Transactions in Operational Research dergisinde değerlendirmede (majör revizyon)."
     themes: [fire]

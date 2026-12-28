@@ -99,6 +99,7 @@ alumni:
     degree: "PhD"
     year: 2025
     advisor: "Murat Caner Testik"
+    coadvised: false   # Erdi was not the official co-advisor
     thesis: "Strategic operations research for the missions of unmanned aerial vehicles"
     thesis_tr: "İnsansız hava araçları operasyonları için stratejik harekat araştırması"
     themes: [uav]

@@ -78,7 +78,7 @@ Data analytics, mathematical optimization, multi-objective optimization, evoluti
 - Graduate: EMU679 Advanced Mathematical Modeling in Operations Research, EMU660 Decision Making with Analytics, MUY665 Business Analytics, MUY659 Production and Service Information Systems, MUY698 Term Project.
 - Supervision of graduate students:
   - Completed, advised: M.S. 2
-  - Completed, co-advised: M.S. 2, Ph.D. 1
+  - Completed, co-advised: M.S. 2
   - Ongoing, advised: M.S. 6, Ph.D. 1
   - Ongoing, co-advised: M.S. 2, Ph.D. 1
 
@@ -185,7 +185,7 @@ Konferans listesinin tamamı yukarıdaki [Conferences](#conferences) bölümünd
 - Lisansüstü: EMU679 Yöneylem Araştırmasında İleri Matematiksel Modelleme, EMU660 Analitik ile Karar Verme, MUY665 İş Analitiği, MUY659 Üretim ve Hizmet Bilgi Sistemleri, MUY698 Dönem Projesi.
 - Lisansüstü tez danışmanlığı:
   - Tamamlanan, danışman: Yüksek lisans 2
-  - Tamamlanan, eş danışman: Yüksek lisans 2, Doktora 1
+  - Tamamlanan, eş danışman: Yüksek lisans 2
   - Devam eden, danışman: Yüksek lisans 6, Doktora 1
   - Devam eden, eş danışman: Yüksek lisans 2, Doktora 1
 

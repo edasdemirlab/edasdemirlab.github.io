@@ -2,9 +2,9 @@
 {% assign tr = include.tr %}
 <div class="sld" role="group" aria-roledescription="{% if tr %}slayt gösterisi{% else %}carousel{% endif %}" aria-label="{% if tr %}Fotoğraflar{% else %}Photos{% endif %}">
   <div class="sld__track" tabindex="0" role="group" aria-label="{% if tr %}Fotoğraflar, kaydırılabilir{% else %}Photos, scrollable{% endif %}">
-    {% for s in include.slides %}{% if tr %}{% assign cap = s.text_tr %}{% else %}{% assign cap = s.text %}{% endif %}<figure class="sld__s">
-      <picture><source media="(max-width: 700px)" srcset="{{ '/assets/images/lab/slides/' | append: s.file | append: '_m.jpg' | relative_url }}" width="900" height="600"><img src="{{ '/assets/images/lab/slides/' | append: s.file | append: '.jpg' | relative_url }}" width="1600" height="582" alt=""{% unless forloop.first %} loading="lazy"{% endunless %}></picture>
-      <figcaption>{{ cap }}</figcaption>
+    {% for s in include.slides %}{% if tr %}{% assign cap = s.text_tr %}{% assign alt = s.alt_tr %}{% else %}{% assign cap = s.text %}{% assign alt = s.alt %}{% endif %}<figure class="sld__s">
+      <picture><source media="(max-width: 700px)" srcset="{{ '/assets/images/lab/slides/' | append: s.file | append: '_m.jpg' | relative_url }}" width="900" height="600"><img src="{{ '/assets/images/lab/slides/' | append: s.file | append: '.jpg' | relative_url }}" width="1600" height="582" alt="{{ alt }}"{% unless forloop.first %} loading="lazy"{% endunless %}></picture>
+      {% if cap %}<figcaption>{{ cap }}</figcaption>{% endif %}
     </figure>{% endfor %}
   </div>
   <div class="sld__bar" hidden>

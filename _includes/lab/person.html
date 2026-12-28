@@ -1,11 +1,9 @@
-{% comment %} One person. Params: p (entry of lab.yml), tr {% endcomment %}
-{% assign p = include.p %}{% assign parts = p.name | split: " " %}
-<li class="lp-person">
-  {% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" width="112" height="112" alt="" loading="lazy">{% else %}<span class="lp-ini" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>{% endif %}
-  <div>
-    <b>{% if p.link and p.link != "" %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</b>
-    <span class="lp-deg">{% if tr %}{% case p.degree %}{% when "PhD" %}Doktora{% when "BSc" %}Lisans{% else %}Yüksek lisans{% endcase %}{% else %}{% case p.degree %}{% when "PhD" %}PhD student{% when "BSc" %}BSc student{% else %}MS student{% endcase %}{% endif %}{% if p.advisor %}{% if tr %}, ana danışman {{ p.advisor }}{% else %}, main advisor {{ p.advisor }}{% endif %}{% elsif p.role and p.role != "" %}, {% if tr %}{{ p.role_tr | default: p.role }}{% else %}{{ p.role }}{% endif %}{% endif %}</span>
-    <span class="lp-topic">{% if tr %}{{ p.topic_tr | default: p.topic }}{% else %}{{ p.topic }}{% endif %}</span>
-    {% include lab_abs.html x=p tr=tr %}
-  </div>
+{% comment %} One person on the team wall. Params: p (entry of lab.yml), tr {% endcomment %}
+{% assign p = include.p %}{% assign nm = p.name | default: p.students %}{% assign parts = nm | split: " " %}
+<li class="tm">
+  <div class="tm__ph">{% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" width="400" height="400" alt="" loading="lazy">{% else %}<svg class="tm__ini" viewBox="0 0 200 200" aria-hidden="true"><path d="M-10 60L46 34L112 58L168 22L214 70M46 34L30 128L96 176L112 58M168 22L174 118L96 176M30 128L-10 168M174 118L214 150"/><g><circle cx="46" cy="34" r="5"/><circle cx="112" cy="58" r="5"/><circle cx="168" cy="22" r="5"/><circle cx="30" cy="128" r="5"/><circle cx="96" cy="176" r="5"/><circle cx="174" cy="118" r="5"/></g><text x="100" y="122" text-anchor="middle">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</text></svg>{% endif %}
+</div>
+  <b>{{ nm }}</b><span>{% if p.year %}{% if p.degree == "MS" %}{% if tr %}Yüksek lisans{% else %}MS{% endif %}{% else %}{% if tr %}Lisans{% else %}BSc{% endif %}{% endif %}, {{ p.year }}{% else %}{% if tr %}{% case p.degree %}{% when "PhD" %}Doktora{% when "BSc" %}Lisans{% else %}Yüksek lisans{% endcase %}{% else %}{% case p.degree %}{% when "PhD" %}PhD student{% when "BSc" %}BSc student{% else %}MS student{% endcase %}{% endif %}{% if p.role and p.role != "" and p.advisor == nil %}, {% if tr %}{{ p.role_tr | default: p.role }}{% else %}{{ p.role }}{% endif %}{% endif %}{% endif %}</span>
+  {% if p.topic %}<p>{% if tr %}{{ p.topic_tr | default: p.topic }}{% else %}{{ p.topic }}{% endif %}</p>{% endif %}
+  {% if p.advisor %}<span>{% if tr %}Ana danışman {{ p.advisor }}{% else %}Main advisor {{ p.advisor }}{% endif %}</span>{% endif %}
 </li>

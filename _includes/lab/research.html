@@ -3,11 +3,7 @@
   <h2>{% if tr %}Araştırma{% else %}Research{% endif %}</h2>
   <p class="lp-lead">{% if tr %}Üzerinde çalıştığımız dört soru. Küçük örnekler tarayıcında çözülür, deneyebilirsin.{% else %}Four questions we work on. The small examples are solved in your browser, so you can try them.{% endif %}</p>
   <div class="lp-qs">
-  {% for s in site.data.lab_stories %}<div class="lp-q{% if forloop.first %} is-on{% endif %}">
-    <h3><button type="button" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="q-{{ s.key }}">{% if tr %}{{ s.title_tr }}{% else %}{{ s.title }}{% endif %}</button></h3>
-    <div class="lp-q__t" id="q-{{ s.key }}"><p>{% if tr %}{{ s.text_tr }}{% else %}{{ s.text }}{% endif %}</p>
-      <p class="lp-m">{% if tr %}Yöntem: {{ s.method_tr }}{% else %}Method: {{ s.method }}{% endif %}</p>
-      <a class="lp-more" href="#work" data-area="{{ s.key }}">{% if tr %}{{ s.more_tr }}{% else %}{{ s.more }}{% endif %}</a></div>
+  {% for s in site.data.lab_stories %}<article class="lp-q">
     <div class="lp-demo" data-demo="{{ s.demo }}">
     <canvas width="780" height="520" role="img" aria-label="{% if tr %}{{ s.note_tr }}{% else %}{{ s.note }}{% endif %}"></canvas>
     <div class="lp-demo__bar">
@@ -19,9 +15,11 @@
       {% endcase %}
       <output></output>
     </div>
-    <p class="lp-demo__note">{% if tr %}{{ s.note_tr }}{% else %}{{ s.note }}{% endif %}</p>
     </div>
-  </div>{% endfor %}
+    <div class="lp-q__t"><h3>{% if tr %}{{ s.title_tr }}{% else %}{{ s.title }}{% endif %}</h3>
+      <p>{% if tr %}{{ s.text_tr }}{% else %}{{ s.text }}{% endif %}</p>
+      <a class="lp-more" href="#work" data-area="{{ s.key }}">{% if tr %}{{ s.more_tr }}{% else %}{{ s.more }}{% endif %}</a></div>
+  </article>{% endfor %}
   </div>
   <div class="lp-work" id="work">
   <div class="lp-tools">

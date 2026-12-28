@@ -24,15 +24,6 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('is-open')) { menu(false); btn.focus(); } });
   document.addEventListener('click', function (e) { if (!nav.contains(e.target)) menu(false); });
 
-  // four questions: one is open at a time
-  var qs = [].slice.call(root.querySelectorAll('.lp-q'));
-  qs.forEach(function (q) {
-    q.querySelector('button').addEventListener('click', function () {
-      qs.forEach(function (o) { var on = o === q; o.classList.toggle('is-on', on); o.querySelector('button').setAttribute('aria-expanded', String(on)); });
-      window.dispatchEvent(new Event('resize')); // the example in the opened block can measure its canvas now
-    });
-  });
-
   // papers, projects and theses: one list at a time, first items, then a button for the rest
   var LIMIT = window.innerWidth < 700 ? 3 : 4, area = 'all', kind = 'publications', groups = [].slice.call(root.querySelectorAll('.lp-group'));
   var tabs = [].slice.call(root.querySelectorAll('.lp-tabs button')), filter = root.querySelector('.lp-filter select'), none = root.querySelector('.lp-none');
@@ -66,6 +57,7 @@
   function hash() {
     var el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!el) return;
     if (el.tagName === 'DETAILS') el.open = true;
+    if (el.dataset.city && window.collabMap) window.collabMap(el.dataset.city, el.id);
     if (el.classList.contains('lp-group')) { kind = el.id; el.classList.add('is-all'); list(); }
     el.scrollIntoView({ behavior: 'instant' });
   }
@@ -73,6 +65,7 @@
   root.addEventListener('click', function (e) { // links to a closed block open it (the theme's scroll script does not fire hashchange)
     var a = e.target.closest('a[href^="#"]'), el = a && a.hash.length > 1 && document.getElementById(a.hash.slice(1));
     if (el && el.tagName === 'DETAILS') el.open = true;
+    if (el && el.dataset.city && window.collabMap) window.collabMap(el.dataset.city, el.id);
   });
   if (location.hash && 'ResizeObserver' in window) { // keep the target in place while photos above it load, until the visitor scrolls
     var ro = new ResizeObserver(hash), stop = function () { ro.disconnect(); }; ro.observe(root);

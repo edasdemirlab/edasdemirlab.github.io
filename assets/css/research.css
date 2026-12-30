@@ -2,11 +2,6 @@
 .field .field-contact .field-inner {align-items:center;grid-template-columns:1fr 1.08fr}
 .field .invite-copy {gap:24px}
 .field .invite-copy p {margin:5px 0 8px}
-.field .mini-map {display:block;width:100%;border:1px solid #ffffff40;border-radius:12px;overflow:hidden;color:white;background:#0b353d;text-decoration:none}
-.field .mini-map img {display:block;width:100%;height:auto;margin:0}
-.field .mini-map span {display:flex;align-items:center;justify-content:space-between;padding:9px 18px;background:#0b353d;font:600 16px/1.4 var(--ui)}
-.field .mini-map b {font-size:23px;color:#ffc991}
-.field .mini-map:is(:hover,:focus-visible) {border-color:#ffc991;color:#ffc991}
 #main.lp.lab {display:block;padding:0 0 30px;font-family:var(--ui);color:var(--ink)}
 .lab .lp-main {border:0}
 .lab .research-hero {background:var(--paper);border-radius:14px}

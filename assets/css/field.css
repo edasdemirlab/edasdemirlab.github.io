@@ -33,6 +33,9 @@
 .field h1 {font-size:clamp(56px,6.3vw,96px);font-weight:600;letter-spacing:-.049em;margin:14px 0 6px}
 .field .field-role {font:500 clamp(18px,1.52vw,23px)/1.4 var(--ui);color:var(--pine)}
 .field .field-bio {max-width:59ch;font-size:clamp(17px,1.3vw,19px);line-height:1.65;margin:22px 0 26px}
+.field .field-bio:has(+.field-bio-more) {margin-bottom:0}
+.field .field-bio.field-bio-more {margin-top:14px}
+.field-bio a {color:var(--pine);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .field-buttons,.field-links,.field-profiles {display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px}
 .field-buttons a,.field-links a,.field-title a,.field-teach {font:600 15px/1.5 var(--ui);color:var(--pine);text-decoration:none}
 .field-buttons a.field-primary {display:flex;gap:20px;align-items:center;border-radius:6px;background:var(--pine);color:#fff;padding:13px 21px}

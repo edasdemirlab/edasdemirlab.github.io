@@ -11,6 +11,7 @@ layout: default
         <h1>{% if tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}</h1>
         <p class="field-role">{% if tr %}Dr. Öğr. Üyesi, Endüstri Mühendisliği{% else %}Assistant Professor of Industrial Engineering{% endif %}</p>
         <p class="field-bio">{{ page.intro }}</p>
+        {% for t in page.intro_more %}<p class="field-bio field-bio-more">{{ t }}</p>{% endfor %}
         <div class="field-buttons">
           <a class="field-primary" href="#examples">{% if tr %}Araştırma alanlarım{% else %}Explore my research{% endif %}<span aria-hidden="true">↓</span></a>
           <a href="{{ page.cv }}">{% if tr %}Özgeçmiş{% else %}View CV{% endif %} <small>(PDF)</small> <span aria-hidden="true">↗</span></a>

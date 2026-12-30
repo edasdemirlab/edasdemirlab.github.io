@@ -1,8 +1,11 @@
-<div class="lp-top" id="top">
-  {% include lab/slider.html slides=site.data.slides.lab tr=tr %}
-  <div class="lp-top__t">
-    <div><h1>{{ page.title }}</h1>
-    <p>{{ page.excerpt }} {% if tr %}Ekibimiz Hacettepe Yöneylem Araştırması ve Analitik Yöntemler Laboratuvarı'nın (HORAL) bir parçası.{% else %}The team is part of the Hacettepe Operations Research and Analytics Lab (HORAL).{% endif %}</p></div>
-    <a class="lp-btn" href="#join">{% if tr %}Ekibe katıl{% else %}Join the team{% endif %}</a>
+<div class="research-hero" id="top">
+  <div class="field-inner">
+    <div>
+      <h1>{% if tr %}Hacettepe’de Yöneylem Araştırması{% else %}Operations research at Hacettepe{% endif %}</h1>
+      <p>{% if tr %}Öğrencilerimiz ve proje ortaklarımızla birlikte, sınırlı kaynaklarla hangi işin ne zaman, nerede ve nasıl yapılacağına karar vermek için modeller geliştiriyoruz.{% else %}We work with students and research partners to decide how to allocate limited resources, plan routes and schedule work when objectives compete.{% endif %}</p>
+      <div class="hero-actions"><a class="lp-btn lp-btn--dark" href="#join">{% if tr %}Tez olanakları{% else %}Thesis opportunities{% endif %} ↓</a>
+      <a href="#collaborations">{% if tr %}Birlikte çalışalım{% else %}Collaborate with us{% endif %} ↓</a></div>
+    </div>
+    {% include lab/slider.html slides=site.data.slides.lab compact=true tr=tr %}
   </div>
 </div>

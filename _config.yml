@@ -292,6 +292,12 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # Keep the original bilingual CV intact.
+  - scope:
+      path: "_pages/personal.md"
+      type: pages
+    values:
+      translation: /tr/hakkimda/
   # research group pages (English)
   - scope:
       path: "_pages/lab"

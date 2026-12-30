@@ -1,9 +1,10 @@
-{% comment %} One person on the team wall. Params: p (entry of lab.yml), tr {% endcomment %}
 {% assign p = include.p %}{% assign nm = p.name | default: p.students %}{% assign parts = nm | split: " " %}
-<li class="tm">
-  <div class="tm__ph">{% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" width="400" height="400" alt="" loading="lazy">{% else %}<svg class="tm__ini" viewBox="0 0 200 200" aria-hidden="true"><path d="M-10 60L46 34L112 58L168 22L214 70M46 34L30 128L96 176L112 58M168 22L174 118L96 176M30 128L-10 168M174 118L214 150"/><g><circle cx="46" cy="34" r="5"/><circle cx="112" cy="58" r="5"/><circle cx="168" cy="22" r="5"/><circle cx="30" cy="128" r="5"/><circle cx="96" cy="176" r="5"/><circle cx="174" cy="118" r="5"/></g><text x="100" y="122" text-anchor="middle">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</text></svg>{% endif %}
-</div>
-  <b>{{ nm }}</b><span>{% if p.year %}{% if p.degree == "PhD" %}{% if tr %}Doktora{% else %}PhD{% endif %}{% elsif p.degree == "MS" %}{% if tr %}Yüksek lisans{% else %}MS{% endif %}{% else %}{% if tr %}Lisans{% else %}BSc{% endif %}{% endif %}, {{ p.year }}{% else %}{% if tr %}{% case p.degree %}{% when "PhD" %}Doktora{% when "BSc" %}Lisans{% else %}Yüksek lisans{% endcase %}{% else %}{% case p.degree %}{% when "PhD" %}PhD student{% when "BSc" %}BSc student{% else %}MS student{% endcase %}{% endif %}{% if p.role and p.role != "" and p.advisor == nil %}, {% if tr %}{{ p.role_tr | default: p.role }}{% else %}{{ p.role }}{% endif %}{% endif %}{% endif %}</span>
-  {% if p.topic %}<p>{% if tr %}{{ p.topic_tr | default: p.topic }}{% else %}{{ p.topic }}{% endif %}</p>{% endif %}
-  {% if p.advisor %}<span>{% if p.coadvised == false %}{% if tr %}Danışman{% else %}Advisor{% endif %}{% elsif tr %}Ana danışman{% else %}Main advisor{% endif %}: {{ p.advisor }}</span>{% endif %}
+<li class="tree-person"{% if p.anchor and p.topic %} id="{{ p.anchor }}"{% endif %}>
+  <div class="tree-frame" aria-hidden="true">{% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" width="150" height="150" loading="lazy" alt="">{% else %}<span>{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>{% endif %}</div>
+  <div class="tree-copy">
+    <h4>{{ nm }}</h4>
+    <small>{% if tr %}{% case p.degree %}{% when "PhD" %}Doktora{% when "MS" %}Yüksek lisans{% else %}Lisans{% endcase %}{% else %}{{ p.degree | default: "BSc" }}{% endif %}{% if p.year %} · {{ p.year }}{% elsif p.advisor %} · {% if tr %}Ortak danışmanlık{% else %}Co-advised{% endif %}{% elsif p.role %} · {% if tr %}{{ p.role_tr }}{% else %}{{ p.role }}{% endif %}{% endif %}</small>
+    {% if p.topic %}<p>{% if tr %}{{ p.topic_tr | default: p.topic }}{% else %}{{ p.topic }}{% endif %}</p>{% endif %}
+    {% if p.advisor %}<div class="tree-advisor">{% if p.coadvised == false %}{% if tr %}Danışman{% else %}Advisor{% endif %}{% elsif tr %}Ana danışman{% else %}Main advisor{% endif %} · {{ p.advisor }}</div>{% endif %}
+  </div>
 </li>

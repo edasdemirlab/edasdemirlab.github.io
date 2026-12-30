@@ -21,7 +21,7 @@
   <{{ tag }} class="lp-ev" id="ev-v{{ idx }}"><{{ st }}{% if st == "div" %} class="lp-ev__s"{% endif %}><b>{% if tr %}{{ v.name_tr | default: v.name }}{% else %}{{ v.name }}{% endif %}</b><small>{% if tr %}{{ v.place_tr | default: v.place }}, {{ v.date_tr | default: v.date }}{% else %}{{ v.place }}, {{ v.date }}{% endif %}</small></{{ st }}>
     {% if tag == "details" %}<div class="lp-ev__b">
       {% if v.text %}<p>{% if tr %}{{ v.text_tr | default: v.text }}{% else %}{{ v.text }}{% endif %}</p>{% endif %}
-      {% if cb %}<a class="lp-more" href="#c-{{ cb.partner | slugify: 'latin' }}">{% if tr %}Bu işbirliği hakkında{% else %}About this collaboration{% endif %}</a>{% endif %}
+      {% if cb %}<a class="lp-more" href="#c-{{ cb.partner | slugify: 'latin' }}">{% if tr %}Bu iş birliği hakkında{% else %}About this collaboration{% endif %}</a>{% endif %}
       {% if v.photos %}<div class="lp-strip">{% for ph in v.photos %}<a href="{{ ph.src | relative_url }}"><img src="{{ ph.src | relative_url }}" alt="{% if tr %}{{ ph.alt_tr | default: ph.alt }}{% else %}{{ ph.alt }}{% endif %}" loading="lazy"></a>{% endfor %}</div>{% endif %}
     </div>{% endif %}
   </{{ tag }}>

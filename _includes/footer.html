@@ -18,4 +18,5 @@
   </ul>
 </div>
 
-<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }} · Department of Industrial Engineering, Hacettepe University · Built with <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> and <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a></div>
+{% if page.locale contains 'tr' %}<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} Erdi Daşdemir · Hacettepe Üniversitesi Endüstri Mühendisliği Bölümü · <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> ve <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a> ile hazırlandı</div>
+{% else %}<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }} · Department of Industrial Engineering, Hacettepe University · Built with <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> and <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a></div>{% endif %}

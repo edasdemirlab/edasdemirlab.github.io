@@ -1,7 +1,21 @@
 # Research Team (Araştırma Ekibi) of Erdi Daşdemir, part of HORAL. Do not add emails or phone numbers.
 # photo: put a square image in /assets/images/lab/ and write its path. Empty = initials.
+research_groups:
+  - key: fire
+    name: "Fire safety and evacuation"
+    name_tr: "Yangın güvenliği ve tahliye"
+  - key: logistics
+    name: "Industrial logistics"
+    name_tr: "Endüstriyel lojistik"
+  - key: analytics
+    name: "Analytics and optimization"
+    name_tr: "Analitik ve optimizasyon"
+  - key: uav
+    name: "UAV routing and scheduling"
+    name_tr: "İHA rotalama ve çizelgeleme"
 current:
   - name: "Mustafa Erdem Bakır"
+    branch: uav
     degree: "PhD"
     start: ""
     topic: "Decision support system for UAV scheduling"
@@ -12,6 +26,7 @@ current:
     photo: ""
     link: ""
   - name: "Hüseyin Emre Bacak"
+    branch: fire
     degree: "MS"
     start: ""
     topic: "A multi-objective evolutionary algorithm with an application to bi-objective wildfire suppression"
@@ -22,6 +37,7 @@ current:
     photo: "/assets/images/lab/bacak.jpg"
     link: ""
   - name: "Ömer Furkan Demirci"
+    branch: analytics
     degree: "MS"
     start: ""
     topic: "Reducing the search space in combinatorial optimization problems via machine learning-guided variable fixing and reinforcement learning"
@@ -32,6 +48,8 @@ current:
     photo: "/assets/images/lab/demirci.jpg"
     link: ""
   - name: "Eda Gönen"
+    branch: analytics
+    anchor: film-scheduling
     degree: "MS"
     start: ""
     topic: "Decision support in film release planning: broadcast timeline placement based on audience measurement forecasting"
@@ -42,6 +60,7 @@ current:
     photo: ""
     link: ""
   - name: "Ahmet Taha Karakaya"
+    branch: logistics
     degree: "MS"
     start: ""
     topic: "Operations research approaches for the optimization of logistics processes on construction sites"
@@ -52,6 +71,7 @@ current:
     photo: "/assets/images/lab/karakaya.jpg"
     link: ""
   - name: "Murat Seçmen"
+    branch: logistics
     degree: "MS"
     start: ""
     topic: "Multi-objective in-plant logistics optimization in multi-product manufacturing facilities"
@@ -62,6 +82,7 @@ current:
     photo: "/assets/images/lab/secmen.jpg"
     link: ""
   - name: "Mert Yıldız"
+    branch: analytics
     degree: "MS"
     start: ""
     topic: "Profit optimization for combined cycle natural gas turbine power plants"
@@ -72,6 +93,7 @@ current:
     photo: "/assets/images/lab/yildiz.jpg"
     link: ""
   - name: "Yarkın Özkütük"
+    branch: fire
     degree: "BSc"
     role: "TÜBİTAK 3501 scholar"
     role_tr: "TÜBİTAK 3501 bursiyeri"
@@ -107,6 +129,7 @@ alumni:
     abstract_tr: "İnsansız hava araçları (İHA'lar), modern harp sahasının en kritik unsurlarından biri haline gelmiş, tartışma konusu olan çevrelerde keşif görevlerinden hassas vuruş kabiliyetine sahip otonom sistemlere dönüşmüştür. İHA görevleri karmaşıklaştıkça—koordinasyon, tehditten kaçınma ve gerçek zamanlı uyarlanabilirlik gereksinimleri arttıkça—geleneksel planlama araçları operasyonel ihtiyaçlara cevap veremez hale gelmiştir. Bu tez, radar tehditleri, mühimmat uyumluluğu, faydalı yük sınırlamaları ve dinamik kaynak tahsisi gibi kısıtlar altında, tekli ve çoklu İHA görev planlamasını ele alan, kesin optimizasyon ile sezgisel yöntemleri birleştiren bütünleşik bir çözüm çerçevesi sunmaktadır. Çalışma, ilk olarak tekli İHA görev planlaması için karma tamsayılı programlama (KTP) modeli geliştirmekte ve rota seçimleri ile radar tehditlerinden kaçınmayı, homojen olmayan Poisson süreci temelli yenilikçi bir stokastik risk modeliyle bütünleştirmektedir. Bu yapı, çoklu İHA'ların ortak görev planlamasını sağlayan bir filo düzeyi KTP modeline genişletilmiştir. Ölçeklenebilirlik ve yanıt verme kabiliyetini artırmak amacıyla, biri özel kümeleme algoritmasına (Clustered), diğeri ise k-Means tabanlı yaklaşıma dayanan iki farklı sezgisel yöntem önerilmiş ve her bir küme için bağımsız KTP modelleri çözülmüştür. Farklı görev senaryoları üzerinde yapılan kapsamlı sayısal deneyler ile çözüm kalitesi, çözüm süresi ve operasyonel uygulanabilirlik açısından yöntemlerin karşılaştırmalı analizleri yapılmıştır. Sonuçlar, filo temelli KTP modelinin küçük ve orta ölçekli problemler için en yüksek çözüm kalitesini sunduğunu; ancak zaman kısıtlı senaryolarda Clustered ve KMeans yöntemlerinin güçlü ve ölçeklenebilir alternatifler olarak öne çıktığını göstermektedir. Tez, düşman tehdidi altındaki görev ortamlarında karar desteği sağlamak üzere geliştirilen, uçtan uca bir modelleme ve simülasyon yaklaşımıyla literatüre katkı sağlamaktadır."
     photo: ""
   - name: "Mehmet Demir"
+    anchor: earthquake-thesis
     degree: "MS"
     year: 2025
     thesis: "Demand prediction and resource allocation optimization based on online behavioral data in natural disasters: An application to the 2023 Kahramanmaraş earthquakes"
@@ -138,6 +161,7 @@ alumni:
 # Co-advised students (Erdi is co-advisor). Same fields as current, plus advisor (main advisor) and status ("ongoing" or a graduation year).
 coadvised:
   - name: "Burcu Altunoğlu Akınet"
+    branch: fire
     degree: "PhD"
     advisor: "Çağrı Koç"
     status: "ongoing"
@@ -151,6 +175,7 @@ coadvised:
     photo: "/assets/images/lab/altunoglu.jpg"
     link: ""
   - name: "İrem Çatalkaya"
+    branch: logistics
     degree: "MS"
     advisor: "Diclehan Tezcaner Öztürk"
     status: "ongoing"
@@ -164,6 +189,7 @@ coadvised:
     photo: "/assets/images/lab/catalkaya.jpg"
     link: ""
   - name: "Nimet Sevinç"
+    branch: uav
     degree: "MS"
     advisor: "Diclehan Tezcaner Öztürk"
     status: "ongoing"

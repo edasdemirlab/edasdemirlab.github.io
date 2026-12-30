@@ -1,6 +1,8 @@
 # The four research examples on the lab page. demo: name of the example in assets/js/lab-demos.js.
 # paper: title of an entry in research.yml (the link, venue and award come from there).
 - key: fire
+  label: "Wildfire response"
+  label_tr: "Yangına müdahale"
   demo: fire
   title: "Firefighting with a UAV fleet"
   title_tr: "İHA filosuyla yangın söndürme"
@@ -12,6 +14,8 @@
   note: "Two UAVs and seven fires. The clock shows the time left before a fire spreads."
   note_tr: "İki İHA ve yedi yangın. Saat, yangının yayılmasına kalan süreyi gösterir."
 - key: uav
+  label: "UAV missions"
+  label_tr: "İHA görevleri"
   demo: uav
   title: "Information collection with UAVs"
   title_tr: "İHA ile bilgi toplama"
@@ -23,6 +27,8 @@
   note: "Move the slider. Bigger circles hold more information, red areas are watched by radar."
   note_tr: "Kaydırıcıyı oynat. Büyük dairelerde daha çok bilgi var, kırmızı alanları radar izliyor."
 - key: mo
+  label: "Route trade-offs"
+  label_tr: "Rota seçenekleri"
   demo: front
   title: "Multi-objective route planning"
   title_tr: "Çok amaçlı rota planlama"
@@ -34,6 +40,8 @@
   note: "Drag the red target. An evolutionary algorithm moves the solutions toward it."
   note_tr: "Kırmızı hedefi sürükle. Evrimsel algoritma çözümleri ona doğru taşır."
 - key: industry
+  label: "Employee shuttles"
+  label_tr: "Personel servisleri"
   demo: bus
   title: "Employee transportation"
   title_tr: "Personel taşıma"

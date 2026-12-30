@@ -1,15 +1,26 @@
 {% assign rs = site.data.research %}{% assign lab = site.data.lab %}
 <section class="lp-sec" id="research" data-sec>
   {% assign ov = site.data.research_overview %}
-  <h2>{% if tr %}Araştırma alanlarımız{% else %}Research overview{% endif %}</h2>
-  <p class="lp-ov__p">{% if tr %}{{ ov.intro_tr }}{% else %}{{ ov.intro }}{% endif %}</p>
-  <div class="lp-ov">{% for l in ov.lists %}
-    <div><h3 class="lp-h3">{% if tr %}{{ l.title_tr }}{% else %}{{ l.title }}{% endif %}</h3>
-    <ul>{% for x in l.items %}<li><b>{% if tr %}{{ x.name_tr }}{% else %}{{ x.name }}{% endif %}</b><span>{% if tr %}{{ x.text_tr }}{% else %}{{ x.text }}{% endif %}</span></li>{% endfor %}</ul></div>{% endfor %}
+  <h2>{% if tr %}Araştırma yöntemlerimiz{% else %}Our methods{% endif %}</h2>
+  <ul class="method-gallery">
+    {% for m in ov.methods %}<li>
+      <img src="/assets/images/method-{{ m.icon }}.webp" alt="" width="290" height="290">
+      <h3>{% if tr %}{{ m.name_tr }}{% else %}{{ m.name }}{% endif %}</h3>
+      <p>{% if tr %}{{ m.text_tr }}{% else %}{{ m.text }}{% endif %}</p>
+    </li>{% endfor %}
+  </ul>
+  <div class="method-context">
+    <div><h3>{% if tr %}Uygulama alanları{% else %}Application areas{% endif %}</h3>
+    <p>{% if tr %}Orman yangınlarına müdahale ve erken tespit, İHA görev planlama, fabrika ve şantiye lojistiği, personel taşımacılığı, çizelgeleme, enerji üretimi, sağlık hizmetleri ve afet yönetimi.{% else %}Wildfire detection and response, UAV mission planning, factory and construction logistics, employee transportation, scheduling, power generation, health care and disaster relief.{% endif %}</p></div>
+    <div><h3>{% if tr %}Yazılımlar{% else %}Tools{% endif %}</h3><p>Python, R, Gurobi</p></div>
   </div>
-  <h3 class="lp-h3 lp-ex">{% if tr %}Araştırmalarımızdan örnekler{% else %}Examples from our research{% endif %}</h3>
+  <h2 id="problems">{% if tr %}Örnek problemler{% else %}Example problems{% endif %}</h2>
+  <div class="study-picker" role="group" aria-label="{% if tr %}Araştırma örnekleri{% else %}Research examples{% endif %}" hidden>
+    {% for s in site.data.lab_stories %}<button type="button" aria-controls="example-{{ s.key }}" aria-pressed="false">{% if tr %}{{ s.label_tr }}{% else %}{{ s.label }}{% endif %}</button>{% endfor %}
+    <button type="button" aria-controls="example-others" aria-pressed="false">{% if tr %}Diğerleri{% else %}Others{% endif %}</button>
+  </div>
   <div class="lp-qs">
-  {% for s in site.data.lab_stories %}<article class="lp-q">
+  {% for s in site.data.lab_stories %}<article class="lp-q" id="example-{{ s.key }}">
     <div class="lp-demo" data-demo="{{ s.demo }}">
     <canvas width="780" height="520" role="img" aria-label="{% if tr %}{{ s.note_tr }}{% else %}{{ s.note }}{% endif %}"></canvas>
     <div class="lp-demo__bar">
@@ -19,15 +30,31 @@
       {% when "front" %}<button type="button" value="0.05,0.75">{% if tr %}Kısa rota{% else %}Short route{% endif %}</button><button type="button" value="0.8,0.08">{% if tr %}Güvenli rota{% else %}Safe route{% endif %}</button>
       {% when "bus" %}<label>{% if tr %}Daha kısa rota{% else %}Shorter routes{% endif %}<input type="range" min="0" max="1" step="1" value="0"></label>
       {% endcase %}
-      <output></output>
+      <output aria-live="polite"></output>
     </div>
+    <p class="field-note">{% if tr %}Küçük ölçekli örnek. {{ s.note_tr }}{% else %}Illustrative example. {{ s.note }}{% endif %}</p>
     </div>
-    <div class="lp-q__t"><h4>{% if tr %}{{ s.title_tr }}{% else %}{{ s.title }}{% endif %}</h4>
+    <div class="lp-q__t"><h3>{% if tr %}{{ s.title_tr }}{% else %}{{ s.title }}{% endif %}</h3>
       <p>{% if tr %}{{ s.text_tr }}{% else %}{{ s.text }}{% endif %}</p>
+      <p class="field-method">{% if tr %}{{ s.method_tr }}{% else %}{{ s.method }}{% endif %}</p>
+      {% assign source_paper = rs.papers | where: "title", s.paper | first %}
+      {% if source_paper.link %}<a class="lp-more" href="{{ source_paper.link }}">{% if tr %}Makaleyi oku{% else %}Read the paper{% endif %} <span class="visually-hidden">{{ source_paper.title }}</span> ↗</a> {% endif %}
       <a class="lp-more" href="#work" data-area="{{ s.key }}">{% if tr %}İlgili yayınlar{% else %}Related papers{% endif %}<span class="visually-hidden">: {% if tr %}{{ s.title_tr }}{% else %}{{ s.title }}{% endif %}</span></a></div>
   </article>{% endfor %}
+  <article class="lp-q other-studies" id="example-others">
+    <div><h3>{% if tr %}Deprem sonrası yardım{% else %}Earthquake relief{% endif %}</h3>
+    <p>{% if tr %}Sahadan yeterli bilgi gelmeden hangi bölgelere ne kadar yardım göndermeliyiz?{% else %}How much aid should each region receive before reliable field reports arrive?{% endif %}</p>
+    <a href="#earthquake-thesis" data-thesis>{% if tr %}Mehmet Demir’in tezi{% else %}Mehmet Demir’s thesis{% endif %} →</a></div>
+    <div><h3>{% if tr %}Sağlık hizmetleri{% else %}Hospital quality{% endif %}</h3>
+    <p>{% if tr %}Uzmanların farklı görüşlerini dikkate alarak hangi iyileştirme projelerine öncelik verebiliriz?{% else %}How can a hospital rank improvement projects when experts disagree about priorities?{% endif %}</p>
+    <a href="https://doi.org/10.1097/QMH.0000000000000119">{% if tr %}Makaleyi oku{% else %}Read the paper{% endif %} ↗</a></div>
+    <div><h3>{% if tr %}Yayın planlama{% else %}Film scheduling{% endif %}</h3>
+    <p>{% if tr %}İzleyici tahminlerini kullanarak her film için en uygun yayın saatini nasıl seçebiliriz?{% else %}How can a broadcaster use audience forecasts to choose time slots for films?{% endif %}</p>
+    <a href="#film-scheduling">{% if tr %}Eda Gönen’in çalışması{% else %}Eda Gönen’s research{% endif %} →</a></div>
+  </article>
   </div>
   <div class="lp-work" id="work">
+  <h2>{% if tr %}Yayınlar, projeler ve tezler{% else %}Papers, projects and theses{% endif %}</h2>
   <div class="lp-tools">
     <div class="lp-tabs" role="group" aria-label="{% if tr %}Listeyi seç{% else %}Choose a list{% endif %}">
       <button type="button" data-g="publications" aria-pressed="true">{% if tr %}Yayınlar{% else %}Papers{% endif %}</button><button type="button" data-g="projects" aria-pressed="false">{% if tr %}Projeler{% else %}Projects{% endif %}</button><button type="button" data-g="theses" aria-pressed="false">{% if tr %}Tamamlanan tezler{% else %}Completed theses{% endif %}</button>
@@ -41,7 +68,7 @@
     <ul>{% for x in rs.projects %}<li data-themes="{{ x.themes | join: ' ' }}"><div><b class="lp-t">{% if tr %}{{ x.title_tr | default: x.title }}{% else %}{{ x.title }}{% endif %}</b><span class="lp-m">{{ x.funder }}, {% if tr %}{{ x.role_tr | default: x.role | replace: "PI", "Yürütücü" | downcase }}{% else %}{% if x.role == "PI" %}PI{% else %}{{ x.role | downcase }}{% endif %}{% endif %}, {{ x.years }}</span>{% include lab_abs.html x=x tr=tr %}</div></li>{% endfor %}</ul>
   </div>
   <div class="lp-group" id="theses">
-    <ul>{% for x in lab.alumni %}<li data-themes="{{ x.themes | join: ' ' }}"><div><b class="lp-t">{% if tr %}{{ x.thesis_tr | default: x.thesis }}{% else %}{{ x.thesis }}{% endif %}</b><span class="lp-m">{{ x.name }}, {% if x.degree == "PhD" %}{% if tr %}doktora tezi{% else %}PhD thesis{% endif %}{% else %}{% if tr %}yüksek lisans tezi{% else %}MS thesis{% endif %}{% endif %}, {{ x.year }}{% if x.advisor %}, {% if x.coadvised == false %}{% if tr %}danışman{% else %}advisor{% endif %}{% elsif tr %}ortak danışmanlık, ana danışman{% else %}co-advised, main advisor{% endif %} {{ x.advisor }}{% endif %}</span>{% include lab_abs.html x=x tr=tr %}</div></li>{% endfor %}
+    <ul>{% for x in lab.alumni %}<li {% if x.anchor %}id="{{ x.anchor }}"{% endif %} data-themes="{{ x.themes | join: ' ' }}"><div><b class="lp-t">{% if tr %}{{ x.thesis_tr | default: x.thesis }}{% else %}{{ x.thesis }}{% endif %}</b><span class="lp-m">{{ x.name }}, {% if x.degree == "PhD" %}{% if tr %}doktora tezi{% else %}PhD thesis{% endif %}{% else %}{% if tr %}yüksek lisans tezi{% else %}MS thesis{% endif %}{% endif %}, {{ x.year }}{% if x.advisor %}, {% if x.coadvised == false %}{% if tr %}danışman{% else %}advisor{% endif %}{% elsif tr %}ortak danışmanlık, ana danışman{% else %}co-advised, main advisor{% endif %} {{ x.advisor }}{% endif %}</span>{% include lab_abs.html x=x tr=tr %}</div></li>{% endfor %}
     {% for x in lab.bsc %}<li data-themes="{{ x.themes | join: ' ' }}"><div><b class="lp-t">{% if tr %}{{ x.title_tr | default: x.title }}{% else %}{{ x.title }}{% endif %}</b><span class="lp-m">{{ x.students }}, {% if tr %}lisans projesi{% else %}BSc project{% endif %}, {{ x.year }}</span></div></li>{% endfor %}</ul>
   </div>
   <p class="lp-none" hidden>{% if tr %}Bu alanda kayıt yok.{% else %}No entries in this area.{% endif %}</p>

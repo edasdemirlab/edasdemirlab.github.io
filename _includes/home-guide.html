@@ -1,0 +1,106 @@
+<div class="field-inner">
+  <section id="examples" class="field-section">
+    <div class="field-title">
+      <h2>{% if tr %}Araştırma alanlarım{% else %}Research in practice{% endif %}</h2>
+      <a href="{{ lab_path }}#research">{% if tr %}Araştırma ekibimiz ve yöntemlerimiz{% else %}Research lab and methods{% endif %} →</a>
+    </div>
+    <div class="practice">
+      <div class="study-picker" role="group" aria-label="{% if tr %}Araştırma alanı{% else %}Research area{% endif %}" hidden>
+        {% for area in site.data.home_areas %}<button type="button" id="area-{{ area.key }}" aria-controls="study-{{ area.key }}" aria-pressed="false">{% if tr %}{{ area.name_tr }}{% else %}{{ area.name }}{% endif %}</button>{% endfor %}
+      </div>
+      <select class="area-menu" aria-label="{% if tr %}Araştırma alanı seçin{% else %}Choose a research area{% endif %}" hidden>
+        {% for area in site.data.home_areas %}<option value="area-{{ area.key }}">{% if tr %}{{ area.name_tr }}{% else %}{{ area.name }}{% endif %}</option>{% endfor %}
+      </select>
+      {% for area in site.data.home_areas %}
+      <article id="study-{{ area.key }}" class="area-example" aria-labelledby="area-{{ area.key }}">
+        <img src="/assets/images/{{ area.key }}-illustration.webp" width="887" height="360" fetchpriority="low" alt="{% if tr %}{{ area.alt_tr }}{% else %}{{ area.alt }}{% endif %}">
+        <div><p>{% if tr %}{{ area.scope_tr }}{% else %}{{ area.scope }}{% endif %}</p>
+        <h3>{% if tr %}{{ area.question_tr }}{% else %}{{ area.question }}{% endif %}</h3>
+        <a href="{% unless area.link contains 'https://' %}{{ lab_path }}{% endunless %}{{ area.link }}">{% if tr %}{{ area.action_tr }}{% else %}{{ area.action }}{% endif %} →</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <script>
+    (function () {
+      const areas = document.querySelector('.practice');
+      const picker = areas.querySelector('.study-picker');
+      const buttons = Array.from(picker.querySelectorAll('button'));
+      const menu = areas.querySelector('select');
+      const language = document.querySelector('.field-lang');
+      const otherHome = language && language.getAttribute('href');
+      function select(button, sync = true) {
+        if (language && sync) language.setAttribute('href', otherHome + '#' + button.id);
+        menu.value = button.id;
+        buttons.forEach(item => {
+          const selected = item === button;
+          item.setAttribute('aria-pressed', String(selected));
+          document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
+        });
+      }
+      function fromHash() {
+        const active = buttons.find(item => '#' + item.id === location.hash);
+        if (active) {
+          select(active);
+          document.getElementById('examples').scrollIntoView();
+        }
+      }
+      select(buttons[0], false);
+      picker.hidden = false;
+      menu.hidden = false;
+      if (location.hash.startsWith('#area-')) window.addEventListener('load', fromHash, {once:true});
+      window.addEventListener('hashchange', fromHash);
+      menu.addEventListener('change', () => select(document.getElementById(menu.value)));
+      buttons.forEach((button, index) => {
+        button.addEventListener('click', () => select(button));
+        button.addEventListener('keydown', event => {
+          const positions = {ArrowLeft:index-1, ArrowRight:index+1, Home:0, End:buttons.length-1};
+          if (!Object.prototype.hasOwnProperty.call(positions,event.key)) return;
+          event.preventDefault();
+          const next = buttons[(positions[event.key] + buttons.length) % buttons.length];
+          select(next);
+          next.focus();
+        });
+      });
+    })();
+    </script>
+    <div class="area-index field-links">
+      <a href="{{ lab_path }}#work">{% if tr %}Yayınlar{% else %}Publications{% endif %} →</a>
+      <a href="{{ lab_path }}#projects">{% if tr %}Araştırma projeleri{% else %}Research projects{% endif %} →</a>
+      <a href="{{ lab_path }}#theses">{% if tr %}Tamamlanan tezler{% else %}Completed theses{% endif %} →</a>
+    </div>
+  </section>
+</div>
+<section class="home-class" id="teaching">
+  <div class="field-inner">
+    <img src="/assets/images/lab/slides/teaching_m.jpg" alt="{% if tr %}Erdi Daşdemir TH Nürnberg’de bir kod örneğini açıklıyor{% else %}Erdi Dasdemir explaining a code example at TH Nürnberg{% endif %}" width="900" height="600" loading="lazy">
+    <div>
+      <h2>{% if tr %}Dersler{% else %}Teaching{% endif %}</h2>
+      <p>{% if tr %}Hacettepe’de lisans düzeyinde veri analitiği, veri tabanı yönetimi ve sistem tasarımı, lisansüstü düzeyde ise matematiksel modelleme ve analitik karar verme dersleri veriyorum.{% else %}I teach data analytics, database management and systems design to undergraduates at Hacettepe. My graduate courses cover mathematical modeling and decision making with analytics.{% endif %}</p>
+      <div class="field-links">
+        <a href="{% if tr %}/tr/dersler/{% else %}/courses/{% endif %}">{% if tr %}Tüm dersler{% else %}View courses{% endif %} →</a>
+        <a href="{% if tr %}/egitimler/emu430-2023-2024-guz/{% else %}/tutorials/emu430-2023-2024-fall/{% endif %}">{% if tr %}Veri analitiği projeleri{% else %}Student projects in data analytics{% endif %} →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="field-contact" id="contact">
+  <div class="field-inner">
+    <div class="invite-copy">
+    <div>
+      <h2>{% if tr %}Tez çalışmaları{% else %}Graduate research{% endif %}</h2>
+      <p>{% if tr %}Yüksek lisans ve doktora öğrencisi kabul ediyorum.{% else %}I am accepting MS and PhD students.{% endif %}</p>
+      <div class="field-links"><a href="{{ lab_path }}#join">{% if tr %}Tez konuları ve başvuru{% else %}Thesis topics and how to apply{% endif %} →</a></div>
+    </div>
+    <div>
+      <h2>{% if tr %}Birlikte çalışalım{% else %}Collaborate with me{% endif %}</h2>
+      <p>{% if tr %}Bir araştırma sorunuz veya kurumunuzda çözmek istediğiniz bir planlama problemi varsa bana yazabilirsiniz.{% else %}Send me a research question or a brief description of a planning problem at your organization.{% endif %}</p>
+      <div class="field-links"><a href="mailto:edasdemir@hacettepe.edu.tr">edasdemir@hacettepe.edu.tr ↗</a></div>
+    </div>
+    </div>
+    <a class="mini-map" href="{{ lab_path }}#collaborations">
+      <img src="/assets/images/network.svg" width="1000" height="425" loading="lazy" alt="{% if tr %}Ankara merkezli araştırma iş birliklerimiz{% else %}Map of research collaborations connected to Ankara{% endif %}">
+      <span>{% if tr %}İş birliği haritasını incele{% else %}Explore our collaboration map{% endif %} <b aria-hidden="true">→</b></span>
+    </a>
+  </div>
+</section>

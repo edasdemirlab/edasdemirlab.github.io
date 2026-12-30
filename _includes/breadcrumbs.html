@@ -23,7 +23,7 @@
       {% comment %} Pages (not posts): skip the /tr/ language segment, which has no page of its own. {% endcomment %}
       {% if forloop.first %}
         <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-          <a href="{{ '/' | relative_url }}" itemprop="item"><span itemprop="name">{% if page.locale contains "tr" %}Ana Sayfa{% else %}{{ site.data.ui-text[site.locale].breadcrumb_home_label | default: "Home" }}{% endif %}</span></a>
+          <a href="{% if page.locale contains 'tr' %}/tr/{% else %}/{% endif %}" itemprop="item"><span itemprop="name">{% if page.locale contains "tr" %}Ana Sayfa{% else %}{{ site.data.ui-text[site.locale].breadcrumb_home_label | default: "Home" }}{% endif %}</span></a>
 
           <meta itemprop="position" content="{{ i }}" />
         

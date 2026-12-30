@@ -16,4 +16,5 @@
 {% if page.translation %}<link rel="alternate" hreflang="{% if page.locale contains 'tr' %}tr{% else %}en{% endif %}" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
 <link rel="alternate" hreflang="{% if page.locale contains 'tr' %}en{% else %}tr{% endif %}" href="{{ page.translation | absolute_url }}">{% endif %}
 
+<link rel="stylesheet" href="{{ '/assets/css/field.css' | relative_url }}?v={{ site.time | date: '%s' }}"><link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <!-- end custom head snippets -->

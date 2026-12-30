@@ -1,50 +1,22 @@
-# Research overview at the top of the Research section on the lab page. Lists: methods and application areas.
-intro: "Our field is operations research. We formulate planning and decision problems as mathematical models and develop algorithms to solve them. Most of our problems have more than one objective, so multi-objective optimization is a main part of our work. We apply these methods mainly to wildfire suppression, logistics, UAV routing and scheduling."
-intro_tr: "Çalışma alanımız yöneylem araştırması. Planlama ve karar problemlerini matematiksel olarak modelliyor, bu modelleri çözen algoritmalar geliştiriyoruz. Problemlerimizin çoğunda birden fazla amaç var, bu yüzden çok amaçlı optimizasyon çalışmalarımızın önemli bir parçası. Bu yöntemleri en çok orman yangınlarıyla mücadele, lojistik, İHA rotalama ve çizelgeleme problemlerinde kullanıyoruz."
-lists:
-  - title: "Methods"
-    title_tr: "Yöntemler"
-    items:
-      - name: "Mathematical optimization"
-        name_tr: "Matematiksel optimizasyon"
-        text: "Mixed-integer programming, network flow models and exact algorithms"
-        text_tr: "Karma tam sayılı programlama, ağ akış modelleri ve kesin çözüm algoritmaları"
-      - name: "Multi-objective optimization"
-        name_tr: "Çok amaçlı optimizasyon"
-        text: "Exact and approximation algorithms, and algorithms that use the preferences of the decision maker"
-        text_tr: "Kesin ve yaklaşık algoritmalar, karar vericinin tercihlerini kullanan algoritmalar"
-      - name: "Heuristics and evolutionary algorithms"
-        name_tr: "Sezgisel ve evrimsel algoritmalar"
-        text: "For large problems that exact methods cannot solve in reasonable time"
-        text_tr: "Kesin yöntemlerin makul sürede çözemediği büyük problemler için"
-      - name: "Simulation and machine learning"
-        name_tr: "Simülasyon ve makine öğrenmesi"
-        text: "Used together with optimization models"
-        text_tr: "Optimizasyon modelleriyle birlikte"
-      - name: "Optimization software"
-        name_tr: "Optimizasyon yazılımları"
-        text: "Gurobi, Python and R"
-        text_tr: "Gurobi, Python ve R"
-  - title: "Application areas"
-    title_tr: "Uygulama alanları"
-    items:
-      - name: "Wildfire suppression"
-        name_tr: "Orman yangınlarıyla mücadele"
-        text: "Allocation and routing of firefighting teams and aircraft, early detection of fires"
-        text_tr: "Yangın ekiplerinin ve hava araçlarının görevlendirilmesi ve rotalanması, yangınların erken tespiti"
-      - name: "UAV routing"
-        name_tr: "İHA rotalama"
-        text: "Information collection and mission planning, usually in areas watched by radar"
-        text_tr: "Çoğunlukla radarla izlenen bölgelerde bilgi toplama ve görev planlama"
-      - name: "Logistics"
-        name_tr: "Lojistik"
-        text: "In-plant logistics, construction site logistics and employee transportation"
-        text_tr: "Fabrika içi lojistik, şantiye lojistiği ve personel taşıma"
-      - name: "Scheduling"
-        name_tr: "Çizelgeleme"
-        text: "Scheduling of UAV fleets and film releases"
-        text_tr: "İHA filolarının ve film yayınlarının çizelgelenmesi"
-      - name: "Other optimization problems"
-        name_tr: "Diğer optimizasyon problemleri"
-        text: "Power plant operation, ambulance dispatch, building evacuation and resource allocation after earthquakes"
-        text_tr: "Elektrik santrali işletimi, ambulans yönlendirme, bina tahliyesi ve deprem sonrası kaynak tahsisi"
+# Methods on the lab page. icon: assets/images/method-<icon>.webp
+methods:
+  - icon: network
+    name: Mathematical optimization
+    name_tr: Matematiksel optimizasyon
+    text: We use mixed-integer programming and network flows to find optimal plans under practical constraints.
+    text_tr: Gerçek hayattaki kısıtlar altında en iyi planı bulmak için karma tam sayılı programlama ve ağ akış modelleri kullanıyoruz.
+  - icon: balance
+    name: Multi-objective optimization
+    name_tr: Çok amaçlı optimizasyon
+    text: We compare trade-offs between objectives such as cost and safety, taking decision makers’ preferences into account.
+    text_tr: Karar vericinin tercihlerini dikkate alarak maliyet ve güvenlik gibi amaçlar arasındaki ödünleşimleri inceliyoruz.
+  - icon: evolution
+    name: Heuristics and evolutionary algorithms
+    name_tr: Sezgisel ve evrimsel algoritmalar
+    text: When exact methods take too long, we search for good solutions by improving and combining candidate plans.
+    text_tr: Kesin çözüm yöntemleri çok zaman aldığında aday çözümleri iyileştirip birleştirerek iyi çözümler arıyoruz.
+  - icon: simulation
+    name: Simulation and machine learning
+    name_tr: Simülasyon ve makine öğrenmesi
+    text: We test plans in simulated systems and use patterns in data to guide the search for better solutions.
+    text_tr: Planları simülasyonla test ediyor, verilerden öğrendiğimiz örüntülerle çözüm arayışına yön veriyoruz.

@@ -1,0 +1,44 @@
+---
+layout: default
+---
+{% assign tr = false %}{% if page.locale contains "tr" %}{% assign tr = true %}{% endif %}
+{% if tr %}{% assign lab_path = "/tr/lab/" %}{% else %}{% assign lab_path = "/lab/" %}{% endif %}
+<main id="main" class="field">
+  <section class="field-intro">
+    <div class="field-inner">
+      <div class="field-copy">
+        <div class="field-kicker">{% if tr %}Hacettepe Üniversitesi{% else %}Hacettepe University{% endif %}</div>
+        <h1>{% if tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}</h1>
+        <p class="field-role">{% if tr %}Dr. Öğr. Üyesi, Endüstri Mühendisliği{% else %}Assistant Professor of Industrial Engineering{% endif %}</p>
+        <p class="field-bio">{{ page.intro }}</p>
+        <div class="field-buttons">
+          <a class="field-primary" href="#examples">{% if tr %}Araştırma alanlarım{% else %}Explore my research{% endif %}<span aria-hidden="true">↓</span></a>
+          <a href="{{ page.cv }}">{% if tr %}Özgeçmiş{% else %}View CV{% endif %} <small>(PDF)</small> <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="field-profiles">
+          <a href="mailto:edasdemir@hacettepe.edu.tr">{% if tr %}E-posta{% else %}Email{% endif %}</a>
+          {% for p in site.author.links %}{% if p.label == 'Google Scholar' or p.label == 'ORCID' or p.label == 'LinkedIn' %}<a href="{{ p.url }}">{{ p.label }}</a>{% endif %}{% endfor %}
+        </div>
+      </div>
+      <div class="field-portrait">
+        <img src="/assets/images/lab/page/erdi.jpg" width="600" height="1001" alt="{% if tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  {% include home-guide.html %}
+  <div class="field-inner">
+    <section class="field-section" id="recent-posts">
+      <div class="field-title"><h2>{% if tr %}Yazılarımdan seçmeler{% else %}From the blog{% endif %}</h2><a href="{% if tr %}/tr/yazilar/{% else %}/date-archive/{% endif %}">{% if tr %}Tüm yazılar{% else %}All posts{% endif %} →</a></div>
+      <div class="field-posts">
+        {% assign shown = 0 %}
+        {% for post in site.posts %}
+          {% assign post_tr = false %}{% if post.locale contains "tr" %}{% assign post_tr = true %}{% endif %}
+          {% if post_tr == tr and post.hide_from_home != true and shown < 3 %}
+            <article><small>{{ post.date | date: "%Y" }}</small><h3><a href="{{ post.url }}">{{ post.title }}</a></h3></article>
+            {% assign shown = shown | plus: 1 %}
+          {% endif %}
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+</main>

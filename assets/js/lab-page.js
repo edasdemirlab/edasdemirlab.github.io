@@ -4,7 +4,7 @@
   var tr = document.documentElement.lang === 'tr';
   var nav = root.querySelector('.lp-nav'), btn = nav.querySelector('.lp-nav__btn'), now = nav.querySelector('.lp-nav__now');
   var links = [].slice.call(nav.querySelectorAll('a')), secs = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
-  var done = nav.querySelector('.is-done'), dots = nav.querySelectorAll('circle'), current = null, title = now.textContent;
+  var current = null, title = now.textContent;
 
   function spy() {
     var y = window.innerHeight * 0.35, k = -1; // -1: above the first section
@@ -12,8 +12,6 @@
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) k = secs.length - 1;
     if (k === current) return; current = k;
     links.forEach(function (a, i) { if (i === k) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
-    [].forEach.call(dots, function (d, i) { d.classList.toggle('is-on', i <= k); });
-    done.style.strokeDashoffset = 100 - 100 * Math.max(0, k) / (secs.length - 1);
     now.textContent = k < 0 ? title : links[k].textContent;
   }
   window.addEventListener('scroll', spy, { passive: true }); window.addEventListener('resize', spy);
@@ -23,6 +21,30 @@
   links.forEach(function (a) { a.addEventListener('click', function () { menu(false); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('is-open')) { menu(false); btn.focus(); } });
   document.addEventListener('click', function (e) { if (!nav.contains(e.target)) menu(false); });
+
+  var picker = root.querySelector('.study-picker');
+  var examples = Array.from(picker.querySelectorAll('button'));
+  function chooseExample(id) {
+    examples.forEach(function (button) {
+      var card = document.getElementById(button.getAttribute('aria-controls'));
+      var chosen = card.id === id;
+      button.setAttribute('aria-pressed', String(chosen));
+      card.hidden = !chosen;
+      var demo = card.querySelector('.lp-demo');
+      if (chosen && demo) demo.dispatchEvent(new Event('demo-show'));
+    });
+  }
+  examples.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var id = button.getAttribute('aria-controls');
+      chooseExample(id);
+      history.replaceState(null, '', '#' + id);
+      window.dispatchEvent(new Event('lab-example'));
+      spy();
+    });
+  });
+  picker.hidden = false;
+  chooseExample(examples[0].getAttribute('aria-controls'));
 
   // papers, projects and theses: one list at a time, first items, then a button for the rest
   var LIMIT = window.innerWidth < 700 ? 3 : 4, area = 'all', kind = 'publications', groups = [].slice.call(root.querySelectorAll('.lp-group'));
@@ -51,11 +73,22 @@
   [].forEach.call(root.querySelectorAll('[data-area]'), function (a) { a.addEventListener('click', function () { kind = 'publications'; pick(a.dataset.area); }); });
   list();
 
+  function showAllTheses() {
+    kind = 'theses';
+    pick('all');
+  }
+  function openThesis(el) {
+    showAllTheses();
+    var abstract = el.querySelector('details');
+    if (abstract) abstract.open = true;
+  }
   // old addresses: /lab/?area=fire#work, #publications, #c-...
   var q = (location.search.match(/[?&]area=([a-z]+)/) || [])[1];
   if (q && [].some.call(filter.options, function (o) { return o.value === q; })) pick(q);
   function hash() {
     var el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!el) return;
+    if (el.id === 'earthquake-thesis') openThesis(el);
+    if (el.classList.contains('lp-q')) { chooseExample(el.id); el = picker; }
     if (el.tagName === 'DETAILS') el.open = true;
     if (el.dataset.city && window.collabMap) window.collabMap(el.dataset.city, el.id);
     if (el.classList.contains('lp-group')) { kind = el.id; el.classList.add('is-all'); list(); }
@@ -64,6 +97,8 @@
   window.addEventListener('hashchange', hash); hash();
   root.addEventListener('click', function (e) { // links to a closed block open it (the theme's scroll script does not fire hashchange)
     var a = e.target.closest('a[href^="#"]'), el = a && a.hash.length > 1 && document.getElementById(a.hash.slice(1));
+    if (a && a.hasAttribute('data-all-theses')) showAllTheses();
+    if (el && el.id === 'earthquake-thesis') openThesis(el);
     if (el && el.tagName === 'DETAILS') el.open = true;
     if (el && el.dataset.city && window.collabMap) window.collabMap(el.dataset.city, el.id);
   });

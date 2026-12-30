@@ -1,0 +1,60 @@
+- key: fire
+  alt: A forest ranger directs two UAVs toward separate fires.
+  alt_tr: Bir orman görevlisi iki İHA’yı farklı yangınlara yönlendiriyor.
+  name: Wildfires and disaster response
+  name_tr: Orman yangınları ve afet yönetimi
+  scope: Early detection, firefighting and evacuation
+  scope_tr: Erken tespit, yangına müdahale ve tahliye
+  question: Which fires should two UAVs reach first to protect the most valuable areas?
+  question_tr: En değerli alanları korumak için iki İHA önce hangi yangınlara müdahale etmeli?
+  link: "#example-fire"
+  action: Compare flight plans
+  action_tr: Uçuş planlarını karşılaştır
+- key: uav
+  alt: A UAV’s route curves around a radar coverage area.
+  alt_tr: Bir İHA’nın rotası radarın kapsama alanının çevresinden geçiyor.
+  name: UAV mission planning
+  name_tr: İHA görev planlama
+  scope: Routing, information collection and risk
+  scope_tr: Rotalama, bilgi toplama ve risk
+  question: How much information can a UAV collect without exceeding a limit on radar exposure?
+  question_tr: Bir İHA, radar menzilinde geçirebileceği süreyi aşmadan ne kadar bilgi toplayabilir?
+  link: "#example-uav"
+  action: Adjust the risk limit
+  action_tr: Risk sınırını değiştir
+- key: industry
+  alt: Two employees wait at a stop as a shuttle approaches with passengers on board.
+  alt_tr: Yolcuları taşıyan servis yaklaşırken iki çalışan durakta bekliyor.
+  name: Logistics and transportation
+  name_tr: Lojistik ve ulaşım
+  scope: Factories, construction sites and employee shuttles
+  scope_tr: Fabrika içi lojistik, şantiyeler ve personel servisleri
+  question: How much farther must employee shuttles travel for everyone to have a seat?
+  question_tr: Herkesin oturabilmesi için personel servisleri ne kadar ek yol katetmeli?
+  link: "#example-industry"
+  action: Compare shuttle routes
+  action_tr: Servis rotalarını karşılaştır
+- key: schedule
+  alt: A broadcast planner compares time slots for films on a weekly schedule.
+  alt_tr: Bir yayın planlamacısı haftalık çizelgede filmler için yayın saatlerini karşılaştırıyor.
+  name: Scheduling
+  name_tr: Çizelgeleme
+  scope: UAV fleets and film broadcasts
+  scope_tr: İHA filoları ve film yayınları
+  question: How can audience forecasts help a broadcaster decide when to air each film?
+  question_tr: İzleyici tahminlerine göre hangi film hangi saatte yayımlanmalı?
+  link: "#people"
+  action: Explore current thesis topics
+  action_tr: Devam eden tezleri incele
+- key: health
+  alt: Two clinicians consider a shortlist of hospital improvement projects.
+  alt_tr: İki sağlık çalışanı hastanedeki iyileştirme projelerini birlikte değerlendiriyor.
+  name: Health care decisions
+  name_tr: Sağlık hizmetlerinde karar verme
+  scope: Hospital processes and project selection
+  scope_tr: Hastane süreçleri ve proje seçimi
+  question: Which quality improvement projects should a hospital prioritize when experts disagree?
+  question_tr: Uzmanlar farklı görüşlerdeyse bir hastane hangi kalite iyileştirme projelerine öncelik vermeli?
+  link: "https://doi.org/10.1097/QMH.0000000000000119"
+  action: Read the study
+  action_tr: Makaleyi oku

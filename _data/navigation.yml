@@ -9,6 +9,7 @@ main:
     titleTR: "Hakkımda"
     description: "CV and more about me"
     url: /personal/
+    urlTR: /tr/hakkimda/
     icon: person
   - title: "Dasdemir Research Lab"
     titleTR: "Daşdemir Araştırma Lab"
@@ -25,6 +26,7 @@ main:
   - title: "Posts"
     titleTR: "Yazılar"
     url: /date-archive/
+    urlTR: /tr/yazilar/
     icon: posts
     match: ["/date-archive/", "/categories/", "/tags/", "/20"]
 

@@ -12,6 +12,7 @@
   <section>
     <h2>{% if l == "graduate" %}{% if tr %}Lisansüstü{% else %}Graduate{% endif %}{% else %}{% if tr %}Lisans{% else %}Undergraduate{% endif %}{% endif %}</h2>
     <ul>{% for c in site.data.courses[l] %}<li><span>{{ c.code }}</span>{% if tr %}{% assign n = c.name_tr %}{% else %}{% assign n = c.name %}{% endif %}<b>{% if c.url %}<a href="{{ c.url | relative_url }}">{{ n }}</a>{% else %}{{ n }}{% endif %}</b></li>{% endfor %}</ul>
+  {% if l == 'undergraduate' %}<a class="field-teach" href="{% if tr %}/egitimler/emu430-2023-2024-guz/{% else %}/tutorials/emu430-2023-2024-fall/{% endif %}">{% if tr %}EMÜ430 dersinden öğrenci projeleri (2023-2024) →{% else %}Student projects from EMU430 (2023-2024) →{% endif %}</a>{% endif %}
   </section>{% endfor %}
   </div>
 </div>

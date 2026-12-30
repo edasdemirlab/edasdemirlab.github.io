@@ -104,6 +104,10 @@
       return b;
     }
     var plans = { near: nearest() }, plan, now = 0;
+    function percent(p) {
+      var value = Math.round(100 * p.kept / total);
+      return tr ? '%' + value : value + '%';
+    }
     s.draw = function () {
       var g = s.g; s.clear();
       for (var c = 0; c < N; c++) for (var r = 0; r < M; r++) {
@@ -136,13 +140,13 @@
       if (key === 'best' && !plans.best) plans.best = best();
       plan = plans[key];
       root.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.value === key)); });
-      out.textContent = '';
-      play(plan.end * 700, function (u) { now = plan.end * u; s.draw(); }, function () {
-        out.textContent = t('Value saved: ', 'Korunan değer: ') + (tr ? '%' : '') + Math.round(100 * plan.kept / total) + (tr ? '' : '%');
-      });
+      out.textContent = t('Value saved', 'Korunan değer') + ' · ' +
+        t('Nearest fire ', 'En yakın yangın ') + percent(plans.near) +
+        (plans.best ? ' · ' + t('Best plan ', 'En iyi plan ') + percent(plans.best) : '');
+      play(plan.end * 700, function (u) { now = plan.end * u; s.draw(); });
     }
     root.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { show(b.value); }); });
-    return { fit: s.fit, start: function () { show('near'); } };
+    return { fit: s.fit, start: function () { if (!plan) show('near'); } };
   };
 
   /* UAV. Visit targets, collect information, keep the time in the radar areas under a limit. */
@@ -267,7 +271,7 @@
     };
     function show() {
       cur = front[+input.value]; var km = Math.round(100 * (cur.L / front[front.length - 1].L - 1));
-out.textContent = t('Standing: ' + cur.S + ' people, extra distance: ' + km + '%', 'Ayakta: ' + cur.S + ' kişi, fazla mesafe: %' + km);
+      out.textContent = t('Standing passengers: ' + cur.S + ' · Extra distance: ' + km + '%', 'Ayakta yolcu sayısı: ' + cur.S + ' · Ek mesafe: %' + km);
       play(2200, function (u) { U = u; s.draw(); });
     }
     input.addEventListener('input', show);
@@ -276,10 +280,20 @@ out.textContent = t('Standing: ' + cur.S + ' people, extra distance: ' + km + '%
 
   var roots = [].slice.call(document.querySelectorAll('[data-demo]'));
   roots.forEach(function (r) {
-    var d = demos[r.dataset.demo](r), started = false; d.fit(); window.addEventListener('resize', d.fit);
+    var d = demos[r.dataset.demo](r), started = false; d.fit(); r.addEventListener('demo-show', d.fit); window.addEventListener('resize', d.fit);
     r.classList.add('is-ready');
     if (!('IntersectionObserver' in window)) { d.start(); return; }
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !started) { started = true; io.disconnect(); d.start(); } }); }, { threshold: 0.35 });
+    function start() {
+      if (started) return;
+      started = true;
+      io.disconnect();
+      d.start();
+    }
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) start(); }); }, { threshold: 0.35 });
+    // Activate controls immediately even when the observer callback is still queued.
+    ['focusin', 'pointerdown', 'click'].forEach(function (event) {
+      r.addEventListener(event, start, { capture: true, once: true });
+    });
     io.observe(r);
   });
 })();

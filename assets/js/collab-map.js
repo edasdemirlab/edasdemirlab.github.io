@@ -1,167 +1,108 @@
-/* Interactive collaboration map: pan, zoom, click a city to see people and joint work. */
+/* Collaborations map (_includes/collab_map.html). On the lab page a city opens its joint work under the map. On the home pages it links to the lab page. */
 (function () {
-  var fig = document.querySelector('.cmap');
-  if (!fig) return;
-  var svg = fig.querySelector('svg');
-  var panel = fig.querySelector('.cmap__panel');
-  var tr = fig.getAttribute('data-tr') === '1';
-  var cities = JSON.parse(fig.querySelector('.cmap__json').textContent);
-  var data = JSON.parse(fig.querySelector('.cmap__data').textContent);
-  var byKey = {};
-  cities.forEach(function (c) { byKey[c.key] = c; });
-  var T = tr ? { back: 'Tüm şehirler', doi: 'DOI', link: 'Bağlantı', page: 'Bölüm sayfasında daha fazla bilgi' } : { back: 'All cities', doi: 'DOI', link: 'Link', page: 'More on the department page' };
-  var W = 1000, H = 500;
-  var view = { x: 0, y: 0, w: W, h: H };
-  var anim = null;
-  var seg = [].slice.call(fig.querySelectorAll('.cmap__tools [aria-pressed]'));
-  var intro = fig.querySelector('.cmap__intro');
+  var root = document.querySelector('.atlas'); if (!root) return;
+  var tr = document.documentElement.lang.indexOf('tr') === 0, q = function (s) { return root.querySelector(s); };
+  var t = function (en, turkish) { return tr ? turkish : en; };
+  var cities = JSON.parse(q('.at-json').textContent); cities.forEach(function (c) { c.label = tr ? c.name_tr : c.name; });
+  var panel = q('.at-panel'), data = panel ? JSON.parse(q('.at-data').textContent) : [], hint = q('.at-hint'), closer = q('.at-close');
+  var select = q('select'), map = q('.at-map'), points = q('.at-points'), link = q('.at-foot a'), logo = q('.at-logo').innerHTML;
+  var labName = q('.at-foot strong').textContent, labPlace = q('.at-foot span').textContent;
+  var view = 0, selected = '', shownEntry = '', lastPlace = null;
+  function city(key) { return cities.filter(function (c) { return c.key === key; })[0]; }
 
-  var cityList = intro.querySelector('.cmap__cities');
-  intro.querySelector('h2').textContent = tr ? 'Şehir seçin' : 'Explore by city';
-  intro.querySelector('p').textContent = tr ? 'Ortak yayınları, projeleri ve ziyaretleri keşfedin.' : 'Find joint papers, projects and visits.';
-  var buttons = Array.from(cityList.querySelectorAll('button'));
-  var regions = [
-    [tr ? 'Türkiye ve Suudi Arabistan' : 'Türkiye and Saudi Arabia', ['ankara','riyadh']],
-    [tr ? 'Avrupa' : 'Europe', ['hamburg','karlsruhe','liberec','nurnberg','portsmouth','seinajoki','southampton']],
-    [tr ? 'ABD' : 'United States', ['ames','annarbor','buffalo','portland']]
-  ];
-  cityList.replaceChildren();
-  regions.forEach(function (r) {
-    var group = document.createElement('span'), name = document.createElement('strong');
-    name.textContent = r[0];
-    group.appendChild(name);
-    r[1].forEach(function (k) {
-      var b = buttons.find(function (item) { return item.dataset.city === k; });
-      if (b) group.appendChild(b);
+  t(['Overview', 'Europe', 'United States', 'West Asia'], ['Genel', 'Avrupa', 'ABD', 'Batı Asya']).forEach(function (name, i) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = name;
+    b.addEventListener('click', function () { view = i; choose(''); });
+    q('.at-tabs').appendChild(b);
+  });
+  q('.at-row').hidden = false;
+
+  function choose(key, id) {
+    var c = city(key); selected = c ? key : '';
+    if (c && view && c.view !== view) view = c.view;
+    render(); if (panel) details(c, id);
+  }
+
+  function render() {
+    var width = root.clientWidth, small = width < 800, W = small ? 660 : 1060, H = small ? 440 : 384;
+    var font = small ? Math.min(22, 14 * W / width) : Math.max(15, 14 * W / width); // about 12 to 18 px on the screen
+    map.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    var v = [[520, 228, small ? .61 : 1], [756, 173, small ? 3.2 : 3.1], [184, 249, small ? 2 : 3], [931, 323, small ? 2.6 : 2.25]][view], k = v[2];
+    var X = function (x) { return W / 2 + (x - v[0]) * k; }, Y = function (y) { return H / 2 + (y - v[1]) * k; };
+    q('.at-geo').setAttribute('transform', 'translate(' + X(0) + ' ' + Y(0) + ') scale(' + k + ')');
+    root.querySelectorAll('.at-tabs button').forEach(function (b, i) { b.setAttribute('aria-pressed', String(i === view)); });
+    root.querySelectorAll('.at-arc').forEach(function (a) {
+      a.classList.toggle('is-on', a.dataset.key === selected);
+      a.classList.toggle('is-off', !!selected && selected !== 'ankara' && a.dataset.key !== selected);
     });
-    cityList.appendChild(group);
-  });
-  buttons.forEach(function (b) { if (!cityList.contains(b)) cityList.appendChild(b); });
-  var lastPlace;
-  function returnToCities() {
-    close();
-    go({ x: 0, y: 0, w: W }, 600);
-    if (lastPlace) lastPlace.focus({preventScroll:true});
-  }
-  function apply() {
-    svg.setAttribute('viewBox', view.x + ' ' + view.y + ' ' + view.w + ' ' + view.h);
-    var k = W / view.w, sc = W / (svg.getBoundingClientRect().width || W);
-    fig.style.setProperty('--k', k);
-    fig.style.setProperty('--s', sc);
-    svg.querySelectorAll('.cmap__label').forEach(function (t) {
-      var x = +t.dataset.x, y = +t.dataset.y;
-      // small screens: keep the labels near the left and right edge inside the map
-      if (!t.dataset.anchor) t.dataset.anchor = t.getAttribute('text-anchor') || 'middle';
-      var dx = +t.dataset.dx, anchor = t.dataset.anchor, small = sc > 1.8 && k < 1.3;
-      if (small && x < 120) { anchor = 'start'; dx = -8; }
-      if (small && x > 880 && anchor !== 'end') { anchor = 'end'; dx = 10; }
-      t.setAttribute('text-anchor', anchor);
-      if (t.textContent.trim() === 'Ames') t.style.display = small ? 'none' : ''; // too close to Portland on phones
-      t.setAttribute('x', x + dx * sc / k);
-      t.setAttribute('y', y + (+t.dataset.dy) * sc / k);
+    var shown = cities.filter(function (c) { return !view || c.view === view; });
+    select.replaceChildren(new Option(t('Explore by city', 'Şehir seçin'), ''));
+    shown.slice().sort(function (a, b) { return a.label.localeCompare(b.label, tr ? 'tr' : 'en'); }).forEach(function (c) { select.add(new Option(c.label, c.key)); });
+    select.value = selected;
+
+    var out = view ? '' : '<text class="at-sea" x="' + W * .45 + '" y="' + H * .73 + '" font-size="' + (small ? font : 16) + '" text-anchor="middle">' + t('North Atlantic', 'Kuzey Atlantik') + '</text>';
+    shown.forEach(function (c) {
+      var home = c.key === 'ankara', hit = c.key === selected, r = small ? 8 : 6;
+      var d = small ? (view ? c.phoneZoom || c.zoom || c.all : c.phone || c.all) : (view ? c.zoom || c.all : c.all);
+      var anchor = small && !view && c.phoneAnchor || (d[0] === 0 ? 'middle' : d[0] < 0 ? 'end' : 'start'), color = hit || home ? '#ab4b29' : '#145c60';
+      out += '<g class="at-node" role="button" tabindex="0" aria-label="' + c.label + '" aria-pressed="' + hit + '" data-key="' + c.key + '" transform="translate(' + X(c.x) + ' ' + Y(c.y) + ')">' +
+        '<path d="M0 0L' + d[0] + ' ' + d[1] + '" stroke="' + color + '" opacity=".57" fill="none"/><circle r="' + (home ? 27 : r + 6) + '" fill="' + color + '" opacity=".14"/>' +
+        (home ? '<circle r="21" fill="#fff" stroke="#b75732" stroke-width="2"/><g transform="translate(-13 -13) scale(.65)" fill="none" color="#14585c">' + logo + '</g>'
+          : '<circle r="' + r + '" fill="' + color + '" stroke="#fff" stroke-width="2.5"/>') +
+        '<text x="' + d[0] + '" y="' + (d[1] + 5) + '" text-anchor="' + anchor + '" fill="' + color + '" font-size="' + font + '">' + (home ? t('Dasdemir Lab', 'Daşdemir Lab') : c.label) + '</text></g>';
     });
-    fig.classList.toggle('is-zoomed', k > 2.2);
-    seg.forEach(function (b) { b.setAttribute('aria-pressed', String((b.dataset.act === 'eu') === (k > 2.2))); });
-  }
-  function clamp(v) {
-    v.w = Math.min(W, Math.max(W / 14, v.w)); v.h = v.w * H / W;
-    v.x = Math.min(W + 40 - v.w, Math.max(-40, v.x)); v.y = Math.min(H + 40 - v.h, Math.max(-40, v.y));
-    if (v.w > W - 1) { v.x = 0; v.y = 0; }
-    return v;
-  }
-  function go(target, ms) {
-    target = clamp(target);
-    if (anim) cancelAnimationFrame(anim);
-    if (!ms || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { view = target; apply(); return; }
-    var s = { x: view.x, y: view.y, w: view.w }, t0 = performance.now();
-    (function step(now) {
-      var p = Math.min(1, (now - t0) / ms), e = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
-      view = { x: s.x + (target.x - s.x) * e, y: s.y + (target.y - s.y) * e, w: s.w + (target.w - s.w) * e };
-      view.h = view.w * H / W; apply();
-      if (p < 1) anim = requestAnimationFrame(step);
-    })(t0);
-  }
-  function zoomAt(cx, cy, factor, ms) {
-    var w = view.w / factor;
-    go({ x: cx - (cx - view.x) * (w / view.w), y: cy - (cy - view.y) * (w / view.w), w: w }, ms);
-  }
-  function toSvg(evt) {
-    var r = svg.getBoundingClientRect();
-    return { x: view.x + (evt.clientX - r.left) / r.width * view.w, y: view.y + (evt.clientY - r.top) / r.height * view.h };
-  }
-  var eu = fig.getAttribute('data-eu').split(',').map(Number);
-  function euView() { var w = eu[2] * 1.5; return { x: eu[0] + eu[2] / 2 - w / 2, y: eu[1] + eu[3] / 2 - (w * H / W) / 2, w: w }; }
+    points.innerHTML = out;
 
-  // panning (mouse, touch, pen)
-  var drag = null, moved = false;
-  svg.addEventListener('pointerdown', function (e) {
-    if (e.button !== 0) return;
-    drag = { x: e.clientX, y: e.clientY, v: { x: view.x, y: view.y, w: view.w } }; moved = false;
-  });
-  window.addEventListener('pointermove', function (e) {
-    if (!drag) return;
-    var r = svg.getBoundingClientRect(), dx = e.clientX - drag.x, dy = e.clientY - drag.y;
-    if (Math.abs(dx) + Math.abs(dy) > 4) { moved = true; fig.classList.add('is-dragging'); }
-    if (!moved) return;
-    view = clamp({ x: drag.v.x - dx / r.width * drag.v.w, y: drag.v.y - dy / r.height * drag.v.w * H / W, w: drag.v.w }); apply();
-  });
-  window.addEventListener('pointerup', function () { drag = null; fig.classList.remove('is-dragging'); });
-  window.addEventListener('pointercancel', function () { drag = null; fig.classList.remove('is-dragging'); });
-  svg.addEventListener('wheel', function (e) {
-    if (!e.ctrlKey) return; // Leave ordinary scrolling to the page.
-    e.preventDefault(); var p = toSvg(e); zoomAt(p.x, p.y, e.deltaY < 0 ? 1.25 : 0.8, 0);
-  }, { passive: false });
-  svg.addEventListener('dblclick', function (e) { var p = toSvg(e); zoomAt(p.x, p.y, 2, 350); });
-  fig.addEventListener('pointerdown', function () { fig.classList.add('is-active'); });
-
-  fig.querySelectorAll('[data-act]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var a = b.dataset.act, cx = view.x + view.w / 2, cy = view.y + view.h / 2;
-      if (a === 'in') zoomAt(cx, cy, 1.6, 300);
-      else if (a === 'out') zoomAt(cx, cy, 1 / 1.6, 300);
-      else if (a === 'eu') go(euView(), 600);
-      else { go({ x: 0, y: 0, w: W }, 600); close(); }
-    });
-  });
-
-  // side panel: all details of the partners in one city
-  function esc(s) { return String(s == null ? '' : s); }
-  function L(o, k) { return esc(tr ? (o[k + '_tr'] || o[k]) : o[k]); }
-  function slug(s) { return esc(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
-  function close() {
-    panel.hidden = true; panel.innerHTML = ''; intro.hidden = false; fig.classList.remove('has-selection');
-    svg.querySelectorAll('.is-selected').forEach(function (n) { n.classList.remove('is-selected'); });
+    var s = city(selected), other = s && (panel || s.key !== 'ankara');
+    q('.at-foot strong').textContent = other ? s.label : labName;
+    q('.at-foot span').textContent = other ? s.inst : labPlace;
+    if (link) {
+      link.href = root.dataset.lab + '#' + (s ? 'atlas-' + s.key : 'collaborations');
+      link.textContent = (s ? t('View collaborators', 'İş birliklerini gör') : t('Explore all collaborations', 'Tüm iş birliklerini incele')) + ' →';
+    }
   }
+
+  // joint work of one city, under the map (lab page)
+  function L(o, k) { var s = tr ? o[k + '_tr'] || o[k] : o[k]; return String(s == null ? '' : s); }
+  function slug(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
   function entry(d) {
     var h = '', people = L(d, 'people');
-    if (d.years) h += '<p class="cmap__yr">' + (tr ? String(d.years).replace('today', 'günümüz') : d.years) + '</p>';
+    if (d.years) h += '<p class="at-years">' + (tr ? String(d.years).replace('today', 'günümüz') : d.years) + '</p>';
     if (people) h += '<p>' + people + '</p>';
-    if (d.abstract) h += '<p>' + L(d, 'abstract') + (d.more_link ? ' <a href="' + d.more_link + '">' + T.page + '</a>' : '') + '</p>';
-    if (d.partners) h += '<ul class="cmap__co">' + d.partners.map(function (p) { return '<li><img src="' + p.photo + '" alt="" width="48" height="48"><div><a href="' + p.link + '">' + L(p, 'person') + '</a><span>' + L(p, 'institution') + '</span></div></li>'; }).join('') + '</ul>';
-    h += '<ul>' + (d.items || []).map(function (i) { return '<li>' + L(i, 'text') + (i.link ? ' <a href="' + i.link + '">' + (i.link.indexOf('doi.org') >= 0 ? T.doi : T.link) + '</a>' : '') + '</li>'; }).join('') + '</ul>';
-    if (d.photos) h += '<div class="cmap__ph">' + d.photos.map(function (p) { return '<a href="' + p.src + '"><img src="' + p.src + '" alt="' + L(p, 'alt') + '" loading="lazy"></a>'; }).join('') + '</div>';
+    if (d.abstract) h += '<p>' + L(d, 'abstract') + (d.more_link ? ' <a href="' + d.more_link + '">' + t('More on the department page', 'Bölüm sayfasında daha fazla bilgi') + '</a>' : '') + '</p>';
+    if (d.partners) h += '<ul class="at-people">' + d.partners.map(function (p) { return '<li><img src="' + p.photo + '" alt="" width="48" height="48"><div><a href="' + p.link + '">' + L(p, 'person') + '</a><span>' + L(p, 'institution') + '</span></div></li>'; }).join('') + '</ul>';
+    if (d.items && d.items.length) h += '<ul>' + d.items.map(function (i) { return '<li>' + L(i, 'text') + (i.link ? ' <a href="' + i.link + '">' + (i.link.indexOf('doi.org') >= 0 ? 'DOI' : t('Link', 'Bağlantı')) + '</a>' : '') + '</li>'; }).join('') + '</ul>';
+    if (d.photos) h += '<div class="at-photos">' + d.photos.map(function (p) { return '<a href="' + p.src + '"><img src="' + p.src + '" alt="' + L(p, 'alt') + '" loading="lazy"></a>'; }).join('') + '</div>';
     return h;
   }
-  function open(key, id) { // id: address of one partner (c-...), opened first
-    var c = byKey[key]; if (!c) return;
-    var list = data.filter(function (d) { return (d.cities || []).indexOf(key) >= 0; });
+  function details(c, id) { // id: address of one entry (c-...), opened first
+    var now = c ? c.key + '|' + (id || '') : '';
+    if (now === shownEntry) return; shownEntry = now;
+    hint.hidden = !!c; closer.hidden = !c; panel.hidden = !c;
+    if (!c) { panel.innerHTML = ''; return; }
+    var list = data.filter(function (d) { return (d.cities || []).indexOf(c.key) >= 0; });
     var first = Math.max(0, list.map(function (d) { return 'c-' + slug(d.partner); }).indexOf(id));
-    panel.innerHTML = '<button type="button" class="cmap__back">' + T.back + '</button><h2>' + c.name + '</h2>' + (list.length === 1
-      ? '<h3>' + L(list[0], 'partner') + '</h3>' + entry(list[0])
-      : list.map(function (d, i) { return '<details' + (i === first ? ' open' : '') + '><summary>' + L(d, 'partner') + '</summary>' + entry(d) + '</details>'; }).join(''));
-    intro.hidden = true; panel.hidden = false; panel.scrollTop = 0; fig.classList.add('has-selection');
-    panel.querySelector('.cmap__back').addEventListener('click', returnToCities);
-    svg.querySelectorAll('[data-key]').forEach(function (n) { n.classList.toggle('is-selected', n.dataset.key === key); });
-    var big = view.w > 600; // whole map: move closer, so that the names of the cities in Europe fit
-    if (c.eu && big) go(euView(), 700); else if (!c.eu && !big) go({ x: 0, y: 0, w: W }, 700);
+    panel.innerHTML = list.length === 1 ? '<h3>' + L(list[0], 'partner') + '</h3>' + entry(list[0])
+      : list.map(function (d, i) { return '<details' + (i === first ? ' open' : '') + '><summary>' + L(d, 'partner') + '</summary>' + entry(d) + '</details>'; }).join('');
   }
-  window.collabMap = open;
-  svg.querySelectorAll('.cmap__node').forEach(function (n) {
-    n.addEventListener('click', function (e) { e.stopPropagation(); if (moved) return; lastPlace = n; open(n.dataset.key); fig.classList.add('is-active'); });
-    n.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lastPlace = n; open(n.dataset.key); panel.focus(); } });
+  if (panel) window.collabMap = choose;
+
+  function pick(key, place) {
+    choose(key); lastPlace = place;
+    if (panel && selected) { var top = q('.at-foot').getBoundingClientRect(); if (top.bottom > window.innerHeight - 120) q('.at-foot').scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+  }
+  function nodeOf(key) { return points.querySelector('[data-key="' + key + '"]'); }
+  select.addEventListener('change', function () { pick(select.value, 'select'); });
+  points.addEventListener('click', function (e) { var g = e.target.closest('.at-node'); if (g) pick(g.dataset.key, 'node'); });
+  points.addEventListener('keydown', function (e) {
+    var g = e.target.closest('.at-node'); if (!g || (e.key !== 'Enter' && e.key !== ' ')) return;
+    e.preventDefault(); var key = g.dataset.key; pick(key, 'node');
+    if (panel) panel.focus({ preventScroll: true }); else nodeOf(key).focus({ preventScroll: true });
   });
-  fig.querySelectorAll('[data-city]').forEach(function (b) { b.addEventListener('click', function () { lastPlace = b; open(b.dataset.city); panel.focus({ preventScroll: true }); panel.scrollIntoView({block:'nearest'}); }); });
-  window.addEventListener('resize', apply);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) returnToCities(); });
-  apply();
+  function back() { var key = selected, place = lastPlace; choose(''); var el = place === 'select' ? select : nodeOf(key); if (el) el.focus({ preventScroll: true }); }
+  if (closer) closer.addEventListener('click', back);
+  if (panel) document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && selected && root.contains(document.activeElement)) back(); });
+  var last = 0;
+  window.addEventListener('resize', function () { if (root.clientWidth !== last) { last = root.clientWidth; render(); } });
+  render();
 })();

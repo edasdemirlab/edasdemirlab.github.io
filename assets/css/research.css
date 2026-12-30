@@ -2,16 +2,10 @@
 .field .field-contact .field-inner {align-items:center;grid-template-columns:1fr 1.08fr}
 .field .invite-copy {gap:24px}
 .field .invite-copy p {margin:5px 0 8px}
-.field .mini-map {display:block;width:100%;border:1px solid #ffffff40;border-radius:12px;overflow:hidden;color:white;background:#0b353d;text-decoration:none}
-.field .mini-map img {display:block;width:100%;height:auto;margin:0}
-.field .mini-map span {display:flex;align-items:center;justify-content:space-between;padding:9px 18px;background:#0b353d;font:600 16px/1.4 var(--ui)}
-.field .mini-map b {font-size:23px;color:#ffc991}
-.field .mini-map:is(:hover,:focus-visible) {border-color:#ffc991;color:#ffc991}
 #main.lp.lab {display:block;padding:0 0 30px;font-family:var(--ui);color:var(--ink)}
 .lab .lp-main {border:0}
 .lab .research-hero {background:var(--paper);border-radius:14px}
 .lab .research-hero .field-inner {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:4%;width:auto;padding:clamp(18px,2vw,30px)}
-.lab .cmap__cities strong {font:700 12px/1.5 var(--ui);letter-spacing:.105em;text-transform:uppercase;color:var(--rust)}
 .lab h1,.lab h2,.lab .lp-q__t h3 {font-family:var(--book);font-weight:600;letter-spacing:-.025em;line-height:1.1;color:var(--ink);text-wrap:balance}
 .lab .research-hero h1 {font-size:clamp(32px,2.95vw,41px);margin:0 0 14px;line-height:1.04}
 .lab h2 {font-size:clamp(29px,2.7vw,39px)}
@@ -89,41 +83,8 @@
 .lab .lp-nav__btn {gap:12px;text-align:left}
 .lab .lp-nav__lab {flex-shrink:0}
 .lab .lp-nav.is-open .lp-nav__in {max-height:calc(100vh - 60px);overflow-y:auto}
-.lab .cmap__side :is(a,button,summary):focus-visible {outline:3px solid var(--rust)!important;outline-offset:2px}
-.lab .cmap__panel {scroll-margin-top:72px}
-.lab .cmap__side .cmap__panel a:hover {color:var(--rust)}
 .lab .field-collab p {max-width:76ch}
-.lab .cmap {display:grid;grid-template-columns:minmax(0,1fr) 350px;align-items:stretch;border:1px solid #cbdedb;border-radius:14px;background:#0a363f;overflow:hidden}
-.lab .cmap__stage {background:linear-gradient(#b9fbeb0a 1px,transparent 1px),linear-gradient(90deg,#b9fbeb0a 1px,transparent 1px),linear-gradient(125deg,#08323c,#0a454c);background-size:50px 50px,50px 50px,cover;align-self:stretch;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-.lab .cmap__land {fill:#25575d;stroke:#103b43;stroke-width:.8}
-.lab .cmap__land--on {fill:#428084}
-.lab .cmap__arc,.lab .cmap__node {animation:none;stroke-dashoffset:0;opacity:1}
-.lab .cmap__arc {stroke:#ffca83;opacity:.85;stroke-width:1.65}
-.lab .cmap__glow,.lab .cmap__flow {display:none}
-.lab .cmap__dot {fill:#fffdf4}
-.lab .cmap__homedot,.lab .cmap__node:is(:hover,:focus-visible,.is-selected) circle:not(.cmap__hit,.cmap__pulse) {fill:#ffaf5c}
-.lab .cmap__label {stroke:#143c42;stroke-width:3px}
-.lab .cmap__tools {padding:0 12px;background:#072e37e6;border-radius:8px}
-.lab .cmap__side {background:#f1f6f4;min-height:0;color:var(--ink);text-align:left}
-.lab .cmap__intro,.lab .cmap__panel {padding:24px}
-.lab .cmap__side h2 {font-size:28px;color:var(--ink)}
-.lab .cmap__side h3,.lab .cmap__side p,.lab .cmap__side li {color:var(--ink)}
-.lab .cmap__side .cmap__yr,.lab .cmap__intro>p {color:var(--muted);font-size:15px;line-height:1.4}
-.lab .cmap__cities {margin:0}
-.lab .cmap__cities span {display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
-.lab .cmap__cities strong {width:100%;letter-spacing:.06em}
-.lab .cmap__cities button {color:var(--pine);text-decoration:none;min-height:35px;padding:4px 9px;margin:0;font:600 14px/1.25 var(--ui);background:#fff;border:1px solid #cfdddc;border-radius:6px}
-.lab .cmap__cities button:is(:hover,:focus-visible) {color:white;background:var(--pine)}
-.lab .cmap__panel {position:absolute;inset:0;overflow-y:auto;scrollbar-color:#8dafa9 transparent}
-.lab .cmap__panel a,.lab .cmap__back,.lab .cmap__panel summary:after,.lab .cmap__panel summary:hover {color:var(--pine);text-decoration-color:currentColor}
-.lab .cmap__panel details {border-color:#cadcda}
-.lab .cmap.has-selection .cmap__side {min-height:440px}
 @media(max-width:1023px) {
- .lab .cmap {grid-template-columns:minmax(0,1fr)}
- .lab .cmap__panel {position:static}
- .lab .cmap.has-selection .cmap__side {min-height:0}
- .lab .cmap__cities span {display:flex}
- .lab .cmap__cities button {min-height:42px}
  .lab .research-hero .field-inner {gap:25px}
  .lab .hero-actions {gap:5px 15px;margin-top:15px}
  .lab .hero-actions a {font-size:15px}
@@ -147,10 +108,6 @@
  :is(.lab,.practice) .study-picker button[aria-pressed=true] {color:white;background:var(--pine)}
  .lab .lp-qs {margin:12px 0}
  .lab .lp-q__t h3 {margin-bottom:8px}
- .lab .cmap__intro,.lab .cmap__panel {padding:18px}
- .lab .cmap__cities button {min-height:41px}
- .lab .cmap:not(.is-zoomed) .cmap__node:not(.is-selected) .cmap__label:not(.cmap__label--home) {opacity:0}
- .lab .cmap__tools {border-radius:0;justify-content:space-between}
 }
 @media(max-width:600px) {
  .field .field-contact .invite-copy {grid-template-columns:1fr}
@@ -179,10 +136,6 @@
 .lab .hero-actions a {font-size:15px}
 .lab .hero-actions .lp-btn {padding-inline:14px}
 @media(min-width:1024px) and (max-width:1200px) {
- .lab .cmap {grid-template-columns:minmax(0,1fr) 286px}
- .lab .cmap__panel,.lab .cmap__intro {padding:16px}
- .lab .cmap__label:not(.cmap__label--home) {opacity:0}
- .lab .cmap.is-zoomed .cmap__label--eu {opacity:1}
  .lab .lp-q {gap:20px}
  .lab .lp-q__t p {font-size:16px}
 }

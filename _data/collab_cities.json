@@ -1,0 +1,15 @@
+[
+{"key":"ankara","name":"Ankara","inst":"Hacettepe University, METU, Bilkent University","view":3,"all":[0,44],"phone":[-12,111],"name_tr":"Ankara","x":891.9,"y":272.6},
+{"key":"portland","name":"Portland","inst":"Oregon Health & Science University","view":2,"all":[0,-22],"phone":[0,-44],"phoneAnchor":"start","name_tr":"Portland","x":75.2,"y":235.1},
+{"key":"buffalo","name":"Buffalo","inst":"University at Buffalo (SUNY)","view":2,"all":[24,28],"phone":[15,52],"phoneZoom":[0,38],"name_tr":"Buffalo","x":299.2,"y":251.9},
+{"key":"annarbor","name":"Ann Arbor","inst":"University of Michigan","view":2,"all":[-12,-38],"zoom":[-12,-30],"phone":[-10,-83],"name_tr":"Ann Arbor","x":271.5,"y":256.7},
+{"key":"ames","name":"Ames","inst":"Iowa State University","view":2,"all":[-25,30],"phone":[-14,34],"name_tr":"Ames","x":218.3,"y":258.3},
+{"key":"riyadh","name":"Riyadh","inst":"Roketsan","view":3,"all":[-20,16],"zoom":[-25,26],"phone":[-7,91],"name_tr":"Riyad","x":979.5,"y":375.3},
+{"key":"southampton","name":"Southampton","inst":"University of Southampton","view":1,"all":[-41,-25],"zoom":[-26,-32],"phone":[-32,-74],"name_tr":"Southampton","x":708.8,"y":199.6},
+{"key":"portsmouth","name":"Portsmouth","inst":"University of Portsmouth","view":1,"all":[-43,19],"zoom":[-25,37],"phone":[-26,25],"name_tr":"Portsmouth","x":710.4,"y":200.5},
+{"key":"hamburg","name":"Hamburg","inst":"Helmut Schmidt University","view":1,"all":[-13,-54],"zoom":[-20,-28],"phone":[-34,-109],"name_tr":"Hamburg","x":766.2,"y":182.6},
+{"key":"karlsruhe","name":"Karlsruhe","inst":"Karlsruhe Institute of Technology","view":1,"all":[-28,58],"zoom":[-26,35],"phone":[-38,49],"name_tr":"Karlsruhe","x":759,"y":212.1},
+{"key":"nurnberg","name":"Nürnberg","inst":"TH Nürnberg Georg Simon Ohm","view":1,"all":[20,42],"zoom":[22,52],"phone":[0,84],"name_tr":"Nürnberg","x":772.5,"y":209.2},
+{"key":"liberec","name":"Liberec","inst":"Technical University of Liberec","view":1,"all":[33,-12],"zoom":[29,-20],"phone":[29,-53],"name_tr":"Liberec","x":792.3,"y":200.7},
+{"key":"seinajoki","name":"Seinäjoki","inst":"Seinäjoki University of Applied Sciences (SeAMK)","view":1,"all":[22,-19],"zoom":[18,27],"phone":[0,-85],"phoneZoom":[-16,29],"name_tr":"Seinäjoki","x":822.3,"y":125.4}
+]

@@ -76,7 +76,7 @@
     <img src="/assets/images/lab/slides/teaching_m.jpg" alt="{% if tr %}Erdi Daşdemir TH Nürnberg’de bir kod örneğini açıklıyor{% else %}Erdi Dasdemir explaining a code example at TH Nürnberg{% endif %}" width="900" height="600" loading="lazy">
     <div>
       <h2>{% if tr %}Dersler{% else %}Teaching{% endif %}</h2>
-      <p>{% if tr %}Hacettepe’de lisans düzeyinde veri analitiği, veri tabanı yönetimi ve sistem tasarımı, lisansüstü düzeyde ise matematiksel modelleme ve analitik karar verme dersleri veriyorum.{% else %}I teach data analytics, database management and systems design to undergraduates at Hacettepe. My graduate courses cover mathematical modeling and decision making with analytics.{% endif %}</p>
+      <p>{% if tr %}Hacettepe’de lisans düzeyinde yöneylem araştırması, veri analitiği, veri tabanı yönetimi ve sistem tasarımı, lisansüstü düzeyde ise matematiksel modelleme ve analitik karar verme dersleri veriyorum.{% else %}I teach operations research, data analytics, database management and systems design to undergraduates at Hacettepe. My graduate courses cover mathematical modeling and decision making with analytics.{% endif %}</p>
       <div class="field-links">
         <a href="{% if tr %}/tr/dersler/{% else %}/courses/{% endif %}">{% if tr %}Tüm dersler{% else %}View courses{% endif %} →</a>
         <a href="{% if tr %}/egitimler/emu430-2023-2024-guz/{% else %}/tutorials/emu430-2023-2024-fall/{% endif %}">{% if tr %}Veri analitiği projeleri{% else %}Student projects in data analytics{% endif %} →</a>
@@ -84,7 +84,11 @@
     </div>
   </div>
 </section>
-{% include home-atlas.html %}
+<section id="atlas" class="field-inner">
+  <div class="field-kicker">{% if tr %}Daşdemir Araştırma Lab{% else %}Dasdemir Research Lab{% endif %}</div>
+  <h2>{% if tr %}Araştırma iş birliklerim{% else %}My research collaborations{% endif %}</h2>
+  {% include collab_map.html tr=tr lab_path=lab_path %}
+</section>
 <section class="field-contact" id="contact">
   <div class="field-inner">
     <div class="invite-copy">

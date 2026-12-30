@@ -12,7 +12,6 @@
     <nav id="site-nav" aria-label="{% if turkish %}Ana menü{% else %}Main menu{% endif %}">
       {% for item in site.data.navigation.main %}
         {% if turkish %}{% assign dest = item.urlTR | default: item.url %}{% assign label = item.titleTR | default: item.title %}{% else %}{% assign dest = item.url %}{% assign label = item.title %}{% endif %}
-        {% if item.icon == 'group' %}{% if turkish %}{% assign label = 'Araştırma ekibi' %}{% else %}{% assign label = 'Research lab' %}{% endif %}{% endif %}
         <a href="{{ dest }}"{% if dest == page.url %} aria-current="page"{% elsif item.icon == 'posts' and page.collection == 'posts' %} aria-current="location"{% endif %}>{{ label }}</a>
       {% endfor %}
       <a class="field-join" href="{{ root }}lab/#join">{% if turkish %}Ekibe katıl{% else %}Join the team{% endif %}</a>

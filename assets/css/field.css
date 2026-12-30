@@ -188,3 +188,7 @@
 @media(max-width:1100px) {.page__footer footer {width:calc(100% - 64px)}}
 @media(max-width:730px) {.page__footer footer {width:calc(100% - 40px)}}
 @media(max-width:380px) {.page__footer footer {width:calc(100% - 30px)}}
+/* Latest news on the home pages */
+.field .field-news img {display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:9px;margin:0 0 14px}
+.field .field-news p {font-size:16px;line-height:1.55}
+.field .field-news h3 a:hover {text-decoration:underline;text-underline-offset:4px}

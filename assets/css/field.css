@@ -40,9 +40,6 @@
 .field-buttons small {font-size:14px;font-weight:400}
 .field-profiles {margin-top:24px;gap:10px 20px;font:500 14px/1.6 var(--ui);color:var(--muted)}
 .field-profiles a {border-bottom:1px solid #b1c0b9}
-.field-portrait {display:grid;place-items:center;position:relative;isolation:isolate}
-.field-portrait:before {content:"";position:absolute;inset:-19% -42% -18% -12%;background:center / contain no-repeat url('../images/field-lines.svg');z-index:-1}
-.field-portrait img {display:block;width:70%;max-width:356px;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%;height:auto;border-radius:48% 48% 8px 8px;box-shadow:0 0 0 9px var(--paper),14px 15px 0 4px #c4d8ca}
 .field-section {padding:52px 0 60px}
 .field-section+.field-section {border-top:1px solid var(--line)}
 .field-title {display:flex;gap:12px 30px;align-items:baseline;justify-content:space-between;margin-bottom:26px;flex-wrap:wrap}
@@ -81,7 +78,6 @@
   .field-head .field-inner {gap:14px}
   .field-head nav {gap:16px;font-size:14px}
   .field-head nav .field-join {padding:9px}
-  .field-portrait img {width:84%}
 }
 @media(max-width:960px) {
   .field-head .field-inner {min-height:68px}
@@ -92,7 +88,6 @@
   .field-head .field-actions .field-menu {display:flex}
   .field-intro .field-inner {grid-template-columns:1.55fr 1fr}
   .field h1 {font-size:clamp(46px,6.6vw,64px)}
-  .field-portrait img {width:90%}
 }
 @media(max-width:730px) {
   .field-inner {width:calc(100% - 40px)}
@@ -100,9 +95,6 @@
   .field-name {font-size:19px;gap:7px}
   .field-name svg {width:29px}
   .field-intro .field-inner {display:flex;flex-direction:column;align-items:flex-start;position:relative;padding:36px 0}
-  .field-portrait {position:absolute;right:4px;top:32px;width:clamp(72px,21vw,116px)}
-  .field-portrait img {width:100%;box-shadow:4px 5px 0 1px #c4d8ca}
-  .field-portrait:before {inset:-30% -55% -25% -35%;opacity:.7}
   .field-kicker {font-size:12px;gap:7px;letter-spacing:.11em}
   .field-intro .field-kicker:before {display:none}
   .field h1 {font-size:clamp(31px,8.65vw,56px);margin:10px 0 7px}
@@ -254,4 +246,22 @@
   .atlas .at-panel {padding:12px 14px 18px}
   .atlas .at-photos {grid-template-columns:1fr 1fr}
   .field .field-contact .invite-copy {grid-template-columns:1fr;gap:24px}
+}
+/* Home pages: portrait, specialty line and invitation */
+.field-portrait {width:100%;max-width:515px;align-self:center;justify-self:center}
+.field-face {display:block;width:100%;height:auto;overflow:visible}
+.field-specialty {display:block;font-weight:600;margin-bottom:4px;text-wrap:balance}
+.field .field-bio:has(+.field-invitation) {margin-bottom:0}
+.field .field-bio.field-invitation {border-inline-start:3px solid #68a49b;padding-inline-start:14px;margin-top:16px;font-size:clamp(16px,1.25vw,18px);font-weight:500;line-height:1.52;color:var(--pine)}
+@media(max-width:730px) {
+  .field .field-intro .field-inner {display:grid;grid-template-columns:1fr 40%;gap:0;padding:23px 0 30px}
+  .field .field-copy {display:contents}
+  .field .field-portrait {grid-column:2;grid-row:1/4;width:112%;margin-right:-4%}
+  .field .field-intro :is(h1,.field-kicker,.field-role) {max-width:100%;grid-column:1}
+  .field .field-kicker {align-self:end}
+  .field .field-role {align-self:start;text-wrap:balance}
+  .field .field-intro h1 {font-size:clamp(29px,7.8vw,45px);line-height:1.03;align-self:center}
+  .field .field-copy>:is(.field-bio,.field-buttons,.field-profiles) {grid-column:1/-1}
+  .field .field-bio {margin-top:22px}
+  .field .field-bio.field-invitation {margin-top:14px}
 }

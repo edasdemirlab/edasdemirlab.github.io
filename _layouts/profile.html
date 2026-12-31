@@ -9,10 +9,11 @@ layout: default
       <div class="field-copy">
         <div class="field-kicker">{% if tr %}Hacettepe Üniversitesi{% else %}Hacettepe University{% endif %}</div>
         <h1>{% if tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}</h1>
-        <p class="field-role">{% if tr %}Dr. Öğr. Üyesi, Endüstri Mühendisliği{% else %}Assistant Professor of Industrial Engineering{% endif %}</p>
+        <p class="field-role"><span class="field-specialty">{{ page.specialty | escape }}</span>{% if tr %}Dr. Öğr. Üyesi, Endüstri Mühendisliği{% else %}Assistant Professor of Industrial Engineering{% endif %}</p>
         <p class="field-bio">{{ page.intro }}</p>
+        <p class="field-bio field-invitation">{{ page.invitation }}</p>
         <div class="field-buttons">
-          <a class="field-primary" href="#examples">{% if tr %}Araştırma alanlarım{% else %}Explore my research{% endif %}<span aria-hidden="true">↓</span></a>
+          <a class="field-primary" href="#examples">{% if tr %}Çalışmalarımı keşfedin{% else %}Explore my work{% endif %}<span aria-hidden="true">↓</span></a>
           <a href="{{ page.cv }}">{% if tr %}Özgeçmiş{% else %}View CV{% endif %} <small>(PDF)</small> <span aria-hidden="true">↗</span></a>
         </div>
         <div class="field-profiles">
@@ -20,9 +21,7 @@ layout: default
           {% for p in site.author.links %}{% if p.label == 'Google Scholar' or p.label == 'ORCID' or p.label == 'LinkedIn' %}<a href="{{ p.url }}">{{ p.label }}</a>{% endif %}{% endfor %}
         </div>
       </div>
-      <div class="field-portrait">
-        <img src="/assets/images/lab/page/erdi-portrait.jpg" width="600" height="1001" alt="{% if tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}" fetchpriority="high">
-      </div>
+      <div class="field-portrait">{% include home-portrait.html %}</div>
     </div>
   </section>
   {% include home-guide.html %}

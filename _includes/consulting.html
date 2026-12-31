@@ -6,18 +6,21 @@
 <div class="wrap grid"><div>
  <div class="eyebrow">{% if tr %}Erdi Daşdemir · Sanayi iş birlikleri{% else %}Erdi Dasdemir · Industry collaborations{% endif %}</div>
  <h1>{% if tr %}Optimizasyon ve veri bilimi danışmanlığı{% else %}Optimization &amp; data science consulting{% endif %}</h1>
-<p>{% if tr %}Şirketlerin işlerini ne zaman planlayacaklarına, hangi işi kime vereceklerine ve hangi teklifleri sunacaklarına karar vermelerine yardımcı oluyorum. Seçenekleri karşılaştırmak için kurumun verilerini ve çalışma koşullarını dikkate alan modeller ve araçlar geliştiriyorum.{% else %}I help companies decide when to schedule work, how to match people to jobs and which bids to submit. I use their data and operating constraints to build models and tools that compare the options.{% endif %}</p>
+<p>{% if tr %}Şirketlerin ve kurumların karar alma süreçlerini iyileştirmek için veri analitiği ve matematiksel optimizasyondan yararlanıyorum. Her kurumun ihtiyaçlarına, hedeflerine ve operasyonel kısıtlarına özel, veriye dayalı optimizasyon modelleri, algoritmalar ve karar destek araçları geliştiriyorum.{% else %}I work with companies and organizations to improve their decision-making processes through data analytics and mathematical optimization. I develop customized, data-driven optimization models, algorithms, and decision-support tools tailored to each organization’s specific needs, objectives, and operational constraints.{% endif %}</p>
  <a class="cta" href="mailto:edasdemir@hacettepe.edu.tr?subject={% if tr %}Dan%C4%B1%C5%9Fmanl%C4%B1k%20talebi{% else %}Consulting%20inquiry{% endif %}">{% if tr %}Projenizi konuşalım{% else %}Discuss a project{% endif %} ↗</a></div>
  <div class="consult-net" style="--spots:url('/assets/images/consulting-examples.webp');--pair:url('/assets/images/consulting-flow-teaching.webp')">
- <svg viewBox="0 0 500 500" role="img" aria-label="{% if tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}">
- <defs><clipPath id="face-outline" clipPathUnits="objectBoundingBox"><path transform="scale(.00166666667 .000999001)" d="{% include portrait-path.html %}"/></clipPath><clipPath id="bust"><path d="M166 125H334V266A84 84 0 0 1 166 266Z"/></clipPath>
- <linearGradient id="mint" x2="0" y2="1"><stop stop-color="#e1f4eb"/><stop offset="1" stop-color="#82cabb"/></linearGradient></defs>
- <g stroke="#579a91" fill="none" stroke-width="1.7" stroke-dasharray="4 5">
- <path d="M186 146Q250 165 250 250Q250 335 186 363 M314 146Q250 165 250 250Q250 335 314 363 M137 250H363"/>
- <circle cx="250" cy="259" r="99"/></g>
- <g fill="#cf6933"><circle cx="186" cy="146" r="4"/><circle cx="314" cy="146" r="4"/><circle cx="186" cy="363" r="4"/><circle cx="314" cy="363" r="4"/><circle cx="137" cy="250" r="4"/><circle cx="363" cy="250" r="4"/></g>
- <circle cx="250" cy="266" r="84" fill="url(#mint)"/>
- <g clip-path="url(#bust)"><image href="/assets/images/lab/page/erdi-balanced.jpg" x="166" y="123" width="168" height="280.28" clip-path="url(#face-outline)"/></g>
+ <svg viewBox="0 0 500 500" role="img" aria-label="{% if tr %}Erdi Daşdemir, en kısa yolun vurgulandığı bir ağ ve veri grafiği{% else %}Erdi Dasdemir with a highlighted shortest path and a data chart{% endif %}">
+ <defs><clipPath id="bust"><circle cx="250" cy="250" r="96"/></clipPath></defs>
+ <g stroke="#38847c" fill="none" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5">
+ <path d="M186 146L196 161 M314 146L304 161 M186 363L198 342 M314 363L302 342 M132 250H143 M357 250H368"/>
+ <circle cx="250" cy="250" r="106"/></g>
+ <g fill="#cf6933"><circle cx="186" cy="146" r="4"/><circle cx="314" cy="146" r="4"/><circle cx="186" cy="363" r="4"/><circle cx="314" cy="363" r="4"/><circle cx="132" cy="250" r="4"/><circle cx="368" cy="250" r="4"/></g>
+ <g clip-path="url(#bust)"><image href="/assets/images/consulting-laptop.webp" x="154" y="154" width="192" height="192"/>
+ <path d="M164 233L179 206L201 195L204 219L190 239L164 233 M179 206L184 220L190 239 M184 220L204 219" stroke="#549d95" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+ <path d="M164 233L184 220L201 195" stroke="#df681b" stroke-width="4" fill="none" stroke-linejoin="round"/>
+ <circle cx="179" cy="206" r="4.3" fill="#116965"/><circle cx="204" cy="219" r="4.3" fill="#116965"/><circle cx="190" cy="239" r="4.3" fill="#116965"/>
+ <circle cx="164" cy="233" r="5" fill="#df681b"/><circle cx="184" cy="220" r="5" fill="#df681b"/><circle cx="201" cy="195" r="5" fill="#df681b"/>
+ </g>
  </svg>
 <a class="bus" href="#route"><img src="/assets/images/partners/hacettepe.png" alt="Hacettepe">{% if tr %}Personel servisi rotalama{% else %}Employee shuttle routing{% endif %}</a>
 <a class="power" href="#energy"><img src="/assets/images/partners/algopoly.png" alt="Algopoly">{% if tr %}Elektrik piyasasında teklif verme{% else %}Electricity market bidding{% endif %}</a>
@@ -30,6 +33,7 @@
 <div class="wrap case-jump">
  <a href="#hacettepe"><img src="/assets/images/partners/hacettepe.png" alt="{% if tr %}Hacettepe Üniversitesi{% else %}Hacettepe University{% endif %}"><span>{% if tr %}Üniversite hizmetleri{% else %}University operations{% endif %}</span></a>
  <a href="#algopoly"><img src="/assets/images/partners/algopoly.png" alt="Algopoly"><span>{% if tr %}Danışmanlık{% else %}Consulting{% endif %}</span></a>
+ <a href="#car"><img src="/assets/images/partners/carvana.webp" alt="Carvana"><span>{% if tr %}Algopoly aracılığıyla{% else %}Via Algopoly{% endif %}</span></a>
  <a href="#aselsan"><img src="/assets/images/partners/aselsan.webp" alt="ASELSAN Akademi"><span>{% if tr %}Ders ve tez danışmanlığı{% else %}Teaching &amp; supervision{% endif %}</span></a>
  <a href="#upwork"><img src="/assets/images/partners/upwork.webp" alt="Upwork"><span>{% if tr %}Uluslararası projeler{% else %}Freelance projects{% endif %}</span></a>
  <a href="#other">{% if tr %}Diğer projeler{% else %}More projects{% endif %} ↓</a></div>

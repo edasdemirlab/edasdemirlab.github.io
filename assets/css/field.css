@@ -79,13 +79,15 @@
   .field-head nav {gap:16px;font-size:14px}
   .field-head nav .field-join {padding:9px}
 }
-@media(max-width:960px) {
+@media(max-width:1020px) {
   .field-head .field-inner {min-height:68px}
   .field-head nav {display:none;max-height:calc(100dvh - 70px);overflow-y:auto;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:12px 32px 26px;box-shadow:0 14px 18px #0a35401c}
   .field-head nav a {font-size:16px}
   .field-head.menu-open nav {display:flex;flex-direction:column;align-items:flex-start;gap:6px}
   .field-head .field-actions {border:0;padding:0}
   .field-head .field-actions .field-menu {display:flex}
+}
+@media(max-width:960px) {
   .field-intro .field-inner {grid-template-columns:1.55fr 1fr}
   .field h1 {font-size:clamp(46px,6.6vw,64px)}
 }
@@ -124,7 +126,7 @@
   .field h1 {font-size:8.6vw}
   .field-head .field-actions button,.field-head .field-lang {width:37px}
 }
-@media(max-width:960px) {
+@media(max-width:1020px) {
   .no-js .field-head nav {display:flex;position:static;flex-wrap:wrap;order:3;padding:12px 0;box-shadow:none}
   .no-js .field-head .field-inner {flex-wrap:wrap}
   .no-js .field-head .field-actions .field-menu {display:none}
@@ -265,4 +267,5 @@
   .field .field-bio {margin-top:22px}
   .field .field-bio.field-invitation {margin-top:14px}
 }
-@media(min-width:961px) and (max-width:1240px){.field-head .field-inner{width:96%;gap:12px}.field-head nav{gap:12px;font-size:13px}.field-head .field-name{font-size:18px}.field-head nav .field-join{padding:8px}.field-actions{gap:7px}}
+@media(min-width:1241px){.field-head nav{gap:clamp(14px,1.25vw,20px)}.field-head .field-inner{gap:18px}}
+@media(min-width:1021px) and (max-width:1240px){.field-head .field-inner{width:96%;gap:12px}.field-head nav{gap:12px;font-size:13px}.field-head .field-name{font-size:18px}.field-head nav .field-join{padding:8px}.field-actions{gap:7px}}

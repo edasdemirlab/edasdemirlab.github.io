@@ -1,5 +1,5 @@
 ---
-title: "Danışmanlık"
+title: "Sanayi İş Birlikleri"
 permalink: /tr/danismanlik/
 author: tr
 locale: tr-TR

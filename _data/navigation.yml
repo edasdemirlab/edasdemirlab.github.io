@@ -23,8 +23,8 @@ main:
     urlTR: /tr/dersler/
     icon: teach
     match: ["/courses/", "/tr/dersler/", "/emu430"]
-  - title: "Consulting"
-    titleTR: "Danışmanlık"
+  - title: "Industry Collaborations"
+    titleTR: "Sanayi İş Birlikleri"
     url: /consulting/
     urlTR: /tr/danismanlik/
     icon: consult

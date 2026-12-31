@@ -11,8 +11,8 @@ main:
     url: /personal/
     urlTR: /tr/hakkimda/
     icon: person
-  - title: "Dasdemir Research Lab"
-    titleTR: "Daşdemir Araştırma Lab"
+  - title: "Research lab"
+    titleTR: "Araştırma ekibi"
     url: /lab/
     urlTR: /tr/lab/
     icon: group
@@ -23,6 +23,11 @@ main:
     urlTR: /tr/dersler/
     icon: teach
     match: ["/courses/", "/tr/dersler/", "/emu430"]
+  - title: "Consulting"
+    titleTR: "Danışmanlık"
+    url: /consulting/
+    urlTR: /tr/danismanlik/
+    icon: consult
   - title: "Posts"
     titleTR: "Yazılar"
     url: /date-archive/

@@ -100,7 +100,7 @@
     <div>
       <h2>{% if tr %}Birlikte çalışalım{% else %}Collaborate with me{% endif %}</h2>
       <p>{% if tr %}Bir araştırma sorunuz veya kurumunuzda çözmek istediğiniz bir planlama problemi varsa bana yazabilirsiniz.{% else %}Send me a research question or a brief description of a planning problem at your organization.{% endif %}</p>
-      <div class="field-links"><a href="mailto:edasdemir@hacettepe.edu.tr">edasdemir@hacettepe.edu.tr ↗</a></div>
+      <div class="field-links"><a href="{% if tr %}/tr/danismanlik/{% else %}/consulting/{% endif %}">{% if tr %}Danışmanlık ve projeler{% else %}View consulting and projects{% endif %} →</a></div>
     </div>
     </div>
   </div>

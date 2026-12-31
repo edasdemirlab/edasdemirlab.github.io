@@ -1,0 +1,104 @@
+{% comment %}Consulting page, English and Turkish. Styles: assets/css/consulting.css. Pages: _pages/consulting.md, _pages/tr/danismanlik.md.{% endcomment %}
+{% assign tr = false %}{% if page.locale contains "tr" %}{% assign tr = true %}{% endif %}
+{% if tr %}{% assign lab_path = "/tr/lab/" %}{% else %}{% assign lab_path = "/lab/" %}{% endif %}
+<main class="biz" id="main">
+<section class="intro">
+<div class="wrap grid"><div>
+ <div class="eyebrow">{% if tr %}Erdi Daşdemir · Sanayi iş birlikleri{% else %}Erdi Dasdemir · Industry collaborations{% endif %}</div>
+ <h1>{% if tr %}Optimizasyon ve veri bilimi danışmanlığı{% else %}Optimization &amp; data science consulting{% endif %}</h1>
+<p>{% if tr %}Şirketlerin işlerini ne zaman planlayacaklarına, hangi işi kime vereceklerine ve hangi teklifleri sunacaklarına karar vermelerine yardımcı oluyorum. Seçenekleri karşılaştırmak için kurumun verilerini ve çalışma koşullarını dikkate alan modeller ve araçlar geliştiriyorum.{% else %}I help companies decide when to schedule work, how to match people to jobs and which bids to submit. I use their data and operating constraints to build models and tools that compare the options.{% endif %}</p>
+ <a class="cta" href="mailto:edasdemir@hacettepe.edu.tr?subject={% if tr %}Dan%C4%B1%C5%9Fmanl%C4%B1k%20talebi{% else %}Consulting%20inquiry{% endif %}">{% if tr %}Projenizi konuşalım{% else %}Discuss a project{% endif %} ↗</a></div>
+ <div class="consult-net" style="--spots:url('/assets/images/consulting-examples.webp');--pair:url('/assets/images/consulting-flow-teaching.webp')">
+ <svg viewBox="0 0 500 500" role="img" aria-label="{% if tr %}Erdi Daşdemir{% else %}Erdi Dasdemir{% endif %}">
+ <defs><clipPath id="face-outline" clipPathUnits="objectBoundingBox"><path transform="scale(.00166666667 .000999001)" d="{% include portrait-path.html %}"/></clipPath><clipPath id="bust"><path d="M166 125H334V266A84 84 0 0 1 166 266Z"/></clipPath>
+ <linearGradient id="mint" x2="0" y2="1"><stop stop-color="#e1f4eb"/><stop offset="1" stop-color="#82cabb"/></linearGradient></defs>
+ <g stroke="#579a91" fill="none" stroke-width="1.7" stroke-dasharray="4 5">
+ <path d="M186 146Q250 165 250 250Q250 335 186 363 M314 146Q250 165 250 250Q250 335 314 363 M137 250H363"/>
+ <circle cx="250" cy="259" r="99"/></g>
+ <g fill="#cf6933"><circle cx="186" cy="146" r="4"/><circle cx="314" cy="146" r="4"/><circle cx="186" cy="363" r="4"/><circle cx="314" cy="363" r="4"/><circle cx="137" cy="250" r="4"/><circle cx="363" cy="250" r="4"/></g>
+ <circle cx="250" cy="266" r="84" fill="url(#mint)"/>
+ <g clip-path="url(#bust)"><image href="/assets/images/lab/page/erdi-balanced.jpg" x="166" y="123" width="168" height="280.28" clip-path="url(#face-outline)"/></g>
+ </svg>
+<a class="bus" href="#route"><img src="/assets/images/partners/hacettepe.png" alt="Hacettepe">{% if tr %}Personel servisi rotalama{% else %}Employee shuttle routing{% endif %}</a>
+<a class="power" href="#energy"><img src="/assets/images/partners/algopoly.png" alt="Algopoly">{% if tr %}Elektrik piyasasında teklif verme{% else %}Electricity market bidding{% endif %}</a>
+<a class="flow" href="#car"><img src="/assets/images/partners/carvana.webp" alt="Carvana">{% if tr %}Ağ akışı optimizasyonu{% else %}Network flow optimization{% endif %}</a>
+<a class="teacher" href="#aselsan"><img src="/assets/images/partners/aselsan.webp" alt="ASELSAN Akademi">{% if tr %}Lisansüstü dersler{% else %}Graduate teaching{% endif %}</a>
+<a class="shifts" href="#staff"><img src="/assets/images/partners/hacettepe.png" alt="Hacettepe">{% if tr %}Hastane vardiya planlaması{% else %}Hospital staff scheduling{% endif %}</a>
+<a class="jobs" href="#match"><img src="/assets/images/partners/upwork.webp" alt="Upwork">{% if tr %}İş ve uzman eşleştirme{% else %}Matching freelancers to jobs{% endif %}</a>
+ </div></div>
+</section>
+<div class="wrap case-jump">
+ <a href="#hacettepe"><img src="/assets/images/partners/hacettepe.png" alt="{% if tr %}Hacettepe Üniversitesi{% else %}Hacettepe University{% endif %}"><span>{% if tr %}Üniversite hizmetleri{% else %}University operations{% endif %}</span></a>
+ <a href="#algopoly"><img src="/assets/images/partners/algopoly.png" alt="Algopoly"><span>{% if tr %}Danışmanlık{% else %}Consulting{% endif %}</span></a>
+ <a href="#aselsan"><img src="/assets/images/partners/aselsan.webp" alt="ASELSAN Akademi"><span>{% if tr %}Ders ve tez danışmanlığı{% else %}Teaching &amp; supervision{% endif %}</span></a>
+ <a href="#upwork"><img src="/assets/images/partners/upwork.webp" alt="Upwork"><span>{% if tr %}Uluslararası projeler{% else %}Freelance projects{% endif %}</span></a>
+ <a href="#other">{% if tr %}Diğer projeler{% else %}More projects{% endif %} ↓</a></div>
+<div class="wrap cases">
+<section class="case-group" id="algopoly"><div class="partner-head"><div>
+<h2>{% if tr %}Sanayi danışmanlığı{% else %}Industry consulting{% endif %}</h2>
+<p>{% if tr %}Kasım 2021’den bu yana Algopoly’de optimizasyon danışmanı olarak görev yapıyorum.{% else %}Optimization consultant at Algopoly since November 2021.{% endif %}</p></div><img class="partner-logo partner-algopoly" src="/assets/images/partners/algopoly.png" alt=""></div><div class="case-grid">
+<article id="energy" class="case-item"><div class="case-line"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#15736e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 2 6 22h11l-2 14 16-22H20Z"/></svg><span>{% if tr %}2026 – Devam ediyor{% else %}2026 – Present{% endif %}</span></div>
+  <div class="client">Algopoly</div><h3>{% if tr %}Elektrik piyasasında teklif optimizasyonu{% else %}Electricity market bid optimization{% endif %}</h3>
+<p>{% if tr %}Elektrik piyasasına sunulacak tekliflerin belirlenmesine yönelik optimizasyon modelleri üzerinde çalışıyorum.{% else %}I work on optimization models for deciding which bids to submit in the electricity market.{% endif %}</p></article>
+<article id="car" class="case-item"><div class="case-line"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#15736e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 25v-7l4-3 4-8h15l5 8 3 2v8h-4m-8 0H14m-8-10h26M9 22a4 4 0 1 0 .01 0M27 22a4 4 0 1 0 .01 0"/></svg><img class="partner-logo partner-carvana" src="/assets/images/partners/carvana.webp" alt=""><span>2021 – 2025</span></div>
+  <div class="client">Algopoly</div><h3>{% if tr %}Carvana için ağ akışı optimizasyonu{% else %}Network flow optimization for Carvana{% endif %}</h3>
+<p>{% if tr %}Algopoly bünyesinde Carvana projesinde ağ akışı optimizasyonu üzerine danışmanlık yaptım.{% else %}I worked on network flow optimization for Carvana as a consultant through Algopoly.{% endif %}</p></article></div>
+</section>
+<section class="case-group" id="upwork"><div class="partner-head"><div>
+<h2>{% if tr %}Bağımsız danışmanlık{% else %}Independent consulting{% endif %}</h2>
+<p>{% if tr %}Upwork üzerinden yürüttüğüm iki uluslararası proje.{% else %}Two international projects through Upwork.{% endif %}</p></div><img class="partner-logo partner-upwork" src="/assets/images/partners/upwork.webp" alt=""></div><div class="case-grid">
+<article id="stream" class="case-item"><div class="case-line"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#15736e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 10v18l14-9zM8 7q-10 12 0 24M31 7q10 12 0 24"/></svg><span>{% if tr %}Haziran 2021{% else %}June 2021{% endif %}</span></div>
+  <div class="client">{% if tr %}Kebayoran Lama, Endonezya{% else %}Kebayoran Lama, Indonesia{% endif %}</div><h3>{% if tr %}Canlı yayın çizelgeleme{% else %}Livestream scheduling{% endif %}</h3>
+<p>{% if tr %}Müşterinin yönettiği 600 içerik üreticisinin her biri ayda yaklaşık 25 yayın yapıyordu. Amaç, yayın saati başına izlenme süresini önce her yayıncı, ardından tüm grup için artıracak yayın başlangıç saatlerini belirlemekti.{% else %}The client managed 600 creators, each streaming about 25 times a month. The task was to choose start times that would increase watch hours per hour streamed for each creator first, then for the entire group.{% endif %}</p>{% if tr %}
+<details><summary>Verimlilik nasıl tanımlandı?</summary>
+<p>Bir yayıncı için toplam izlenme süresi yayın süresine bölünüyor. Grup için tüm yayıncıların toplam izlenme süresi toplam yayın süresine bölünüyor. Müşteri ayrıca eş zamanlı izleyici sayısını ve ortalama izlenme süresini de takip ediyordu.</p></details>{% else %}
+<details><summary>How was efficiency defined?</summary>
+<p>For one creator, divide viewer watch hours by broadcast hours. For the group, divide total watch hours by total broadcast hours. The client also tracked concurrent viewers and average watch hours.</p></details>{% endif %}</article>
+<article id="match" class="case-item"><div class="case-line"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#15736e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8h4Q21 8 22 18T31 28M10 28h5Q20 28 21 18T31 8M4 5h6v6H4zM4 25h6v6H4zM31 5h5v6h-5zM31 25h5v6h-5z"/></svg><span>{% if tr %}Nisan 2021{% else %}April 2021{% endif %}</span></div>
+  <div class="client">{% if tr %}Kuveyt Şehri, Kuveyt{% else %}Kuwait City, Kuwait{% endif %}</div><h3>{% if tr %}İşlerle serbest çalışanların eşleştirilmesi{% else %}Matching freelancers to jobs{% endif %}</h3>
+<p>{% if tr %}Müşteri, her iş için en uygun serbest çalışanı belirlemek istiyordu. Projenin amacı bu eşleştirme problemi için bir matematiksel optimizasyon modeli geliştirmekti.{% else %}The client wanted a way to identify the best fit for each freelance job. The project focused on formulating that matching decision as a mathematical optimization model.{% endif %}</p></article></div>
+</section>
+<section class="case-group academy" id="aselsan">
+  <div class="eyebrow">{% if tr %}Üniversite–sanayi eğitim iş birliği{% else %}University–industry education partnership{% endif %}</div>
+  <div class="case-item">
+   <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#15736e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 24 7l21 10-21 10zM11 21v10q13 9 26 0V21M44 18v14"/><circle cx="44" cy="35" r="2.5" fill="#bc5834" stroke="none"/></svg>
+   <div class="academy-body"><div class="partner-head">
+<h2>ASELSAN Akademi</h2><img class="partner-logo partner-aselsan" src="/assets/images/partners/aselsan.webp" alt=""></div>
+<p>{% if tr %}ASELSAN Akademi ile iş birliğim kapsamında ders veriyor ve lisansüstü öğrencilerine tez danışmanlığı yapıyorum.{% else %}I teach courses and supervise graduate theses in collaboration with ASELSAN Akademi.{% endif %}</p>
+   <div class="academy-links"><a href="{% if tr %}/tr/dersler/{% else %}/courses/{% endif %}">{% if tr %}Derslerim{% else %}My courses{% endif %} →</a><a href="{{ lab_path }}#people">{% if tr %}Araştırma ekibim{% else %}My research team{% endif %} →</a></div></div>
+  </div>
+</section>
+<section class="case-group" id="hacettepe"><div class="partner-head"><div>
+<h2>{% if tr %}Üniversite hizmetleri{% else %}University operations{% endif %}</h2>
+<p>{% if tr %}Hacettepe Üniversitesinde yürüttüğüm çizelgeleme ve rotalama çalışmaları.{% else %}Scheduling and routing projects at Hacettepe University.{% endif %}</p></div><img class="partner-logo partner-hacettepe" src="/assets/images/partners/hacettepe.png" alt=""></div><div class="case-grid">
+<article id="staff" class="case-item"><div class="case-line"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#15736e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h30v25H4zM4 15h30M11 4v7M27 4v7M11 23l5 5 10-10"/></svg><span>{% if tr %}2026 Bahar{% else %}Spring 2026{% endif %}</span></div>
+  <div class="client">{% if tr %}Hacettepe Üniversitesi Diş Hastanesi{% else %}Hacettepe University Dental Hospital{% endif %}</div><h3>{% if tr %}Temizlik personeli çizelgeleme{% else %}Cleaning staff scheduling{% endif %}</h3>
+<p>{% if tr %}Hastanedeki temizlik personelinin çalışma programlarını hazırlamak için bir çizelgeleme aracı geliştirdim.{% else %}I developed a scheduling tool to help the hospital plan work assignments for its cleaning staff.{% endif %}</p></article>
+<article id="route" class="case-item"><div class="case-line"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="#15736e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11a4 4 0 1 0 .01-8A4 4 0 0 0 6 11M10 7h16a6 6 0 0 1 0 12H12a6 6 0 0 0 0 12h14M30 35a4 4 0 1 0-.01-8A4 4 0 0 0 30 35"/></svg><span>{% if tr %}Yayın tarihi · Nisan 2022{% else %}Published April 2022{% endif %}</span></div>
+  <div class="client">{% if tr %}Hacettepe Üniversitesi · Omega{% else %}Hacettepe University · Omega{% endif %}</div><h3>{% if tr %}Personel servislerinin çizelgelenmesi ve rotalanması{% else %}Employee shuttle scheduling and routing{% endif %}</h3>
+<p>{% if tr %}Çalışmamızda 1.986 yolcu, 103 durak ve 50 otobüsten oluşan bir servis sistemini ele aldık. Farklı rotaların toplam mesafeyi ve ayakta yolculuk eden kişi sayısını nasıl etkilediğini karşılaştırmak için bir model ve iki algoritma geliştirdik.{% else %}Our study covered 1,986 passengers, 103 stops and 50 buses. We developed a model and two algorithms to compare how different routes affected total distance and the number of passengers traveling without a seat.{% endif %}</p><a href="https://doi.org/10.1016/j.omega.2021.102587">{% if tr %}Omega makalesini inceleyin{% else %}Read the Omega paper{% endif %} ↗</a></article></div>
+</section>
+<section id="other">
+<h2>{% if tr %}Diğer uygulamalı araştırmalar{% else %}Other applied research{% endif %}</h2>
+<article class="study" id="hospital"><div><div class="eyebrow">{% if tr %}Sağlık · Destekli proje{% else %}Healthcare · Funded project{% endif %}</div><h3>{% if tr %}Hastane faturalama hataları{% else %}Hospital billing errors{% endif %}</h3><small>{% if tr %}Proje yürütücüsü · TÜBİTAK 2209-A{% else %}Principal investigator · TÜBİTAK 2209-A{% endif %}</small><img src="/assets/images/health-illustration.webp" width="887" height="360" loading="lazy" alt=""></div><div>
+<p>{% if tr %}Bir hastane, mali kayıpları önlemek için faturalama sürecinde öncelikle hangi adımları iyileştirmeli?{% else %}Which parts of the billing process should a hospital improve first to prevent financial losses?{% endif %}</p>
+<p>{% if tr %}Hacettepe Üniversitesi Hastaneleri ile yürüttüğümüz projede faturalama sürecini inceledik. Amacımız, hatalı faturalandırmadan kaynaklanan mali kayıpları azaltmak için iyileştirme alanlarını belirlemekti.{% else %}I led a project with Hacettepe University Hospitals to examine the billing process and identify opportunities to reduce errors. Our goal was to prevent financial losses from incorrect bills.{% endif %}</p><a href="{{ lab_path }}#c-hacettepe-university-hospitals">{% if tr %}İş birliğini inceleyin{% else %}See the collaboration{% endif %} ↗</a></div></article>
+<article class="study" id="factory"><div><div class="eyebrow">{% if tr %}Üretim · Lisansüstü araştırma{% else %}Manufacturing · Graduate research{% endif %}</div><h3>{% if tr %}Fabrika içi lojistik{% else %}In-plant logistics{% endif %}</h3><small>{% if tr %}Proje yürütücüsü · Hacettepe Üniversitesi BAP{% else %}Principal investigator · Hacettepe University BAP{% endif %}</small></div><div>
+<p>{% if tr %}Aynı fabrikada farklı ürünler üretilirken iş istasyonları arasındaki malzeme akışı nasıl planlanmalı?{% else %}When several products share a factory, how should materials move between workstations?{% endif %}</p>
+<p>{% if tr %}Çok ürünlü fabrikalarda iç lojistik üzerine bir lisansüstü tez projesi yürütüyorum. Birbiriyle çelişen işletme hedefleri söz konusu olduğunda farklı taşıma planlarını karşılaştırmak için çok amaçlı optimizasyon kullanıyoruz.{% else %}I lead a graduate research project on internal logistics in multi-product factories. We use multi-objective optimization to compare material movement plans when operational priorities compete.{% endif %}</p><a href="{{ lab_path }}#people">{% if tr %}Araştırma ekibini tanıyın{% else %}Meet the research team{% endif %} ↗</a></div></article>
+</section></div>
+<section class="how">
+<div class="wrap grid"><div><div class="eyebrow">{% if tr %}Çalışma biçimleri{% else %}Working together{% endif %}</div>
+<h2>{% if tr %}Ekibinizin neye ihtiyacı var?{% else %}What would help your team?{% endif %}</h2></div><div>
+<details open><summary>{% if tr %}Mevcut bir modelin değerlendirilmesi{% else %}Review an existing model{% endif %}</summary>
+<p>{% if tr %}Modeliniz yavaş çalışıyor veya uygulanamayan planlar üretiyorsa varsayımlarını, kısıtlarını ve performansını örnek senaryolar üzerinden inceleyebilirim.{% else %}If a model is slow or produces plans your team cannot use, I can review its assumptions, constraints and performance on representative cases.{% endif %}</p></details>
+<details ><summary>{% if tr %}Yeni bir planlama yaklaşımının denenmesi{% else %}Test a new planning approach{% endif %}</summary>
+<p>{% if tr %}Bir prototip geliştirip geçmiş verileriniz üzerinde mevcut sürecinizle karşılaştırabiliriz. Başarıyı maliyet, gecikme veya hizmet düzeyi gibi birlikte belirleyeceğimiz ölçütlerle değerlendirebiliriz.{% else %}We can build a small prototype and compare it with your current process on historical data using measures you choose, such as cost, delay or service level.{% endif %}</p></details>
+<details ><summary>{% if tr %}Ortak araştırma projesi geliştirilmesi{% else %}Develop a joint research project{% endif %}</summary>
+<p>{% if tr %}Uzun vadeli bir araştırma sorusu için uygulamalı bir proje veya lisansüstü tez çalışması tasarlayabiliriz. Veri erişimini, gizlilik koşullarını ve beklenen çıktıları baştan netleştirebiliriz.{% else %}For a longer-term question, we can define an applied research or graduate thesis project and agree on data access, confidentiality and deliverables before work begins.{% endif %}</p></details></div></div>
+</section>
+<section class="end">
+<div class="wrap">
+<h2>{% if tr %}Hangi kararı iyileştirmek istiyorsunuz?{% else %}What decision are you trying to improve?{% endif %}</h2>
+<p>{% if tr %}Bugün bu kararı nasıl aldığınızı ve neyi değiştirmek istediğinizi kısaca anlatmanız yeterli. İlk mesajınızda lütfen gizli verileri paylaşmayın.{% else %}Tell me how you make the decision today and what you would like to change. A short description is enough for a first conversation. Please leave out confidential data.{% endif %}</p><a href="mailto:edasdemir@hacettepe.edu.tr?subject={% if tr %}Dan%C4%B1%C5%9Fmanl%C4%B1k%20talebi{% else %}Consulting%20inquiry{% endif %}">edasdemir@hacettepe.edu.tr ↗</a></div>
+</section></main>

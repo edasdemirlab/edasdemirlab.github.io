@@ -265,3 +265,4 @@
   .field .field-bio {margin-top:22px}
   .field .field-bio.field-invitation {margin-top:14px}
 }
+@media(min-width:961px) and (max-width:1240px){.field-head .field-inner{width:96%;gap:12px}.field-head nav{gap:12px;font-size:13px}.field-head .field-name{font-size:18px}.field-head nav .field-join{padding:8px}.field-actions{gap:7px}}
